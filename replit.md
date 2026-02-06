@@ -1,0 +1,39 @@
+# PreVisitAI - Medical Pre-Visit Summary Tool
+
+## Overview
+A clinical pre-visit preparation tool that uses AI (RAG pipeline) to analyze patient medical records and generate structured, citation-backed summaries for physicians before appointments.
+
+## Current State
+MVP complete. Features:
+- Dashboard showing today's patient schedule with prep status
+- Patient detail view with AI-powered summary generation
+- Evidence panel showing source citations with highlighted quotes
+- 3 synthetic demo patients with medical records (notes, labs, imaging, medications)
+
+## Architecture
+- **Frontend**: React + Vite + TanStack Query + Tailwind CSS + Shadcn UI
+- **Backend**: Express + Drizzle ORM + PostgreSQL
+- **AI**: Replit AI Integration (OpenAI-compatible, gpt-5.1 model)
+- **Schema**: patients, records, chunks tables
+- **No embeddings**: Summary generation passes all patient chunks directly to LLM (data volume is small enough)
+
+## Key Files
+- `shared/schema.ts` - Database schema (patients, records, chunks) + API types
+- `shared/routes.ts` - API contract definitions
+- `server/routes.ts` - Backend routes + seed data + RAG summary generation
+- `server/storage.ts` - Database storage interface
+- `client/src/pages/Dashboard.tsx` - Patient schedule view
+- `client/src/pages/PatientView.tsx` - Patient detail + AI summary
+- `client/src/components/EvidencePanel.tsx` - Citation evidence drawer
+- `client/src/components/Layout.tsx` - App layout with sidebar
+
+## Recent Changes
+- 2026-02-06: Switched from user's OPENAI_API_KEY to Replit AI Integration (no personal API key needed)
+- 2026-02-06: Removed unnecessary embedding generation from seed process
+- 2026-02-06: Updated model to gpt-5.1 with max_completion_tokens
+- 2026-02-06: Fixed navigation to use wouter instead of window.location.href
+
+## User Preferences
+- Medical/clinical application context
+- Citation-backed AI summaries with source verification
+- Clean, professional UI with blue/slate color scheme

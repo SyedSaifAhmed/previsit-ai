@@ -1,13 +1,13 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { useRoute } from "wouter";
-import { usePatient, usePatientRecords, useGenerateSummary, useRecord } from "@/hooks/use-patients";
+import { usePatient, usePatientRecords, useGenerateSummary } from "@/hooks/use-patients";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ScrollArea } from "@/components/ui/scroll-area";
-import { ArrowLeft, Sparkles, FileText, AlertTriangle, Search, Activity, Clock } from "lucide-react";
+import { ArrowLeft, Sparkles, FileText, AlertTriangle, Clock } from "lucide-react";
 import { Link } from "wouter";
 import { EvidencePanel } from "@/components/EvidencePanel";
 import { format } from "date-fns";
@@ -55,7 +55,7 @@ export default function PatientView() {
       <div className="flex flex-col md:flex-row md:items-start justify-between gap-4 border-b border-border/50 pb-6">
         <div className="flex items-start gap-4">
           <Link href="/">
-             <Button variant="outline" size="icon" className="h-9 w-9 mt-1">
+             <Button variant="outline" size="icon" className="mt-1">
                <ArrowLeft className="w-4 h-4" />
              </Button>
           </Link>
@@ -81,9 +81,10 @@ export default function PatientView() {
         <div className="flex gap-2">
            {!hasSummary && (
              <Button 
+               data-testid="button-generate-summary"
                onClick={() => generateSummary()} 
                disabled={isGenerating}
-               className="bg-primary hover:bg-primary/90 shadow-lg shadow-primary/20"
+               className="bg-primary shadow-lg shadow-primary/20"
              >
                {isGenerating ? (
                  <>
@@ -99,7 +100,7 @@ export default function PatientView() {
              </Button>
            )}
            {hasSummary && (
-             <Button variant="outline" onClick={() => generateSummary()} disabled={isGenerating}>
+             <Button data-testid="button-refresh-summary" variant="outline" onClick={() => generateSummary()} disabled={isGenerating}>
                 {isGenerating ? "Refreshing..." : "Refresh Summary"}
              </Button>
            )}

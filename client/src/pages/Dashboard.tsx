@@ -1,5 +1,5 @@
 import { usePatients } from "@/hooks/use-patients";
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
 import { cn } from "@/lib/utils";
 import { 
   Table, 
@@ -13,11 +13,12 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
-import { Calendar, Clock, ChevronRight, User, AlertCircle } from "lucide-react";
+import { Calendar, ChevronRight, AlertCircle } from "lucide-react";
 import { format } from "date-fns";
 
 export default function Dashboard() {
   const { data: patients, isLoading, error } = usePatients();
+  const [, navigate] = useLocation();
 
   if (error) {
     return (
@@ -43,13 +44,13 @@ export default function Dashboard() {
         </div>
         
         <div className="flex gap-3">
-          <Card className="px-4 py-2 bg-white shadow-sm border border-border/60">
+          <Card className="px-4 py-2 shadow-sm border border-border/60">
             <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Patients</span>
-            <div className="text-2xl font-bold text-primary">{patients?.length || 0}</div>
+            <div data-testid="text-patient-count" className="text-2xl font-bold text-primary">{patients?.length || 0}</div>
           </Card>
-          <Card className="px-4 py-2 bg-white shadow-sm border border-border/60">
+          <Card className="px-4 py-2 shadow-sm border border-border/60">
              <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Prepped</span>
-             <div className="text-2xl font-bold text-green-600">
+             <div data-testid="text-prepped-count" className="text-2xl font-bold text-green-600 dark:text-green-400">
                {patients?.filter(p => p.status === 'Ready').length || 0}
              </div>
           </Card>
@@ -86,8 +87,9 @@ export default function Dashboard() {
                 patients?.map((patient) => (
                   <TableRow 
                     key={patient.id} 
+                    data-testid={`row-patient-${patient.patientId}`}
                     className="group hover:bg-muted/40 transition-colors cursor-pointer"
-                    onClick={() => window.location.href = `/patient/${patient.id}`} // Using location for full nav or Link wrapper
+                    onClick={() => navigate(`/patient/${patient.patientId}`)}
                   >
                     <TableCell className="pl-6 font-medium font-mono text-muted-foreground">
                       {patient.appointmentTime}
@@ -107,7 +109,7 @@ export default function Dashboard() {
                       <StatusBadge status={patient.status} />
                     </TableCell>
                     <TableCell>
-                       <Link href={`/patient/${patient.id}`} className="block">
+                       <Link href={`/patient/${patient.patientId}`} className="block">
                           <Button variant="ghost" size="icon" className="opacity-0 group-hover:opacity-100 transition-opacity">
                             <ChevronRight className="w-4 h-4" />
                           </Button>

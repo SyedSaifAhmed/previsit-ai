@@ -8,34 +8,10 @@ import { patients, records, chunks } from "@shared/schema";
 import { eq } from "drizzle-orm";
 import OpenAI from "openai";
 
-// Initialize OpenAI
-const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
-
-// === RAG & SEEDING UTILS ===
-
-// Simple in-memory embedding cache for MVP (real production would use pgvector)
-// Map<chunkId, number[]>
-const embeddingCache = new Map<string, number[]>();
-
-async function getEmbedding(text: string): Promise<number[]> {
-  const response = await openai.embeddings.create({
-    model: "text-embedding-3-small",
-    input: text,
-  });
-  return response.data[0].embedding;
-}
-
-function cosineSimilarity(vecA: number[], vecB: number[]) {
-  let dot = 0.0;
-  let normA = 0.0;
-  let normB = 0.0;
-  for (let i = 0; i < vecA.length; i++) {
-    dot += vecA[i] * vecB[i];
-    normA += vecA[i] * vecA[i];
-    normB += vecB[i] * vecB[i];
-  }
-  return dot / (Math.sqrt(normA) * Math.sqrt(normB));
-}
+const openai = new OpenAI({
+  apiKey: process.env.AI_INTEGRATIONS_OPENAI_API_KEY,
+  baseURL: process.env.AI_INTEGRATIONS_OPENAI_BASE_URL,
+});
 
 // Seed Data
 async function seedDatabase() {
@@ -90,13 +66,6 @@ async function seedDatabase() {
       sourceId: doc.sourceId,
       text: doc.fullText
     });
-    // Generate embedding
-    try {
-      const emb = await getEmbedding(doc.fullText);
-      embeddingCache.set(chunkId, emb);
-    } catch (e) {
-      console.error("Embedding failed during seed", e);
-    }
   }
 
     // Patient 2: Jane Smith (Thyroid)
@@ -135,14 +104,130 @@ async function seedDatabase() {
             sourceId: doc.sourceId,
             text: doc.fullText
         });
-        try {
-            const emb = await getEmbedding(doc.fullText);
-            embeddingCache.set(chunkId, emb);
-        } catch (e) {
-            console.error("Embedding failed during seed", e);
-        }
     }
 
+
+  // Patient 3: Robert Martinez (Post-surgery follow-up)
+  await storage.createPatient({
+    patientId: "PT-103",
+    name: "Robert Martinez",
+    appointmentTime: "02:00 PM",
+    visitReason: "Post-Surgical Follow-up (Knee)",
+    status: "Not prepped",
+  });
+
+  const p3_docs = [
+    {
+      sourceId: "DOC-103-01",
+      patientId: "PT-103",
+      title: "Surgical Report - Right Knee Arthroscopy",
+      category: "Note",
+      date: "2025-10-20",
+      fullText: "Patient: Robert Martinez\nDate: 2025-10-20\nProcedure: Right Knee Arthroscopy with Partial Meniscectomy\n\nFindings: Medial meniscus tear, Grade II chondromalacia of medial femoral condyle.\nProcedure: Partial meniscectomy performed without complications. No ligament damage observed.\nEstimated blood loss: Minimal.\nDisposition: Discharged same day in stable condition."
+    },
+    {
+      sourceId: "DOC-103-02",
+      patientId: "PT-103",
+      title: "Post-Op Visit Note",
+      category: "Note",
+      date: "2025-11-03",
+      fullText: "Patient: Robert Martinez\nDate: 2025-11-03\nSubject: 2-week Post-Op Follow-up\n\nIncision healing well, no signs of infection. Mild swelling remains. Patient reports pain level 3/10 (down from 7/10 post-op). ROM: 0-110 degrees flexion. Started physical therapy. Ibuprofen 600mg TID for pain management."
+    },
+    {
+      sourceId: "DOC-103-03",
+      patientId: "PT-103",
+      title: "Imaging - Right Knee MRI (Pre-Op)",
+      category: "Imaging",
+      date: "2025-10-05",
+      fullText: "Patient: Robert Martinez\nDate: 2025-10-05\nStudy: MRI Right Knee without contrast\n\nFindings:\n- Complex tear of the posterior horn of the medial meniscus.\n- Small joint effusion.\n- ACL and PCL intact.\n- No bone marrow edema.\n\nImpression: Medial meniscus tear requiring surgical evaluation."
+    },
+    {
+      sourceId: "DOC-103-04",
+      patientId: "PT-103",
+      title: "Medication List",
+      category: "Medication",
+      date: "2025-11-03",
+      fullText: "Patient: Robert Martinez\nDate: 2025-11-03\n\nCurrent Medications:\n1. Ibuprofen 600mg - Three times daily with food (for post-surgical pain)\n2. Acetaminophen 500mg - As needed for breakthrough pain\n3. Lisinopril 10mg - Once daily (for hypertension)\n4. Aspirin 81mg - Once daily"
+    }
+  ];
+
+  for (const doc of p3_docs) {
+    await storage.createRecord(doc);
+    const chunkId = `CHK-${doc.sourceId}-01`;
+    await storage.createChunk({
+      chunkId: chunkId,
+      sourceId: doc.sourceId,
+      text: doc.fullText
+    });
+  }
+
+  // Add more records to Patient 1 (medications, imaging)
+  const p1_extra = [
+    {
+      sourceId: "DOC-101-04",
+      patientId: "PT-101",
+      title: "Medication List",
+      category: "Medication",
+      date: "2025-11-12",
+      fullText: "Patient: John Doe\nDate: 2025-11-12\n\nCurrent Medications:\n1. Metformin 1000mg - Twice daily (for Type 2 Diabetes)\n2. Lisinopril 20mg - Once daily (for Hypertension)\n3. Atorvastatin 40mg - Once daily at bedtime (for Hyperlipidemia)\n4. Aspirin 81mg - Once daily"
+    },
+    {
+      sourceId: "DOC-101-05",
+      patientId: "PT-101",
+      title: "Chest X-Ray Report",
+      category: "Imaging",
+      date: "2025-10-01",
+      fullText: "Patient: John Doe\nDate: 2025-10-01\nStudy: PA and Lateral Chest X-Ray\n\nFindings:\n- Heart size is at the upper limits of normal.\n- Lungs are clear bilaterally. No infiltrates or effusions.\n- No pneumothorax.\n- Mediastinal contours are normal.\n\nImpression: Borderline cardiomegaly. No acute cardiopulmonary disease."
+    }
+  ];
+
+  for (const doc of p1_extra) {
+    await storage.createRecord(doc);
+    const chunkId = `CHK-${doc.sourceId}-01`;
+    await storage.createChunk({
+      chunkId: chunkId,
+      sourceId: doc.sourceId,
+      text: doc.fullText
+    });
+  }
+
+  // Add more records to Patient 2
+  const p2_extra = [
+    {
+      sourceId: "DOC-102-03",
+      patientId: "PT-102",
+      title: "Medication List",
+      category: "Medication",
+      date: "2025-09-01",
+      fullText: "Patient: Jane Smith\nDate: 2025-09-01\n\nCurrent Medications:\n1. Levothyroxine 50mcg - Once daily on empty stomach (started for subclinical hypothyroidism)\n2. Vitamin D3 2000 IU - Once daily\n3. Calcium Carbonate 600mg - Twice daily"
+    },
+    {
+      sourceId: "DOC-102-04",
+      patientId: "PT-102",
+      title: "Follow-up Visit Note",
+      category: "Note",
+      date: "2025-11-10",
+      fullText: "Patient: Jane Smith\nDate: 2025-11-10\nSubject: Thyroid Follow-up\n\nPatient reports moderate improvement in energy since starting Levothyroxine. Weight stable. Repeat TSH ordered.\nPlan: Continue current medications. Follow up with lab results."
+    },
+    {
+      sourceId: "DOC-102-05",
+      patientId: "PT-102",
+      title: "Lab Results - Follow-up",
+      category: "Lab",
+      date: "2025-11-11",
+      fullText: "Patient: Jane Smith\nDate: 2025-11-11\n\nTSH: 4.2 uIU/mL (Improved from 8.5)\nFree T4: 1.1 ng/dL (Normal)\nVitamin D: 35 ng/mL (Normal)\n\nCBC within normal limits."
+    }
+  ];
+
+  for (const doc of p2_extra) {
+    await storage.createRecord(doc);
+    const chunkId = `CHK-${doc.sourceId}-01`;
+    await storage.createChunk({
+      chunkId: chunkId,
+      sourceId: doc.sourceId,
+      text: doc.fullText
+    });
+  }
 
   console.log("Seeding complete.");
 }
@@ -256,12 +341,13 @@ JSON SCHEMA:
 
     try {
         const response = await openai.chat.completions.create({
-            model: "gpt-4o", // High quality for medical summary
+            model: "gpt-5.1",
             messages: [
                 { role: "system", content: systemPrompt },
                 { role: "user", content: `Patient ID: ${patientId}\n\nRECORDS:\n${contextText}` }
             ],
-            response_format: { type: "json_object" }
+            response_format: { type: "json_object" },
+            max_completion_tokens: 8192
         });
 
         const summaryJson = JSON.parse(response.choices[0].message.content || "{}");
