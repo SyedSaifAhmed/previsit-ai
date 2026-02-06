@@ -1,0 +1,182 @@
+You are a senior full-stack engineer. Build a demo-ready MVP web app called “PreVisitAI” for a pitch competition.
+
+CORE IDEA
+A read-only AI assistant that helps doctors prepare for patient visits by generating a structured pre-visit summary using ONLY existing patient records (synthetic demo data). The experience must feel like a real clinical workflow: doctors see a list of patients, select one, and instantly review a grounded, cited summary. No uploads-first UX.
+
+NON-NEGOTIABLE SAFETY & BEHAVIOR RULES
+1) Strict grounding: The AI must ONLY use patient record text provided in the system. No external knowledge. No guessing. No hallucination.
+2) Missing information handling: If data is not present in the patient record, explicitly say “Not available in the record.” Do NOT infer.
+3) Read-only: The system must NOT make diagnoses, treatment recommendations, or clinical decisions.
+4) Mandatory citations: Every factual claim must have at least one citation pointing to the exact source document and excerpt.
+5) Synthetic data only: Display a persistent banner “DEMO ONLY – SYNTHETIC PATIENT DATA”.
+6) The doctor is always in control: the AI summarizes and points to evidence; verification is one click away.
+
+REALISTIC DOCTOR USER FLOW (VERY IMPORTANT)
+1) Landing page: “Today’s Schedule”
+   - Show a list of patients (synthetic demo patients).
+   - Each row includes:
+     - Patient name
+     - Appointment time
+     - Visit reason (short)
+     - Status badge:
+         • Ready (summary already generated)
+         • New updates (new records since last summary)
+         • Not prepped
+   - Clicking a patient opens that patient’s Pre-Visit Prep page.
+
+2) Patient → Pre-Visit Prep page
+   - Default tab: “Summary”
+   - Display a structured AI-generated summary with sections:
+       A) What changed since last visit
+       B) Key trends over time
+       C) Important context for the upcoming visit
+       D) Missing or unclear information
+   - Each bullet/claim must display one or more clickable citation chips
+     (e.g., [Lab Panel – 2025-11-12]).
+   - Clicking a citation opens a right-side Evidence Panel showing:
+       - Document title
+       - Document date
+       - Exact quoted excerpt(s) used by the AI
+       - Button: “Jump to full record”
+   - Doctor can close the panel and continue reading the summary.
+
+3) Records tab (full chart view)
+   - Tab next to Summary called “Records”.
+   - Show all patient documents grouped by category:
+       • Notes
+       • Labs
+       • Medications
+       • Imaging
+   - Clicking a document shows full text.
+   - When navigated via “Jump to full record”, auto-scroll to the cited document and highlight the quoted text.
+   - Provide a “Back to Summary” button.
+
+TECH STACK (KEEP SIMPLE)
+- Backend: Python + FastAPI.
+- Frontend: minimal single-page app (HTML + JS or lightweight React—choose what is fastest in Replit).
+- Vector search: FAISS or lightweight local in-memory embeddings.
+- LLM + embeddings via environment variable (OPENAI_API_KEY or equivalent).
+- No authentication required for MVP.
+
+DATA MODEL
+Patients:
+- patient_id
+- name
+- appointment_time
+- visit_reason
+
+Records:
+- source_id (unique)
+- patient_id
+- title
+- category (note/lab/medication/imaging)
+- date (parse from filename or metadata if possible)
+- full_text
+
+Chunks:
+- chunk_id
+- source_id
+- chunk_text
+- start_char / end_char (or paragraph index)
+
+RAG PIPELINE
+1) For each patient, ingest and store records automatically (no manual upload UI).
+2) Chunk records (800–1200 characters with overlap).
+3) Embed chunks and store in FAISS.
+4) On “Generate / View Summary”, retrieve top-k relevant chunks (k ~ 8–15).
+5) Pass retrieved chunks + metadata to the LLM with a strict system prompt.
+
+CRITICAL: LLM OUTPUT MUST BE STRICT JSON (NO FREE TEXT)
+The LLM must output JSON exactly matching this schema:
+
+{
+  "patient_id": "string",
+  "sections": [
+    {
+      "title": "What changed since last visit",
+      "items": [
+        {
+          "claim": "string",
+          "citations": [
+            {
+              "source_id": "string",
+              "chunk_id": "string",
+              "quote": "string (verbatim excerpt from record)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Key trends over time",
+      "items": []
+    },
+    {
+      "title": "Important context for the upcoming visit",
+      "items": []
+    },
+    {
+      "title": "Missing or unclear information",
+      "items": [
+        {
+          "claim": "string (e.g., 'Latest LDL: Not available in the record.')",
+          "citations": []
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
+
+STRICT MODEL RULES
+- Every non-missing claim MUST have ≥1 citation.
+- Citations must reference ONLY provided chunks.
+- Quotes must be copied verbatim from chunk_text.
+- If no supporting quote exists, the claim must be placed in “Missing or unclear information”.
+
+BUILT-IN DEMO DATA (MANDATORY)
+Include at least 3 synthetic demo patients.
+Each patient should have 4–6 realistic synthetic documents, e.g.:
+- Visit Note – 2025-09-01
+- Visit Note – 2025-10-01
+- Lab Panel – 2025-11-12
+- Medication List – 2025-11-12
+- Imaging Report – 2025-08-15 (optional)
+
+Documents should contain:
+- At least one measurable change
+- One observable trend
+- At least one missing data point (to show “Not available” behavior)
+
+API ENDPOINTS
+- GET /patients
+- GET /patient/{patient_id}
+- GET /patient/{patient_id}/records
+- POST /patient/{patient_id}/generate_summary
+- GET /record/{source_id}
+
+ERROR HANDLING
+- If no relevant chunks found, output only the “Missing or unclear information” section.
+- If LLM returns invalid JSON, retry once with a correction prompt.
+- If still invalid, show a readable error message.
+
+DELIVERABLES
+1) Working Replit app with backend + frontend.
+2) README with:
+   - Setup instructions
+   - Environment variable config
+   - Explanation of the workflow
+3) Clean, readable UI suitable for live demo.
+
+IMPLEMENTATION ORDER (FOLLOW THIS)
+1) Scaffold FastAPI + frontend.
+2) Create synthetic patients + records.
+3) Implement chunking + embeddings + FAISS.
+4) Implement RAG + strict JSON output.
+5) Build Summary UI + citation chips + Evidence Panel.
+6) Add Records tab + jump-to-record behavior.
+7) Add demo polish + banners + disclaimers.
+
+Do NOT over-engineer. This is a pitch competition MVP.
+Focus on realism, trust, and explainability.
+Proceed to implement now.
