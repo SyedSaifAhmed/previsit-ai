@@ -75,6 +75,37 @@ export interface SummaryResponse {
   warnings: string[];
 }
 
+// Dashboard Types
+export interface DashboardClinicalItem {
+  text: string;
+  citations: Citation[];
+}
+
+export interface DashboardClinicalPanel {
+  title: string;
+  items: DashboardClinicalItem[];
+  available: boolean;
+}
+
+export interface DashboardMetricDataPoint {
+  date: string;
+  value: number;
+  unit: string;
+  source_id: string;
+}
+
+export interface DashboardMetric {
+  label: string;
+  unit: string;
+  dataPoints: DashboardMetricDataPoint[];
+}
+
+export interface DashboardResponse {
+  patient_id: string;
+  clinicalPanels: DashboardClinicalPanel[];
+  metrics: DashboardMetric[];
+}
+
 // Request types
 export type GenerateSummaryRequest = {
   patientId: string;

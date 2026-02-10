@@ -65,6 +65,26 @@ export const api = {
         404: errorSchemas.notFound,
       },
     },
+  },
+  dashboard: {
+    generate: {
+      method: 'POST' as const,
+      path: '/api/patients/:id/generate_dashboard',
+      input: z.object({}),
+      responses: {
+        200: z.any(),
+        404: errorSchemas.notFound,
+        500: errorSchemas.internal,
+      },
+    },
+    get: {
+      method: 'GET' as const,
+      path: '/api/patients/:id/dashboard',
+      responses: {
+        200: z.any(),
+        404: errorSchemas.notFound,
+      },
+    },
   }
 };
 
