@@ -319,6 +319,8 @@ export async function registerRoutes(
           { title: "Documented Prognosis / Future Outlook / Plan", items: [{ text: "Not available in the record.", citations: [] }], available: false },
         ],
         metrics: [],
+        predictiveAnalytics: { riskStatements: [], trendSignals: [] },
+        demographicComparisons: { comparisons: [], summary: "" },
       };
       await storage.updatePatientDashboard(patientId, emptyDashboard);
       return res.json(emptyDashboard);
@@ -332,15 +334,47 @@ export async function registerRoutes(
 
     const contextText = allChunks.map(c => `[SourceID: ${c.sourceId} | ChunkID: ${c.chunkId}]\n${c.text}`).join("\n\n---\n\n");
 
+    const patientDemographics = [
+      patient.sex ? `Sex: ${patient.sex}` : null,
+      patient.ethnicity ? `Ethnicity: ${patient.ethnicity}` : null,
+      patient.dateOfBirth ? `Date of Birth: ${patient.dateOfBirth}` : null,
+    ].filter(Boolean).join(", ");
+
+    const referenceDataset = `
+[SourceID: REF-GUIDELINES | ChunkID: REF-GUIDELINES-001]
+ADA Standards of Care 2024: HbA1c target < 7.0% for most adults with diabetes. Fasting glucose target 80-130 mg/dL. LDL cholesterol target < 100 mg/dL for diabetic patients, < 70 mg/dL for those with ASCVD.
+
+[SourceID: REF-GUIDELINES | ChunkID: REF-GUIDELINES-002]
+AHA/ACC Blood Pressure Guidelines: Normal < 120/80 mmHg. Elevated 120-129/<80 mmHg. Stage 1 HTN 130-139/80-89. Stage 2 HTN >= 140/90. Target for most adults with hypertension: < 130/80 mmHg.
+
+[SourceID: REF-GUIDELINES | ChunkID: REF-GUIDELINES-003]
+KDIGO CKD Guidelines: eGFR normal > 90 mL/min/1.73m2. Stage 1 CKD: eGFR >= 90 with kidney damage. Stage 2: 60-89. Stage 3a: 45-59. Stage 3b: 30-44. Stage 4: 15-29. Stage 5: < 15. Serum creatinine normal range: 0.7-1.3 mg/dL (males), 0.6-1.1 mg/dL (females).
+
+[SourceID: REF-GUIDELINES | ChunkID: REF-GUIDELINES-004]
+GOLD COPD Guidelines: FEV1 % predicted classification: GOLD 1 (Mild) >= 80%. GOLD 2 (Moderate) 50-79%. GOLD 3 (Severe) 30-49%. GOLD 4 (Very Severe) < 30%.
+
+[SourceID: REF-GUIDELINES | ChunkID: REF-GUIDELINES-005]
+ACC/AHA Heart Failure Guidelines: BNP normal < 100 pg/mL. BNP 100-400 pg/mL suggests mild HF. BNP > 400 pg/mL suggests moderate-severe HF. Potassium normal range: 3.5-5.0 mEq/L.
+
+[SourceID: REF-GUIDELINES | ChunkID: REF-GUIDELINES-006]
+General Lab Reference Ranges: TSH normal 0.4-4.0 mIU/L. Free T4 normal 0.8-1.8 ng/dL. HDL > 40 mg/dL (males), > 50 mg/dL (females). Triglycerides normal < 150 mg/dL. BMI normal 18.5-24.9 kg/m2. Vitamin D sufficient >= 30 ng/mL.
+
+[SourceID: REF-GUIDELINES | ChunkID: REF-GUIDELINES-007]
+Demographic-Adjusted Ranges: Black/African American patients may have higher average creatinine due to muscle mass; eGFR calculations now use CKD-EPI 2021 (race-free). Hispanic/Latino populations have higher prevalence of diabetes with average HbA1c often higher. Asian populations may have different BMI thresholds for obesity risk (>= 23 kg/m2 vs >= 25).
+`;
+
     const dashboardSystemPrompt = `
 You are a specialized medical data extraction assistant. Your task is to extract structured dashboard data from patient records.
 
+PATIENT DEMOGRAPHICS: ${patientDemographics || "Not available"}
+
 NON-NEGOTIABLE RULES:
-1. STRICT GROUNDING: Only use data explicitly stated in the provided records. Do NOT infer, predict, or use external knowledge.
-2. CITATIONS: Every claim must include at least one citation with source_id, chunk_id, and a verbatim quote from the record.
+1. STRICT GROUNDING: Only use data explicitly stated in the provided records for clinicalPanels, metrics, and predictiveAnalytics. Do NOT infer, predict, or use external knowledge for those sections.
+2. CITATIONS: Every claim must include at least one citation with source_id, chunk_id, and a verbatim quote from the record or reference guidelines.
 3. MISSING INFO: If information is not explicitly documented, set available=false and text="Not available in the record."
 4. Do NOT infer or predict diagnosis or prognosis. Only report what is explicitly documented.
-5. JSON OUTPUT: Return strict JSON matching the schema below. No markdown code blocks.
+5. DEMOGRAPHIC COMPARISONS: For the demographicComparisons section, use the REFERENCE GUIDELINES provided (source_id: REF-GUIDELINES) for reference ranges. Each comparison must cite BOTH the patient's record AND the relevant reference guideline.
+6. JSON OUTPUT: Return strict JSON matching the schema below. No markdown code blocks.
 
 JSON SCHEMA:
 {
@@ -370,7 +404,41 @@ JSON SCHEMA:
         { "date": "YYYY-MM-DD", "value": number, "unit": "string", "source_id": "string", "chunk_id": "string", "quote": "verbatim excerpt showing the numeric value" }
       ]
     }
-  ]
+  ],
+  "predictiveAnalytics": {
+    "riskStatements": [
+      {
+        "condition": "string (disease or condition name)",
+        "riskLevel": "low|moderate|high|critical",
+        "statement": "string (documented risk/prognosis statement from records)",
+        "citations": [{ "source_id": "string", "chunk_id": "string", "quote": "verbatim excerpt" }]
+      }
+    ],
+    "trendSignals": [
+      {
+        "metricLabel": "string (must match a metric label from the metrics array)",
+        "direction": "improving|stable|declining",
+        "summary": "string (brief description of the trend based on data points)",
+        "citations": [{ "source_id": "string", "chunk_id": "string", "quote": "verbatim excerpt" }]
+      }
+    ]
+  },
+  "demographicComparisons": {
+    "comparisons": [
+      {
+        "metricLabel": "string (must match a metric label from the metrics array)",
+        "patientValue": number,
+        "unit": "string",
+        "demographicGroup": "string (e.g. 'Males aged 65-75' or 'Black females aged 50-60')",
+        "referenceRange": "string (e.g. '< 7.0%' or '130-200 mg/dL')",
+        "referenceMean": number|null,
+        "assessment": "below_range|within_range|above_range|at_target|above_target|below_target",
+        "interpretation": "string (brief clinical interpretation)",
+        "citations": [{ "source_id": "string", "chunk_id": "string", "quote": "verbatim excerpt" }]
+      }
+    ],
+    "summary": "string (brief overall demographic comparison summary)"
+  }
 }
 
 METRIC EXTRACTION RULES:
@@ -378,9 +446,22 @@ METRIC EXTRACTION RULES:
 - For blood pressure, split into separate "BP Systolic" and "BP Diastolic" metrics.
 - Each metric must have at least one data point with a date.
 - Sort data points chronologically within each metric.
-- Common metrics to look for: HbA1c, Glucose, LDL, HDL, Creatinine, TSH, Free T4, BP, Weight, BMI, Vitamin D.
+- Common metrics to look for: HbA1c, Glucose, LDL, HDL, Creatinine, TSH, Free T4, BP, Weight, BMI, Vitamin D, eGFR, FEV1, BNP, Potassium.
 - Only include metrics that actually exist in the records. Do not fabricate values.
 - Each data point MUST include chunk_id and a verbatim quote from the record showing the numeric value. This is mandatory for citation integrity.
+
+PREDICTIVE ANALYTICS RULES:
+- riskStatements: Extract ONLY risk assessments, prognosis statements, or survival data that are explicitly documented in the records. Each must have a riskLevel based on the severity described in the record.
+- trendSignals: For each metric with 2+ data points, determine the direction (improving/stable/declining) based on the actual values. Include citations from the earliest and most recent data points.
+- If no documented risk/prognosis statements exist, return an empty riskStatements array.
+
+DEMOGRAPHIC COMPARISON RULES:
+- Compare the patient's most recent metric values against reference ranges from the REFERENCE GUIDELINES provided below.
+- Each comparison MUST include at least TWO citations: one from the patient's records (showing their value) and one from REF-GUIDELINES (showing the reference range used).
+- Use the patient demographics to form the appropriate demographicGroup.
+- assessment: use "at_target"/"above_target"/"below_target" for goal-based metrics (HbA1c, LDL, BP); use "below_range"/"within_range"/"above_range" for lab ranges.
+- Only include comparisons for metrics where a relevant reference range exists in the guidelines.
+- If demographics are unavailable, use general adult population ranges and note this in demographicGroup.
 `;
 
     try {
@@ -388,10 +469,10 @@ METRIC EXTRACTION RULES:
         model: "gpt-5.1",
         messages: [
           { role: "system", content: dashboardSystemPrompt },
-          { role: "user", content: `Patient ID: ${patientId}\n\nRECORDS:\n${contextText}` }
+          { role: "user", content: `Patient ID: ${patientId}\n\nRECORDS:\n${contextText}\n\n---\n\nREFERENCE GUIDELINES:\n${referenceDataset}` }
         ],
         response_format: { type: "json_object" },
-        max_completion_tokens: 8192,
+        max_completion_tokens: 12000,
       });
 
       const dashboardJson = JSON.parse(response.choices[0].message.content || "{}") as DashboardResponse;

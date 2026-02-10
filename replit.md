@@ -32,6 +32,13 @@ MVP complete. Features:
 - `client/src/components/Layout.tsx` - App layout with sidebar
 
 ## Recent Changes
+- 2026-02-10: Added Predictive Analytics & Demographic Comparisons to Patient Dashboard
+  - Risk Statements: Extracts documented prognosis/risk data from records with severity levels (low/moderate/high/critical)
+  - Trend Signals: Analyzes metric direction (improving/stable/declining) based on data points
+  - Demographic Comparisons: Compares patient metrics against curated clinical reference guidelines (REF-GUIDELINES source)
+  - Curated reference dataset (ADA, AHA/ACC, KDIGO, GOLD, ACC/AHA HF guidelines) included in LLM context for grounded comparisons
+  - Each demographic comparison cites both patient record values and reference guideline sources
+  - New types: RiskStatement, TrendSignal, PredictiveAnalytics, DemographicComparison, DemographicAnalytics
 - 2026-02-10: Added patient demographics (dateOfBirth, sex, ethnicity) to schema and UI
   - 8 diverse synthetic patients with serious conditions (CHF, Lung Cancer, CKD, COPD, Type 1 Diabetes)
   - Rich longitudinal records (5-8 docs per patient) with multiple lab readings over time
