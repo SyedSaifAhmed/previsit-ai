@@ -106,10 +106,50 @@ export interface DashboardMetric {
   dataPoints: DashboardMetricDataPoint[];
 }
 
+// Predictive Analytics Types
+export interface RiskStatement {
+  condition: string;
+  riskLevel: "low" | "moderate" | "high" | "critical";
+  statement: string;
+  citations: Citation[];
+}
+
+export interface TrendSignal {
+  metricLabel: string;
+  direction: "improving" | "stable" | "declining";
+  summary: string;
+  citations: Citation[];
+}
+
+export interface PredictiveAnalytics {
+  riskStatements: RiskStatement[];
+  trendSignals: TrendSignal[];
+}
+
+// Demographic Comparison Types
+export interface DemographicComparison {
+  metricLabel: string;
+  patientValue: number;
+  unit: string;
+  demographicGroup: string;
+  referenceRange: string;
+  referenceMean: number | null;
+  assessment: "below_range" | "within_range" | "above_range" | "at_target" | "above_target" | "below_target";
+  interpretation: string;
+  citations: Citation[];
+}
+
+export interface DemographicAnalytics {
+  comparisons: DemographicComparison[];
+  summary: string;
+}
+
 export interface DashboardResponse {
   patient_id: string;
   clinicalPanels: DashboardClinicalPanel[];
   metrics: DashboardMetric[];
+  predictiveAnalytics?: PredictiveAnalytics;
+  demographicComparisons?: DemographicAnalytics;
 }
 
 // Request types
