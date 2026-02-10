@@ -7,11 +7,11 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ScrollArea } from "@/components/ui/scroll-area";
-import { ArrowLeft, Sparkles, FileText, AlertTriangle, Clock, LayoutDashboard } from "lucide-react";
+import { ArrowLeft, Sparkles, FileText, AlertTriangle, Clock, LayoutDashboard, User } from "lucide-react";
 import { Link } from "wouter";
 import { EvidencePanel } from "@/components/EvidencePanel";
 import { PatientDashboard } from "@/components/PatientDashboard";
-import { format } from "date-fns";
+import { format, differenceInYears, parseISO } from "date-fns";
 import type { Citation, RecordItem } from "@shared/schema";
 
 export default function PatientView() {
@@ -67,7 +67,35 @@ export default function PatientView() {
               <Badge variant="secondary" className="font-mono text-xs">{patient.patientId}</Badge>
               <StatusBadge status={patient.status} />
             </div>
-            <div className="flex items-center gap-4 mt-2 text-sm text-muted-foreground">
+            {(patient.dateOfBirth || patient.sex || patient.ethnicity) && (
+              <div className="flex items-center flex-wrap gap-2 mt-1.5 text-sm text-muted-foreground" data-testid="text-patient-demographics">
+                {patient.dateOfBirth && !isNaN(parseISO(patient.dateOfBirth).getTime()) && (
+                  <span className="flex items-center gap-1" data-testid="text-patient-age">
+                    <User className="w-3.5 h-3.5" />
+                    {differenceInYears(new Date(), parseISO(patient.dateOfBirth))} yrs
+                  </span>
+                )}
+                {patient.sex && (
+                  <>
+                    <span className="w-px h-3.5 bg-border" />
+                    <span data-testid="text-patient-sex">{patient.sex}</span>
+                  </>
+                )}
+                {patient.ethnicity && (
+                  <>
+                    <span className="w-px h-3.5 bg-border" />
+                    <span data-testid="text-patient-ethnicity">{patient.ethnicity}</span>
+                  </>
+                )}
+                {patient.dateOfBirth && !isNaN(parseISO(patient.dateOfBirth).getTime()) && (
+                  <>
+                    <span className="w-px h-3.5 bg-border" />
+                    <span className="font-mono text-xs" data-testid="text-patient-dob">DOB: {format(parseISO(patient.dateOfBirth), 'MMM d, yyyy')}</span>
+                  </>
+                )}
+              </div>
+            )}
+            <div className="flex items-center gap-4 mt-1.5 text-sm text-muted-foreground">
               <span className="flex items-center gap-1.5">
                 <Clock className="w-4 h-4" />
                 {patient.appointmentTime}

@@ -5,10 +5,12 @@ A clinical pre-visit preparation tool that uses AI (RAG pipeline) to analyze pat
 
 ## Current State
 MVP complete. Features:
-- Dashboard showing today's patient schedule with prep status
+- Dashboard showing today's patient schedule with prep status and demographics
 - Patient detail view with AI-powered summary generation
 - Evidence panel showing source citations with highlighted quotes
-- 3 synthetic demo patients with medical records (notes, labs, imaging, medications)
+- 8 synthetic demo patients with rich longitudinal medical records (notes, labs, imaging, medications)
+- Patient demographics: age, sex, ethnicity displayed throughout UI
+- Serious patients include documented survival/prognosis data for LLM extraction
 
 ## Architecture
 - **Frontend**: React + Vite + TanStack Query + Tailwind CSS + Shadcn UI
@@ -30,6 +32,11 @@ MVP complete. Features:
 - `client/src/components/Layout.tsx` - App layout with sidebar
 
 ## Recent Changes
+- 2026-02-10: Added patient demographics (dateOfBirth, sex, ethnicity) to schema and UI
+  - 8 diverse synthetic patients with serious conditions (CHF, Lung Cancer, CKD, COPD, Type 1 Diabetes)
+  - Rich longitudinal records (5-8 docs per patient) with multiple lab readings over time
+  - Demographics displayed in Dashboard table, PatientView header, and PatientDashboardPage cards
+  - Serious patients include documented survival/prognosis data for LLM extraction
 - 2026-02-10: Added Personalized Patient Dashboard feature
   - Clinical Overview Panels (Presenting Issues, Documented Diagnosis, Prognosis/Plan)
   - Personalized charts for numeric metrics (labs, vitals) extracted from records via LLM

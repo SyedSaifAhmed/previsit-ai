@@ -13,8 +13,8 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
-import { Calendar, ChevronRight, AlertCircle } from "lucide-react";
-import { format } from "date-fns";
+import { Calendar, ChevronRight, AlertCircle, User } from "lucide-react";
+import { format, differenceInYears, parseISO } from "date-fns";
 
 export default function Dashboard() {
   const { data: patients, isLoading, error } = usePatients();
@@ -99,7 +99,21 @@ export default function Dashboard() {
                         <span className="font-semibold text-foreground group-hover:text-primary transition-colors">
                           {patient.name}
                         </span>
-                        <span className="text-xs text-muted-foreground font-mono">{patient.patientId}</span>
+                        <div className="flex items-center gap-1.5 text-xs text-muted-foreground">
+                          <span className="font-mono">{patient.patientId}</span>
+                          {patient.dateOfBirth && !isNaN(parseISO(patient.dateOfBirth).getTime()) && (
+                            <>
+                              <span className="text-muted-foreground/50">|</span>
+                              <span data-testid={`text-demographics-${patient.patientId}`}>{differenceInYears(new Date(), parseISO(patient.dateOfBirth))}{patient.sex ? patient.sex.charAt(0) : ''}</span>
+                            </>
+                          )}
+                          {patient.ethnicity && (
+                            <>
+                              <span className="text-muted-foreground/50">|</span>
+                              <span data-testid={`text-ethnicity-${patient.patientId}`}>{patient.ethnicity}</span>
+                            </>
+                          )}
+                        </div>
                       </div>
                     </TableCell>
                     <TableCell className="hidden md:table-cell text-muted-foreground">

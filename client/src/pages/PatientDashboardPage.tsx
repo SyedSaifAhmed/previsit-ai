@@ -4,7 +4,8 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
-import { LayoutDashboard, ChevronRight, Clock } from "lucide-react";
+import { LayoutDashboard, ChevronRight, Clock, User } from "lucide-react";
+import { differenceInYears, parseISO } from "date-fns";
 
 export default function PatientDashboardPage() {
   const { data: patients, isLoading } = usePatients();
@@ -37,8 +38,17 @@ export default function PatientDashboardPage() {
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-3">
-                  <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                  <div className="flex items-center flex-wrap gap-2 text-sm text-muted-foreground">
                     <Badge variant="secondary" className="font-mono text-xs">{patient.patientId}</Badge>
+                    {patient.dateOfBirth && !isNaN(parseISO(patient.dateOfBirth).getTime()) && (
+                      <span className="text-xs" data-testid={`text-age-${patient.patientId}`}>{differenceInYears(new Date(), parseISO(patient.dateOfBirth))} yrs</span>
+                    )}
+                    {patient.sex && (
+                      <span className="text-xs" data-testid={`text-sex-${patient.patientId}`}>{patient.sex}</span>
+                    )}
+                    {patient.ethnicity && (
+                      <span className="text-xs" data-testid={`text-ethnicity-${patient.patientId}`}>{patient.ethnicity}</span>
+                    )}
                   </div>
                   <div className="flex items-center gap-1.5 text-sm text-muted-foreground">
                     <Clock className="w-3.5 h-3.5" />
