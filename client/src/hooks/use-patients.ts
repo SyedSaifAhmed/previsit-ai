@@ -1,7 +1,7 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { api, buildUrl } from "@shared/routes";
 import { useToast } from "@/hooks/use-toast";
-import type { Patient, RecordItem, SummaryResponse } from "@shared/schema";
+import type { Patient, RecordItem, SummaryResponse, DashboardResponse } from "@shared/schema";
 
 // List all patients
 export function usePatients() {
@@ -77,6 +77,57 @@ export function useGenerateSummary(patientId: string) {
       toast({
         variant: "destructive",
         title: "Generation Failed",
+        description: error.message,
+      });
+    },
+  });
+}
+
+// Get cached dashboard
+export function usePatientDashboard(patientId: string) {
+  return useQuery<DashboardResponse | null>({
+    queryKey: [api.dashboard.get.path, patientId],
+    queryFn: async () => {
+      const url = buildUrl(api.dashboard.get.path, { id: patientId });
+      const res = await fetch(url);
+      if (res.status === 404) return null;
+      if (!res.ok) throw new Error("Failed to fetch dashboard");
+      return await res.json();
+    },
+    enabled: !!patientId,
+  });
+}
+
+// Generate dashboard
+export function useGenerateDashboard(patientId: string) {
+  const queryClient = useQueryClient();
+  const { toast } = useToast();
+
+  return useMutation({
+    mutationFn: async () => {
+      const url = buildUrl(api.dashboard.generate.path, { id: patientId });
+      const res = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+      });
+      if (!res.ok) {
+        const error = await res.json();
+        throw new Error(error.message || "Failed to generate dashboard");
+      }
+      return await res.json() as DashboardResponse;
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: [api.dashboard.get.path, patientId] });
+      queryClient.invalidateQueries({ queryKey: [api.patients.get.path, patientId] });
+      toast({
+        title: "Dashboard Generated",
+        description: "Patient dashboard has been created from records.",
+      });
+    },
+    onError: (error) => {
+      toast({
+        variant: "destructive",
+        title: "Dashboard Generation Failed",
         description: error.message,
       });
     },

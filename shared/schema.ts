@@ -12,6 +12,7 @@ export const patients = pgTable("patients", {
   visitReason: text("visit_reason").notNull(),
   status: text("status").notNull().default("Not prepped"), // 'Ready', 'New updates', 'Not prepped'
   summary: jsonb("summary").$type<SummaryResponse | null>(), // Store generated summary
+  dashboard: jsonb("dashboard").$type<DashboardResponse | null>(),
 });
 
 export const records = pgTable("records", {
@@ -92,6 +93,8 @@ export interface DashboardMetricDataPoint {
   value: number;
   unit: string;
   source_id: string;
+  chunk_id: string;
+  quote: string;
 }
 
 export interface DashboardMetric {

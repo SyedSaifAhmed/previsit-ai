@@ -7,9 +7,10 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ScrollArea } from "@/components/ui/scroll-area";
-import { ArrowLeft, Sparkles, FileText, AlertTriangle, Clock } from "lucide-react";
+import { ArrowLeft, Sparkles, FileText, AlertTriangle, Clock, LayoutDashboard } from "lucide-react";
 import { Link } from "wouter";
 import { EvidencePanel } from "@/components/EvidencePanel";
+import { PatientDashboard } from "@/components/PatientDashboard";
 import { format } from "date-fns";
 import type { Citation, RecordItem } from "@shared/schema";
 
@@ -21,7 +22,8 @@ export default function PatientView() {
   const { data: records, isLoading: isRecordsLoading } = usePatientRecords(patientId!);
   const { mutate: generateSummary, isPending: isGenerating } = useGenerateSummary(patientId!);
 
-  const [activeTab, setActiveTab] = useState("summary");
+  const initialTab = typeof window !== "undefined" && new URLSearchParams(window.location.search).get("tab") || "summary";
+  const [activeTab, setActiveTab] = useState(initialTab);
   
   // Evidence Panel State
   const [selectedCitation, setSelectedCitation] = useState<Citation | null>(null);
@@ -109,9 +111,13 @@ export default function PatientView() {
 
       {/* Main Content */}
       <Tabs value={activeTab} onValueChange={setActiveTab} className="flex-1">
-        <TabsList className="grid w-full md:w-[400px] grid-cols-2 mb-6">
-          <TabsTrigger value="summary">AI Summary</TabsTrigger>
-          <TabsTrigger value="records">Medical Records ({records?.length || 0})</TabsTrigger>
+        <TabsList className="grid w-full md:w-[500px] grid-cols-3 mb-6">
+          <TabsTrigger value="summary" data-testid="tab-summary">AI Summary</TabsTrigger>
+          <TabsTrigger value="dashboard" data-testid="tab-dashboard">
+            <LayoutDashboard className="w-4 h-4 mr-1.5" />
+            Dashboard
+          </TabsTrigger>
+          <TabsTrigger value="records" data-testid="tab-records">Medical Records ({records?.length || 0})</TabsTrigger>
         </TabsList>
 
         <TabsContent value="summary" className="space-y-6 animate-in fade-in slide-in-from-bottom-2 duration-500">
@@ -168,6 +174,15 @@ export default function PatientView() {
                ))}
              </div>
           )}
+        </TabsContent>
+
+        <TabsContent value="dashboard" className="animate-in fade-in slide-in-from-bottom-2 duration-500">
+          <PatientDashboard
+            patientId={patientId!}
+            onViewRecord={(recordId) => {
+              setActiveTab("records");
+            }}
+          />
         </TabsContent>
 
         <TabsContent value="records" className="animate-in fade-in slide-in-from-bottom-2 duration-500">

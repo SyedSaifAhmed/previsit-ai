@@ -7,6 +7,7 @@ import {
   type RecordItem,
   type Chunk,
   type SummaryResponse,
+  type DashboardResponse,
   type InsertPatient,
   type InsertRecord
 } from "@shared/schema";
@@ -18,6 +19,7 @@ export interface IStorage {
   getPatient(patientId: string): Promise<Patient | undefined>;
   createPatient(patient: InsertPatient): Promise<Patient>;
   updatePatientSummary(patientId: string, summary: SummaryResponse): Promise<Patient>;
+  updatePatientDashboard(patientId: string, dashboard: DashboardResponse): Promise<Patient>;
 
   // Records
   getRecords(patientId: string): Promise<RecordItem[]>;
@@ -49,6 +51,14 @@ export class DatabaseStorage implements IStorage {
   async updatePatientSummary(patientId: string, summary: SummaryResponse): Promise<Patient> {
     const [updated] = await db.update(patients)
       .set({ summary, status: "Ready" })
+      .where(eq(patients.patientId, patientId))
+      .returning();
+    return updated;
+  }
+
+  async updatePatientDashboard(patientId: string, dashboard: DashboardResponse): Promise<Patient> {
+    const [updated] = await db.update(patients)
+      .set({ dashboard })
       .where(eq(patients.patientId, patientId))
       .returning();
     return updated;

@@ -4,7 +4,7 @@ import { storage } from "./storage";
 import { api } from "@shared/routes";
 import { z } from "zod";
 import { db } from "./db";
-import { patients, records, chunks } from "@shared/schema";
+import { patients, records, chunks, type DashboardResponse } from "@shared/schema";
 import { eq } from "drizzle-orm";
 import OpenAI from "openai";
 
@@ -261,6 +261,115 @@ export async function registerRoutes(
     const record = await storage.getRecord(req.params.id);
     if (!record) return res.status(404).json({ message: "Record not found" });
     res.json(record);
+  });
+
+  // Dashboard GET - return cached dashboard
+  app.get(api.dashboard.get.path, async (req, res) => {
+    const patient = await storage.getPatient(req.params.id);
+    if (!patient) return res.status(404).json({ message: "Patient not found" });
+    if (!patient.dashboard) return res.status(404).json({ message: "Dashboard not yet generated" });
+    res.json(patient.dashboard);
+  });
+
+  // Dashboard POST - generate dashboard via LLM
+  app.post(api.dashboard.generate.path, async (req, res) => {
+    const patientId = req.params.id;
+    const patient = await storage.getPatient(patientId);
+    if (!patient) return res.status(404).json({ message: "Patient not found" });
+
+    const patientRecords = await storage.getRecords(patientId);
+    if (patientRecords.length === 0) {
+      const emptyDashboard: DashboardResponse = {
+        patient_id: patientId,
+        clinicalPanels: [
+          { title: "Presenting Issues", items: [{ text: "Not available in the record.", citations: [] }], available: false },
+          { title: "Documented Diagnosis", items: [{ text: "Not available in the record.", citations: [] }], available: false },
+          { title: "Documented Prognosis / Future Outlook / Plan", items: [{ text: "Not available in the record.", citations: [] }], available: false },
+        ],
+        metrics: [],
+      };
+      await storage.updatePatientDashboard(patientId, emptyDashboard);
+      return res.json(emptyDashboard);
+    }
+
+    let allChunks: any[] = [];
+    for (const rec of patientRecords) {
+      const chks = await storage.getChunksBySourceId(rec.sourceId);
+      allChunks.push(...chks);
+    }
+
+    const contextText = allChunks.map(c => `[SourceID: ${c.sourceId} | ChunkID: ${c.chunkId}]\n${c.text}`).join("\n\n---\n\n");
+
+    const dashboardSystemPrompt = `
+You are a specialized medical data extraction assistant. Your task is to extract structured dashboard data from patient records.
+
+NON-NEGOTIABLE RULES:
+1. STRICT GROUNDING: Only use data explicitly stated in the provided records. Do NOT infer, predict, or use external knowledge.
+2. CITATIONS: Every claim must include at least one citation with source_id, chunk_id, and a verbatim quote from the record.
+3. MISSING INFO: If information is not explicitly documented, set available=false and text="Not available in the record."
+4. Do NOT infer or predict diagnosis or prognosis. Only report what is explicitly documented.
+5. JSON OUTPUT: Return strict JSON matching the schema below. No markdown code blocks.
+
+JSON SCHEMA:
+{
+  "patient_id": "string",
+  "clinicalPanels": [
+    {
+      "title": "Presenting Issues",
+      "items": [{ "text": "string (copied/summarized from record)", "citations": [{ "source_id": "string", "chunk_id": "string", "quote": "verbatim excerpt" }] }],
+      "available": true/false
+    },
+    {
+      "title": "Documented Diagnosis",
+      "items": [...],
+      "available": true/false
+    },
+    {
+      "title": "Documented Prognosis / Future Outlook / Plan",
+      "items": [...],
+      "available": true/false
+    }
+  ],
+  "metrics": [
+    {
+      "label": "string (e.g. HbA1c, BP Systolic, LDL, etc.)",
+      "unit": "string (e.g. %, mg/dL, mmHg)",
+      "dataPoints": [
+        { "date": "YYYY-MM-DD", "value": number, "unit": "string", "source_id": "string", "chunk_id": "string", "quote": "verbatim excerpt showing the numeric value" }
+      ]
+    }
+  ]
+}
+
+METRIC EXTRACTION RULES:
+- Only extract numeric values that are explicitly stated with units in the records.
+- For blood pressure, split into separate "BP Systolic" and "BP Diastolic" metrics.
+- Each metric must have at least one data point with a date.
+- Sort data points chronologically within each metric.
+- Common metrics to look for: HbA1c, Glucose, LDL, HDL, Creatinine, TSH, Free T4, BP, Weight, BMI, Vitamin D.
+- Only include metrics that actually exist in the records. Do not fabricate values.
+- Each data point MUST include chunk_id and a verbatim quote from the record showing the numeric value. This is mandatory for citation integrity.
+`;
+
+    try {
+      const response = await openai.chat.completions.create({
+        model: "gpt-5.1",
+        messages: [
+          { role: "system", content: dashboardSystemPrompt },
+          { role: "user", content: `Patient ID: ${patientId}\n\nRECORDS:\n${contextText}` }
+        ],
+        response_format: { type: "json_object" },
+        max_completion_tokens: 8192,
+      });
+
+      const dashboardJson = JSON.parse(response.choices[0].message.content || "{}") as DashboardResponse;
+
+      await storage.updatePatientDashboard(patientId, dashboardJson);
+      res.json(dashboardJson);
+    } catch (error) {
+      console.error("Dashboard Generation Error:", error);
+      res.status(500).json({ message: "Failed to generate dashboard" });
+    }
   });
 
   app.post(api.patients.generateSummary.path, async (req, res) => {

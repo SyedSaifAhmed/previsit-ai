@@ -18,16 +18,24 @@ MVP complete. Features:
 - **No embeddings**: Summary generation passes all patient chunks directly to LLM (data volume is small enough)
 
 ## Key Files
-- `shared/schema.ts` - Database schema (patients, records, chunks) + API types
-- `shared/routes.ts` - API contract definitions
-- `server/routes.ts` - Backend routes + seed data + RAG summary generation
+- `shared/schema.ts` - Database schema (patients, records, chunks) + API types (incl. DashboardResponse)
+- `shared/routes.ts` - API contract definitions (incl. dashboard endpoints)
+- `server/routes.ts` - Backend routes + seed data + RAG summary generation + dashboard generation
 - `server/storage.ts` - Database storage interface
 - `client/src/pages/Dashboard.tsx` - Patient schedule view
-- `client/src/pages/PatientView.tsx` - Patient detail + AI summary
+- `client/src/pages/PatientView.tsx` - Patient detail + AI summary + Dashboard tab
+- `client/src/pages/PatientDashboardPage.tsx` - Patient dashboard selection page (sidebar nav)
+- `client/src/components/PatientDashboard.tsx` - Personalized patient dashboard with clinical panels + metric charts
 - `client/src/components/EvidencePanel.tsx` - Citation evidence drawer
 - `client/src/components/Layout.tsx` - App layout with sidebar
 
 ## Recent Changes
+- 2026-02-10: Added Personalized Patient Dashboard feature
+  - Clinical Overview Panels (Presenting Issues, Documented Diagnosis, Prognosis/Plan)
+  - Personalized charts for numeric metrics (labs, vitals) extracted from records via LLM
+  - All data strictly grounded in patient records with clickable citations
+  - Accessible from sidebar ("Patient Dashboards") and as tab in PatientView
+  - Uses recharts for line charts and data visualization
 - 2026-02-06: Switched from user's OPENAI_API_KEY to Replit AI Integration (no personal API key needed)
 - 2026-02-06: Removed unnecessary embedding generation from seed process
 - 2026-02-06: Updated model to gpt-5.1 with max_completion_tokens
