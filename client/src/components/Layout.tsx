@@ -9,7 +9,6 @@ export function Layout({ children }: { children: React.ReactNode }) {
     { href: "/", label: "Today's Schedule", icon: LayoutDashboard },
     { href: "/patients", label: "Patient List", icon: Users },
     { href: "/patient-dashboards", label: "Patient Dashboards", icon: HeartPulse },
-    { href: "/analytics", label: "Practice Analytics", icon: Activity },
     { href: "/settings", label: "Settings", icon: Settings },
   ];
 
