@@ -6,12 +6,15 @@ import { z } from "zod";
 
 export const patients = pgTable("patients", {
   id: serial("id").primaryKey(),
-  patientId: text("patient_id").notNull().unique(), // e.g. "PT-101"
+  patientId: text("patient_id").notNull().unique(),
   name: text("name").notNull(),
-  appointmentTime: text("appointment_time").notNull(), // Keep simple as string for demo
+  dateOfBirth: text("date_of_birth"),
+  sex: text("sex"),
+  ethnicity: text("ethnicity"),
+  appointmentTime: text("appointment_time").notNull(),
   visitReason: text("visit_reason").notNull(),
-  status: text("status").notNull().default("Not prepped"), // 'Ready', 'New updates', 'Not prepped'
-  summary: jsonb("summary").$type<SummaryResponse | null>(), // Store generated summary
+  status: text("status").notNull().default("Not prepped"),
+  summary: jsonb("summary").$type<SummaryResponse | null>(),
   dashboard: jsonb("dashboard").$type<DashboardResponse | null>(),
 });
 
