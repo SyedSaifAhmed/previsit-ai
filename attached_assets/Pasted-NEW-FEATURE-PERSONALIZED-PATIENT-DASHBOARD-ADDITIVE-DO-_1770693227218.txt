@@ -1,0 +1,116 @@
+NEW FEATURE: PERSONALIZED PATIENT DASHBOARD (ADDITIVE – DO NOT MODIFY EXISTING FEATURES)
+
+Add a new feature called “Patient Dashboard” that is accessible from:
+- The left sidebar (global navigation)
+- A new tab inside the Patient → Pre-Visit Prep page (alongside Summary and Records)
+
+The Patient Dashboard must be personalized per patient and generated ONLY from that patient’s existing records (synthetic demo data). It must follow the same strict grounding, citation, and read-only rules defined above.
+
+DASHBOARD GOALS
+- Provide a high-level, visual overview of the patient’s condition and history.
+- Surface structured insights and trends without replacing clinical judgment.
+- Every data point and statement must be traceable to a specific medical record or report.
+
+DASHBOARD CONTENT REQUIREMENTS
+
+1) Clinical Overview Panels (Textual, Grounded)
+Display the following panels ONLY if explicitly documented in the records:
+- Presenting Issues (as documented in notes)
+- Documented Diagnosis (ONLY if explicitly written; otherwise show “Not available in the record”)
+- Documented Prognosis / Future Outlook / Plan (ONLY if explicitly written; otherwise show “Not available in the record”)
+
+Each item in these panels:
+- Must be derived verbatim from records
+- Must include ≥1 clickable citation
+- Must follow the same citation rules as the Summary feature
+
+2) Personalized Charts & Visual Metrics
+Generate individual charts based on structured metrics available in the patient’s records, such as:
+- Lab values over time (e.g., HbA1c, LDL, Creatinine, etc.)
+- Vitals over time (e.g., blood pressure, weight, BMI)
+- Other relevant numeric clinical metrics found in the records
+
+Rules for charts:
+- Charts must be created ONLY if the underlying numeric data exists in the records.
+- Do NOT hallucinate metrics or values.
+- If no data exists for a metric, omit the chart entirely.
+- Use a simple charting library (e.g., Chart.js).
+- Each chart should be independent and shown in its own card.
+
+3) Click-Through Explainability (CRITICAL)
+Every chart and every individual data point must be clickable.
+
+When a doctor clicks:
+- A chart → open the Evidence Panel showing all source documents used for that chart.
+- A specific data point → open the Evidence Panel showing:
+  - The exact test report or record
+  - The date
+  - The verbatim excerpt containing that value
+  - A “Jump to full record” button
+
+This creates a trust loop:
+Dashboard → Click → Evidence → Jump to Record → Back to Dashboard.
+
+DATA EXTRACTION RULES FOR DASHBOARD
+- Prefer deterministic extraction (regex / parsing) for numeric lab and vital values.
+- Do NOT ask the LLM to invent or calculate numbers.
+- Store extracted datapoints with:
+  - metric_name
+  - date
+  - value
+  - unit (if available)
+  - source_id
+  - chunk_id
+  - verbatim quote
+
+If deterministic extraction fails, omit the chart.
+
+DASHBOARD JSON OUTPUT (FOR NARRATIVE PANELS ONLY)
+Use strict JSON (no free text) for dashboard narrative sections:
+
+{
+  "patient_id": "string",
+  "panels": [
+    {
+      "title": "Presenting Issues (Documented)",
+      "items": [
+        {
+          "claim": "string",
+          "citations": [
+            { "source_id": "string", "chunk_id": "string", "quote": "string" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Documented Diagnosis",
+      "items": [ ... ]  // or a single item: “Not available in the record.”
+    },
+    {
+      "title": "Documented Prognosis / Future Outlook (If Documented)",
+      "items": [ ... ]  // or a single item: “Not available in the record.”
+    }
+  ],
+  "warnings": []
+}
+
+DASHBOARD UX BEHAVIOR
+- If no patient is selected and the dashboard is clicked from the sidebar, show:
+  “Please select a patient from Today’s Schedule.”
+- If a patient is selected, load that patient’s personalized dashboard.
+- The dashboard must respect the same Evidence Panel and Jump-to-Record behavior as the Summary feature.
+
+API ADDITIONS (DO NOT REMOVE EXISTING ENDPOINTS)
+- GET /patient/{patient_id}/dashboard
+  Returns:
+   - Dashboard narrative panels JSON
+   - Extracted structured datapoints for charts (with citations)
+
+IMPLEMENTATION GUIDANCE
+- Implement dashboard in phases if needed:
+  Phase 1: Narrative panels with citations
+  Phase 2: 1–2 charts (e.g., HbA1c trend, BP trend)
+- Do NOT over-engineer.
+- Maintain demo stability and explainability.
+
+END OF NEW FEATURE ADDITION
