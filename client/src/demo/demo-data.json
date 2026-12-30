@@ -1,0 +1,4771 @@
+{
+ "patients": [
+  {
+   "id": 8,
+   "patientId": "PT-108",
+   "name": "Elena Rodriguez",
+   "dateOfBirth": "1973-04-17",
+   "sex": "Female",
+   "ethnicity": "Hispanic or Latino",
+   "appointmentTime": "08:30 AM",
+   "visitReason": "Type 1 Diabetes - Pump Management",
+   "status": "Ready",
+   "summary": {
+    "isSample": true,
+    "sections": [
+     {
+      "items": [
+       {
+        "claim": "HbA1c reached 6.9%, down from 7.3% in April.",
+        "citations": [
+         {
+          "quote": "HbA1c: 6.9% (Improved from 7.3%)",
+          "chunk_id": "CHK-DOC-108-06-01",
+          "source_id": "DOC-108-06"
+         }
+        ]
+       },
+       {
+        "claim": "Time in Range rose to 72%, passing the 70% goal.",
+        "citations": [
+         {
+          "quote": "Time in Range: 72% (improved from 62%).",
+          "chunk_id": "CHK-DOC-108-05-01",
+          "source_id": "DOC-108-05"
+         },
+         {
+          "quote": "Target TIR >70%.",
+          "chunk_id": "CHK-DOC-108-03-01",
+          "source_id": "DOC-108-03"
+         }
+        ]
+       },
+       {
+        "claim": "No hypoglycemic emergencies were reported.",
+        "citations": [
+         {
+          "quote": "No hypoglycemic emergencies.",
+          "chunk_id": "CHK-DOC-108-05-01",
+          "source_id": "DOC-108-05"
+         }
+        ]
+       }
+      ],
+      "title": "What changed since last visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "HbA1c improved from 7.9% to 6.9% between January and August 2025.",
+        "citations": [
+         {
+          "quote": "HbA1c: 7.9%",
+          "chunk_id": "CHK-DOC-108-02-01",
+          "source_id": "DOC-108-02"
+         },
+         {
+          "quote": "HbA1c: 6.9%",
+          "chunk_id": "CHK-DOC-108-06-01",
+          "source_id": "DOC-108-06"
+         }
+        ]
+       },
+       {
+        "claim": "Time below range fell from 8% to 3%.",
+        "citations": [
+         {
+          "quote": "Time below range (<70): 8% - significant hypoglycemia concern.",
+          "chunk_id": "CHK-DOC-108-01-01",
+          "source_id": "DOC-108-01"
+         },
+         {
+          "quote": "Time below range: 3%.",
+          "chunk_id": "CHK-DOC-108-05-01",
+          "source_id": "DOC-108-05"
+         }
+        ]
+       },
+       {
+        "claim": "Kidney function is normal and steady.",
+        "citations": [
+         {
+          "quote": "eGFR: 98 mL/min",
+          "chunk_id": "CHK-DOC-108-02-01",
+          "source_id": "DOC-108-02"
+         },
+         {
+          "quote": "eGFR: 100 mL/min",
+          "chunk_id": "CHK-DOC-108-06-01",
+          "source_id": "DOC-108-06"
+         }
+        ]
+       }
+      ],
+      "title": "Key trends over time"
+     },
+     {
+      "items": [
+       {
+        "claim": "Uses a Tandem t:slim X2 pump with a Dexcom G7 sensor.",
+        "citations": [
+         {
+          "quote": "On insulin pump therapy (Tandem t:slim X2) with Dexcom G7 CGM.",
+          "chunk_id": "CHK-DOC-108-01-01",
+          "source_id": "DOC-108-01"
+         }
+        ]
+       },
+       {
+        "claim": "Mild diabetic retinopathy is stable.",
+        "citations": [
+         {
+          "quote": "Annual eye exam: Stable mild NPDR, no progression.",
+          "chunk_id": "CHK-DOC-108-05-01",
+          "source_id": "DOC-108-05"
+         }
+        ]
+       },
+       {
+        "claim": "Fewer low blood sugar episodes since Control-IQ was turned on.",
+        "citations": [
+         {
+          "quote": "Patient reports fewer hypoglycemic episodes since Control-IQ activated.",
+          "chunk_id": "CHK-DOC-108-03-01",
+          "source_id": "DOC-108-03"
+         }
+        ]
+       }
+      ],
+      "title": "Important context for the upcoming visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "The ophthalmology follow-up planned in August is not in the record.",
+        "citations": [
+         {
+          "quote": "Ophthalmology follow-up in 6 months.",
+          "chunk_id": "CHK-DOC-108-05-01",
+          "source_id": "DOC-108-05"
+         }
+        ]
+       },
+       {
+        "claim": "Current pump settings, such as basal rates and carb ratios: Not available in the record.",
+        "citations": []
+       }
+      ],
+      "title": "Missing or unclear information"
+     }
+    ],
+    "warnings": [],
+    "patient_id": "PT-108"
+   },
+   "dashboard": {
+    "metrics": [
+     {
+      "unit": "%",
+      "label": "HbA1c",
+      "dataPoints": [
+       {
+        "date": "2025-01-10",
+        "unit": "%",
+        "quote": "HbA1c: 7.9%",
+        "value": 7.9,
+        "chunk_id": "CHK-DOC-108-01-01",
+        "source_id": "DOC-108-01"
+       },
+       {
+        "date": "2025-04-15",
+        "unit": "%",
+        "quote": "HbA1c: 7.3%",
+        "value": 7.3,
+        "chunk_id": "CHK-DOC-108-03-01",
+        "source_id": "DOC-108-03"
+       },
+       {
+        "date": "2025-08-10",
+        "unit": "%",
+        "quote": "HbA1c: 6.9%",
+        "value": 6.9,
+        "chunk_id": "CHK-DOC-108-05-01",
+        "source_id": "DOC-108-05"
+       }
+      ]
+     },
+     {
+      "unit": "%",
+      "label": "Time in Range",
+      "dataPoints": [
+       {
+        "date": "2025-01-10",
+        "unit": "%",
+        "quote": "Time in Range (70-180 mg/dL): 52%",
+        "value": 52,
+        "chunk_id": "CHK-DOC-108-01-01",
+        "source_id": "DOC-108-01"
+       },
+       {
+        "date": "2025-04-15",
+        "unit": "%",
+        "quote": "Time in Range: 62%",
+        "value": 62,
+        "chunk_id": "CHK-DOC-108-03-01",
+        "source_id": "DOC-108-03"
+       },
+       {
+        "date": "2025-08-10",
+        "unit": "%",
+        "quote": "Time in Range: 72%",
+        "value": 72,
+        "chunk_id": "CHK-DOC-108-05-01",
+        "source_id": "DOC-108-05"
+       }
+      ]
+     },
+     {
+      "unit": "%",
+      "label": "Time Below Range",
+      "dataPoints": [
+       {
+        "date": "2025-01-10",
+        "unit": "%",
+        "quote": "Time below range (<70): 8%",
+        "value": 8,
+        "chunk_id": "CHK-DOC-108-01-01",
+        "source_id": "DOC-108-01"
+       },
+       {
+        "date": "2025-04-15",
+        "unit": "%",
+        "quote": "Time below range: 4%",
+        "value": 4,
+        "chunk_id": "CHK-DOC-108-03-01",
+        "source_id": "DOC-108-03"
+       },
+       {
+        "date": "2025-08-10",
+        "unit": "%",
+        "quote": "Time below range: 3%",
+        "value": 3,
+        "chunk_id": "CHK-DOC-108-05-01",
+        "source_id": "DOC-108-05"
+       }
+      ]
+     },
+     {
+      "unit": "mg/dL",
+      "label": "Glucose",
+      "dataPoints": [
+       {
+        "date": "2025-01-10",
+        "unit": "mg/dL",
+        "quote": "Fasting glucose: 155 mg/dL",
+        "value": 155,
+        "chunk_id": "CHK-DOC-108-01-01",
+        "source_id": "DOC-108-01"
+       },
+       {
+        "date": "2025-04-15",
+        "unit": "mg/dL",
+        "quote": "Fasting Glucose: 138 mg/dL",
+        "value": 138,
+        "chunk_id": "CHK-DOC-108-04-01",
+        "source_id": "DOC-108-04"
+       },
+       {
+        "date": "2025-08-10",
+        "unit": "mg/dL",
+        "quote": "Fasting Glucose: 125 mg/dL",
+        "value": 125,
+        "chunk_id": "CHK-DOC-108-06-01",
+        "source_id": "DOC-108-06"
+       }
+      ]
+     },
+     {
+      "unit": "mg/dL",
+      "label": "LDL",
+      "dataPoints": [
+       {
+        "date": "2025-01-10",
+        "unit": "mg/dL",
+        "quote": "LDL: 110 mg/dL",
+        "value": 110,
+        "chunk_id": "CHK-DOC-108-02-01",
+        "source_id": "DOC-108-02"
+       },
+       {
+        "date": "2025-08-10",
+        "unit": "mg/dL",
+        "quote": "LDL: 105 mg/dL",
+        "value": 105,
+        "chunk_id": "CHK-DOC-108-06-01",
+        "source_id": "DOC-108-06"
+       }
+      ]
+     },
+     {
+      "unit": "mL/min",
+      "label": "eGFR",
+      "dataPoints": [
+       {
+        "date": "2025-01-10",
+        "unit": "mL/min",
+        "quote": "eGFR: 98 mL/min",
+        "value": 98,
+        "chunk_id": "CHK-DOC-108-02-01",
+        "source_id": "DOC-108-02"
+       },
+       {
+        "date": "2025-04-15",
+        "unit": "mL/min",
+        "quote": "eGFR: 99 mL/min",
+        "value": 99,
+        "chunk_id": "CHK-DOC-108-04-01",
+        "source_id": "DOC-108-04"
+       },
+       {
+        "date": "2025-08-10",
+        "unit": "mL/min",
+        "quote": "eGFR: 100 mL/min",
+        "value": 100,
+        "chunk_id": "CHK-DOC-108-06-01",
+        "source_id": "DOC-108-06"
+       }
+      ]
+     }
+    ],
+    "isSample": true,
+    "patient_id": "PT-108",
+    "clinicalPanels": [
+     {
+      "items": [
+       {
+        "text": "Variable blood sugar with frequent lows in January",
+        "citations": [
+         {
+          "quote": "Suboptimal glycemic control with too much variability. Hypoglycemia frequency too high.",
+          "chunk_id": "CHK-DOC-108-01-01",
+          "source_id": "DOC-108-01"
+         }
+        ]
+       }
+      ],
+      "title": "Presenting Issues",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Type 1 Diabetes, diagnosed at age 14",
+        "citations": [
+         {
+          "quote": "T1D diagnosed at age 14.",
+          "chunk_id": "CHK-DOC-108-01-01",
+          "source_id": "DOC-108-01"
+         }
+        ]
+       },
+       {
+        "text": "Mild non-proliferative diabetic retinopathy",
+        "citations": [
+         {
+          "quote": "Mild non-proliferative diabetic retinopathy.",
+          "chunk_id": "CHK-DOC-108-01-01",
+          "source_id": "DOC-108-01"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Diagnosis",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Continue current pump settings",
+        "citations": [
+         {
+          "quote": "Continue current insulin pump settings.",
+          "chunk_id": "CHK-DOC-108-05-01",
+          "source_id": "DOC-108-05"
+         }
+        ]
+       },
+       {
+        "text": "Annual labs and ophthalmology follow-up",
+        "citations": [
+         {
+          "quote": "Annual comprehensive labs. Ophthalmology follow-up in 6 months.",
+          "chunk_id": "CHK-DOC-108-05-01",
+          "source_id": "DOC-108-05"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Prognosis / Future Outlook / Plan",
+      "available": true
+     }
+    ],
+    "predictiveAnalytics": {
+     "trendSignals": [
+      {
+       "summary": "Down from 7.9% to 6.9%.",
+       "citations": [
+        {
+         "quote": "HbA1c: 7.9%",
+         "chunk_id": "CHK-DOC-108-01-01",
+         "source_id": "DOC-108-01"
+        },
+        {
+         "quote": "HbA1c: 6.9%",
+         "chunk_id": "CHK-DOC-108-05-01",
+         "source_id": "DOC-108-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "HbA1c"
+      },
+      {
+       "summary": "Up from 52% to 72%.",
+       "citations": [
+        {
+         "quote": "Time in Range (70-180 mg/dL): 52%",
+         "chunk_id": "CHK-DOC-108-01-01",
+         "source_id": "DOC-108-01"
+        },
+        {
+         "quote": "Time in Range: 72%",
+         "chunk_id": "CHK-DOC-108-05-01",
+         "source_id": "DOC-108-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "Time in Range"
+      },
+      {
+       "summary": "Down from 8% to 3%.",
+       "citations": [
+        {
+         "quote": "Time below range (<70): 8%",
+         "chunk_id": "CHK-DOC-108-01-01",
+         "source_id": "DOC-108-01"
+        },
+        {
+         "quote": "Time below range: 3%",
+         "chunk_id": "CHK-DOC-108-05-01",
+         "source_id": "DOC-108-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "Time Below Range"
+      }
+     ],
+     "riskStatements": [
+      {
+       "citations": [
+        {
+         "quote": "Time below range (<70): 8% - significant hypoglycemia concern.",
+         "chunk_id": "CHK-DOC-108-01-01",
+         "source_id": "DOC-108-01"
+        },
+        {
+         "quote": "Time below range: 3%.",
+         "chunk_id": "CHK-DOC-108-05-01",
+         "source_id": "DOC-108-05"
+        }
+       ],
+       "condition": "Hypoglycemia",
+       "riskLevel": "low",
+       "statement": "Flagged as a significant concern in January at 8% of time below range. Now 3%, with no emergencies."
+      }
+     ]
+    },
+    "demographicComparisons": {
+     "summary": "HbA1c and kidney function are at target. LDL is slightly above target.",
+     "comparisons": [
+      {
+       "unit": "%",
+       "citations": [
+        {
+         "quote": "HbA1c: 6.9%",
+         "chunk_id": "CHK-DOC-108-05-01",
+         "source_id": "DOC-108-05"
+        },
+        {
+         "quote": "HbA1c target < 7.0% for most adults with diabetes.",
+         "chunk_id": "REF-GUIDELINES-001",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "at_target",
+       "metricLabel": "HbA1c",
+       "patientValue": 6.9,
+       "referenceMean": null,
+       "interpretation": "Under the 7.0% target.",
+       "referenceRange": "< 7.0%",
+       "demographicGroup": "Hispanic or Latino female, early 50s"
+      },
+      {
+       "unit": "mg/dL",
+       "citations": [
+        {
+         "quote": "LDL: 105 mg/dL",
+         "chunk_id": "CHK-DOC-108-06-01",
+         "source_id": "DOC-108-06"
+        },
+        {
+         "quote": "LDL cholesterol target < 100 mg/dL for diabetic patients",
+         "chunk_id": "REF-GUIDELINES-001",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "above_target",
+       "metricLabel": "LDL",
+       "patientValue": 105,
+       "referenceMean": null,
+       "interpretation": "Slightly above the target for patients with diabetes.",
+       "referenceRange": "< 100 mg/dL",
+       "demographicGroup": "Hispanic or Latino female, early 50s"
+      },
+      {
+       "unit": "mL/min",
+       "citations": [
+        {
+         "quote": "eGFR: 100 mL/min",
+         "chunk_id": "CHK-DOC-108-06-01",
+         "source_id": "DOC-108-06"
+        },
+        {
+         "quote": "eGFR normal > 90 mL/min/1.73m2.",
+         "chunk_id": "REF-GUIDELINES-003",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "within_range",
+       "metricLabel": "eGFR",
+       "patientValue": 100,
+       "referenceMean": null,
+       "interpretation": "Normal kidney function.",
+       "referenceRange": "> 90 mL/min",
+       "demographicGroup": "Hispanic or Latino female, early 50s"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 1,
+   "patientId": "PT-101",
+   "name": "John Doe",
+   "dateOfBirth": "1963-03-15",
+   "sex": "Male",
+   "ethnicity": "Black or African American",
+   "appointmentTime": "09:00 AM",
+   "visitReason": "Diabetes & Hypertension Follow-up",
+   "status": "Ready",
+   "summary": {
+    "isSample": true,
+    "sections": [
+     {
+      "items": [
+       {
+        "claim": "HbA1c fell to 6.8% from 7.4% in June.",
+        "citations": [
+         {
+          "quote": "HbA1c: 6.8% (Improved from 7.4%)",
+          "chunk_id": "CHK-DOC-101-05-01",
+          "source_id": "DOC-101-05"
+         }
+        ]
+       },
+       {
+        "claim": "Lisinopril was increased to 20mg daily for blood pressure control.",
+        "citations": [
+         {
+          "quote": "Increase Lisinopril to 20mg daily for better BP control.",
+          "chunk_id": "CHK-DOC-101-06-01",
+          "source_id": "DOC-101-06"
+         }
+        ]
+       },
+       {
+        "claim": "Patient reports better diet and is walking 20 minutes daily.",
+        "citations": [
+         {
+          "quote": "Patient reports better dietary compliance. Walking 20 min daily.",
+          "chunk_id": "CHK-DOC-101-06-01",
+          "source_id": "DOC-101-06"
+         }
+        ]
+       }
+      ],
+      "title": "What changed since last visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "HbA1c improved steadily from 7.8% to 6.8% between March and November 2025.",
+        "citations": [
+         {
+          "quote": "HbA1c is 7.8%",
+          "chunk_id": "CHK-DOC-101-01-01",
+          "source_id": "DOC-101-01"
+         },
+         {
+          "quote": "HbA1c: 6.8%",
+          "chunk_id": "CHK-DOC-101-05-01",
+          "source_id": "DOC-101-05"
+         }
+        ]
+       },
+       {
+        "claim": "Blood pressure came down from 152/95 to 135/85.",
+        "citations": [
+         {
+          "quote": "BP: 152/95",
+          "chunk_id": "CHK-DOC-101-01-01",
+          "source_id": "DOC-101-01"
+         },
+         {
+          "quote": "BP: 135/85",
+          "chunk_id": "CHK-DOC-101-06-01",
+          "source_id": "DOC-101-06"
+         }
+        ]
+       },
+       {
+        "claim": "LDL dropped from 145 to 118 mg/dL, with atorvastatin added in June.",
+        "citations": [
+         {
+          "quote": "LDL: 145 mg/dL",
+          "chunk_id": "CHK-DOC-101-01-01",
+          "source_id": "DOC-101-01"
+         },
+         {
+          "quote": "Add Atorvastatin 20mg daily.",
+          "chunk_id": "CHK-DOC-101-03-01",
+          "source_id": "DOC-101-03"
+         },
+         {
+          "quote": "LDL: 118 mg/dL (Improved on statin)",
+          "chunk_id": "CHK-DOC-101-05-01",
+          "source_id": "DOC-101-05"
+         }
+        ]
+       },
+       {
+        "claim": "eGFR drifted slightly lower, from 82 to 78 mL/min.",
+        "citations": [
+         {
+          "quote": "eGFR: 82 mL/min",
+          "chunk_id": "CHK-DOC-101-01-01",
+          "source_id": "DOC-101-01"
+         },
+         {
+          "quote": "eGFR: 78 mL/min",
+          "chunk_id": "CHK-DOC-101-05-01",
+          "source_id": "DOC-101-05"
+         }
+        ]
+       }
+      ],
+      "title": "Key trends over time"
+     },
+     {
+      "items": [
+       {
+        "claim": "Mild shortness of breath on exertion was reported at the October cardiology consult.",
+        "citations": [
+         {
+          "quote": "Patient complains of mild shortness of breath on exertion.",
+          "chunk_id": "CHK-DOC-101-04-01",
+          "source_id": "DOC-101-04"
+         }
+        ]
+       },
+       {
+        "claim": "Echo showed normal LVEF with mild left ventricular hypertrophy.",
+        "citations": [
+         {
+          "quote": "Echo: LVEF 55% (normal). Mild left ventricular hypertrophy consistent with longstanding hypertension.",
+          "chunk_id": "CHK-DOC-101-04-01",
+          "source_id": "DOC-101-04"
+         }
+        ]
+       },
+       {
+        "claim": "Chest X-ray noted borderline cardiomegaly.",
+        "citations": [
+         {
+          "quote": "Borderline cardiomegaly. No acute cardiopulmonary disease.",
+          "chunk_id": "CHK-DOC-101-08-01",
+          "source_id": "DOC-101-08"
+         }
+        ]
+       }
+      ],
+      "title": "Important context for the upcoming visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "No stress test result is in the record. It was planned only if symptoms persisted.",
+        "citations": [
+         {
+          "quote": "Will order Stress Test if symptoms persist.",
+          "chunk_id": "CHK-DOC-101-04-01",
+          "source_id": "DOC-101-04"
+         }
+        ]
+       },
+       {
+        "claim": "The November note does not say whether the shortness of breath resolved.",
+        "citations": []
+       },
+       {
+        "claim": "No outcome is recorded for the dietitian referral.",
+        "citations": [
+         {
+          "quote": "Refer to dietitian.",
+          "chunk_id": "CHK-DOC-101-01-01",
+          "source_id": "DOC-101-01"
+         }
+        ]
+       }
+      ],
+      "title": "Missing or unclear information"
+     }
+    ],
+    "warnings": [
+     "Shortness of breath on exertion (Oct 2025) has no documented follow-up."
+    ],
+    "patient_id": "PT-101"
+   },
+   "dashboard": {
+    "metrics": [
+     {
+      "unit": "%",
+      "label": "HbA1c",
+      "dataPoints": [
+       {
+        "date": "2025-03-10",
+        "unit": "%",
+        "quote": "HbA1c is 7.8%",
+        "value": 7.8,
+        "chunk_id": "CHK-DOC-101-01-01",
+        "source_id": "DOC-101-01"
+       },
+       {
+        "date": "2025-06-15",
+        "unit": "%",
+        "quote": "HbA1c: 7.4%",
+        "value": 7.4,
+        "chunk_id": "CHK-DOC-101-02-01",
+        "source_id": "DOC-101-02"
+       },
+       {
+        "date": "2025-11-12",
+        "unit": "%",
+        "quote": "HbA1c: 6.8%",
+        "value": 6.8,
+        "chunk_id": "CHK-DOC-101-05-01",
+        "source_id": "DOC-101-05"
+       }
+      ]
+     },
+     {
+      "unit": "mmHg",
+      "label": "BP Systolic",
+      "dataPoints": [
+       {
+        "date": "2025-03-10",
+        "unit": "mmHg",
+        "quote": "BP: 152/95",
+        "value": 152,
+        "chunk_id": "CHK-DOC-101-01-01",
+        "source_id": "DOC-101-01"
+       },
+       {
+        "date": "2025-06-15",
+        "unit": "mmHg",
+        "quote": "BP at visit: 148/92",
+        "value": 148,
+        "chunk_id": "CHK-DOC-101-02-01",
+        "source_id": "DOC-101-02"
+       },
+       {
+        "date": "2025-10-01",
+        "unit": "mmHg",
+        "quote": "BP: 140/88",
+        "value": 140,
+        "chunk_id": "CHK-DOC-101-04-01",
+        "source_id": "DOC-101-04"
+       },
+       {
+        "date": "2025-11-12",
+        "unit": "mmHg",
+        "quote": "BP: 135/85",
+        "value": 135,
+        "chunk_id": "CHK-DOC-101-06-01",
+        "source_id": "DOC-101-06"
+       }
+      ]
+     },
+     {
+      "unit": "mmHg",
+      "label": "BP Diastolic",
+      "dataPoints": [
+       {
+        "date": "2025-03-10",
+        "unit": "mmHg",
+        "quote": "BP: 152/95",
+        "value": 95,
+        "chunk_id": "CHK-DOC-101-01-01",
+        "source_id": "DOC-101-01"
+       },
+       {
+        "date": "2025-06-15",
+        "unit": "mmHg",
+        "quote": "BP at visit: 148/92",
+        "value": 92,
+        "chunk_id": "CHK-DOC-101-02-01",
+        "source_id": "DOC-101-02"
+       },
+       {
+        "date": "2025-10-01",
+        "unit": "mmHg",
+        "quote": "BP: 140/88",
+        "value": 88,
+        "chunk_id": "CHK-DOC-101-04-01",
+        "source_id": "DOC-101-04"
+       },
+       {
+        "date": "2025-11-12",
+        "unit": "mmHg",
+        "quote": "BP: 135/85",
+        "value": 85,
+        "chunk_id": "CHK-DOC-101-06-01",
+        "source_id": "DOC-101-06"
+       }
+      ]
+     },
+     {
+      "unit": "mg/dL",
+      "label": "LDL",
+      "dataPoints": [
+       {
+        "date": "2025-03-10",
+        "unit": "mg/dL",
+        "quote": "LDL: 145 mg/dL",
+        "value": 145,
+        "chunk_id": "CHK-DOC-101-01-01",
+        "source_id": "DOC-101-01"
+       },
+       {
+        "date": "2025-06-15",
+        "unit": "mg/dL",
+        "quote": "LDL: 138 mg/dL",
+        "value": 138,
+        "chunk_id": "CHK-DOC-101-02-01",
+        "source_id": "DOC-101-02"
+       },
+       {
+        "date": "2025-11-12",
+        "unit": "mg/dL",
+        "quote": "LDL: 118 mg/dL",
+        "value": 118,
+        "chunk_id": "CHK-DOC-101-05-01",
+        "source_id": "DOC-101-05"
+       }
+      ]
+     },
+     {
+      "unit": "mg/dL",
+      "label": "Glucose",
+      "dataPoints": [
+       {
+        "date": "2025-03-10",
+        "unit": "mg/dL",
+        "quote": "Fasting glucose 135 mg/dL",
+        "value": 135,
+        "chunk_id": "CHK-DOC-101-01-01",
+        "source_id": "DOC-101-01"
+       },
+       {
+        "date": "2025-06-15",
+        "unit": "mg/dL",
+        "quote": "Glucose: 125 mg/dL",
+        "value": 125,
+        "chunk_id": "CHK-DOC-101-02-01",
+        "source_id": "DOC-101-02"
+       },
+       {
+        "date": "2025-11-12",
+        "unit": "mg/dL",
+        "quote": "Glucose: 110 mg/dL",
+        "value": 110,
+        "chunk_id": "CHK-DOC-101-05-01",
+        "source_id": "DOC-101-05"
+       }
+      ]
+     },
+     {
+      "unit": "mL/min",
+      "label": "eGFR",
+      "dataPoints": [
+       {
+        "date": "2025-03-10",
+        "unit": "mL/min",
+        "quote": "eGFR: 82 mL/min",
+        "value": 82,
+        "chunk_id": "CHK-DOC-101-01-01",
+        "source_id": "DOC-101-01"
+       },
+       {
+        "date": "2025-06-15",
+        "unit": "mL/min",
+        "quote": "eGFR: 80 mL/min",
+        "value": 80,
+        "chunk_id": "CHK-DOC-101-02-01",
+        "source_id": "DOC-101-02"
+       },
+       {
+        "date": "2025-11-12",
+        "unit": "mL/min",
+        "quote": "eGFR: 78 mL/min",
+        "value": 78,
+        "chunk_id": "CHK-DOC-101-05-01",
+        "source_id": "DOC-101-05"
+       }
+      ]
+     }
+    ],
+    "isSample": true,
+    "patient_id": "PT-101",
+    "clinicalPanels": [
+     {
+      "items": [
+       {
+        "text": "Mild shortness of breath on exertion",
+        "citations": [
+         {
+          "quote": "Patient complains of mild shortness of breath on exertion.",
+          "chunk_id": "CHK-DOC-101-04-01",
+          "source_id": "DOC-101-04"
+         }
+        ]
+       },
+       {
+        "text": "Poor dietary adherence at first visit, improved by November",
+        "citations": [
+         {
+          "quote": "Patient reports poor dietary adherence.",
+          "chunk_id": "CHK-DOC-101-01-01",
+          "source_id": "DOC-101-01"
+         },
+         {
+          "quote": "Patient reports better dietary compliance.",
+          "chunk_id": "CHK-DOC-101-06-01",
+          "source_id": "DOC-101-06"
+         }
+        ]
+       }
+      ],
+      "title": "Presenting Issues",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Type 2 Diabetes",
+        "citations": [
+         {
+          "quote": "Metformin 1000mg - Twice daily (for Type 2 Diabetes)",
+          "chunk_id": "CHK-DOC-101-07-01",
+          "source_id": "DOC-101-07"
+         }
+        ]
+       },
+       {
+        "text": "Hypertension",
+        "citations": [
+         {
+          "quote": "Lisinopril 20mg - Once daily (for Hypertension)",
+          "chunk_id": "CHK-DOC-101-07-01",
+          "source_id": "DOC-101-07"
+         }
+        ]
+       },
+       {
+        "text": "Hyperlipidemia",
+        "citations": [
+         {
+          "quote": "Atorvastatin 20mg - Once daily at bedtime (for Hyperlipidemia)",
+          "chunk_id": "CHK-DOC-101-07-01",
+          "source_id": "DOC-101-07"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Diagnosis",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Continue current regimen with lisinopril at 20mg daily",
+        "citations": [
+         {
+          "quote": "Continue current regimen. Increase Lisinopril to 20mg daily for better BP control.",
+          "chunk_id": "CHK-DOC-101-06-01",
+          "source_id": "DOC-101-06"
+         }
+        ]
+       },
+       {
+        "text": "Recheck in 3 months",
+        "citations": [
+         {
+          "quote": "Recheck in 3 months.",
+          "chunk_id": "CHK-DOC-101-06-01",
+          "source_id": "DOC-101-06"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Prognosis / Future Outlook / Plan",
+      "available": true
+     }
+    ],
+    "predictiveAnalytics": {
+     "trendSignals": [
+      {
+       "summary": "Down from 7.8% to 6.8% over eight months.",
+       "citations": [
+        {
+         "quote": "HbA1c is 7.8%",
+         "chunk_id": "CHK-DOC-101-01-01",
+         "source_id": "DOC-101-01"
+        },
+        {
+         "quote": "HbA1c: 6.8%",
+         "chunk_id": "CHK-DOC-101-05-01",
+         "source_id": "DOC-101-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "HbA1c"
+      },
+      {
+       "summary": "Down from 152 to 135 mmHg.",
+       "citations": [
+        {
+         "quote": "BP: 152/95",
+         "chunk_id": "CHK-DOC-101-01-01",
+         "source_id": "DOC-101-01"
+        },
+        {
+         "quote": "BP: 135/85",
+         "chunk_id": "CHK-DOC-101-06-01",
+         "source_id": "DOC-101-06"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "BP Systolic"
+      },
+      {
+       "summary": "Down from 145 to 118 mg/dL.",
+       "citations": [
+        {
+         "quote": "LDL: 145 mg/dL",
+         "chunk_id": "CHK-DOC-101-01-01",
+         "source_id": "DOC-101-01"
+        },
+        {
+         "quote": "LDL: 118 mg/dL",
+         "chunk_id": "CHK-DOC-101-05-01",
+         "source_id": "DOC-101-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "LDL"
+      }
+     ],
+     "riskStatements": []
+    },
+    "demographicComparisons": {
+     "summary": "Blood sugar is at target. Blood pressure and LDL are improving but remain above target.",
+     "comparisons": [
+      {
+       "unit": "%",
+       "citations": [
+        {
+         "quote": "HbA1c: 6.8%",
+         "chunk_id": "CHK-DOC-101-05-01",
+         "source_id": "DOC-101-05"
+        },
+        {
+         "quote": "HbA1c target < 7.0% for most adults with diabetes.",
+         "chunk_id": "REF-GUIDELINES-001",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "at_target",
+       "metricLabel": "HbA1c",
+       "patientValue": 6.8,
+       "referenceMean": null,
+       "interpretation": "Latest HbA1c is under the 7.0% target.",
+       "referenceRange": "< 7.0%",
+       "demographicGroup": "Black or African American male, early 60s"
+      },
+      {
+       "unit": "mmHg",
+       "citations": [
+        {
+         "quote": "BP: 135/85",
+         "chunk_id": "CHK-DOC-101-06-01",
+         "source_id": "DOC-101-06"
+        },
+        {
+         "quote": "Target for most adults with hypertension: < 130/80 mmHg.",
+         "chunk_id": "REF-GUIDELINES-002",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "above_target",
+       "metricLabel": "BP Systolic",
+       "patientValue": 135,
+       "referenceMean": null,
+       "interpretation": "Improved, but still above the 130 mmHg target.",
+       "referenceRange": "< 130 mmHg",
+       "demographicGroup": "Black or African American male, early 60s"
+      },
+      {
+       "unit": "mg/dL",
+       "citations": [
+        {
+         "quote": "LDL: 118 mg/dL",
+         "chunk_id": "CHK-DOC-101-05-01",
+         "source_id": "DOC-101-05"
+        },
+        {
+         "quote": "LDL cholesterol target < 100 mg/dL for diabetic patients",
+         "chunk_id": "REF-GUIDELINES-001",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "above_target",
+       "metricLabel": "LDL",
+       "patientValue": 118,
+       "referenceMean": null,
+       "interpretation": "Lower on a statin, but above the target for patients with diabetes.",
+       "referenceRange": "< 100 mg/dL",
+       "demographicGroup": "Black or African American male, early 60s"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 2,
+   "patientId": "PT-102",
+   "name": "Jane Smith",
+   "dateOfBirth": "1981-07-22",
+   "sex": "Female",
+   "ethnicity": "White",
+   "appointmentTime": "10:30 AM",
+   "visitReason": "Fatigue & Weight Gain",
+   "status": "Ready",
+   "summary": {
+    "isSample": true,
+    "sections": [
+     {
+      "items": [
+       {
+        "claim": "TSH came down to 4.2 from 8.5 uIU/mL after starting levothyroxine.",
+        "citations": [
+         {
+          "quote": "TSH: 4.2 uIU/mL (Improved from 8.5)",
+          "chunk_id": "CHK-DOC-102-05-01",
+          "source_id": "DOC-102-05"
+         }
+        ]
+       },
+       {
+        "claim": "Patient reports moderate improvement in energy.",
+        "citations": [
+         {
+          "quote": "Patient reports moderate improvement in energy since starting Levothyroxine.",
+          "chunk_id": "CHK-DOC-102-04-01",
+          "source_id": "DOC-102-04"
+         }
+        ]
+       },
+       {
+        "claim": "Vitamin D returned to normal at 35 ng/mL.",
+        "citations": [
+         {
+          "quote": "Vitamin D: 35 ng/mL (Normal, improved from 22)",
+          "chunk_id": "CHK-DOC-102-05-01",
+          "source_id": "DOC-102-05"
+         }
+        ]
+       }
+      ],
+      "title": "What changed since last visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "Thyroid function improved on both TSH and Free T4.",
+        "citations": [
+         {
+          "quote": "TSH: 8.5 uIU/mL (High)",
+          "chunk_id": "CHK-DOC-102-02-01",
+          "source_id": "DOC-102-02"
+         },
+         {
+          "quote": "Free T4: 1.1 ng/dL (Normal)",
+          "chunk_id": "CHK-DOC-102-05-01",
+          "source_id": "DOC-102-05"
+         }
+        ]
+       },
+       {
+        "claim": "Weight is down 2 lbs, from 158 to 156 lbs.",
+        "citations": [
+         {
+          "quote": "Weight: 158 lbs.",
+          "chunk_id": "CHK-DOC-102-01-01",
+          "source_id": "DOC-102-01"
+         },
+         {
+          "quote": "Weight: 156 lbs (down 2 lbs).",
+          "chunk_id": "CHK-DOC-102-04-01",
+          "source_id": "DOC-102-04"
+         }
+        ]
+       }
+      ],
+      "title": "Key trends over time"
+     },
+     {
+      "items": [
+       {
+        "claim": "The original complaint was fatigue with a 5 lb weight gain over 2 months.",
+        "citations": [
+         {
+          "quote": "Patient reports increasing fatigue and weight gain (5 lbs in 2 months).",
+          "chunk_id": "CHK-DOC-102-01-01",
+          "source_id": "DOC-102-01"
+         }
+        ]
+       },
+       {
+        "claim": "Current treatment is levothyroxine 50mcg with vitamin D3 and calcium.",
+        "citations": [
+         {
+          "quote": "Levothyroxine 50mcg - Once daily on empty stomach",
+          "chunk_id": "CHK-DOC-102-03-01",
+          "source_id": "DOC-102-03"
+         },
+         {
+          "quote": "Calcium Carbonate 600mg - Twice daily",
+          "chunk_id": "CHK-DOC-102-03-01",
+          "source_id": "DOC-102-03"
+         }
+        ]
+       }
+      ],
+      "title": "Important context for the upcoming visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "No clinician review of the November 11 labs is recorded.",
+        "citations": [
+         {
+          "quote": "Follow up with lab results.",
+          "chunk_id": "CHK-DOC-102-04-01",
+          "source_id": "DOC-102-04"
+         }
+        ]
+       },
+       {
+        "claim": "The record does not say how calcium and levothyroxine doses are spaced through the day.",
+        "citations": []
+       },
+       {
+        "claim": "Thyroid antibody testing: Not available in the record.",
+        "citations": []
+       }
+      ],
+      "title": "Missing or unclear information"
+     }
+    ],
+    "warnings": [],
+    "patient_id": "PT-102"
+   },
+   "dashboard": {
+    "metrics": [
+     {
+      "unit": "uIU/mL",
+      "label": "TSH",
+      "dataPoints": [
+       {
+        "date": "2025-08-16",
+        "unit": "uIU/mL",
+        "quote": "TSH: 8.5 uIU/mL",
+        "value": 8.5,
+        "chunk_id": "CHK-DOC-102-02-01",
+        "source_id": "DOC-102-02"
+       },
+       {
+        "date": "2025-11-11",
+        "unit": "uIU/mL",
+        "quote": "TSH: 4.2 uIU/mL",
+        "value": 4.2,
+        "chunk_id": "CHK-DOC-102-05-01",
+        "source_id": "DOC-102-05"
+       }
+      ]
+     },
+     {
+      "unit": "ng/dL",
+      "label": "Free T4",
+      "dataPoints": [
+       {
+        "date": "2025-08-16",
+        "unit": "ng/dL",
+        "quote": "Free T4: 0.8 ng/dL",
+        "value": 0.8,
+        "chunk_id": "CHK-DOC-102-02-01",
+        "source_id": "DOC-102-02"
+       },
+       {
+        "date": "2025-11-11",
+        "unit": "ng/dL",
+        "quote": "Free T4: 1.1 ng/dL",
+        "value": 1.1,
+        "chunk_id": "CHK-DOC-102-05-01",
+        "source_id": "DOC-102-05"
+       }
+      ]
+     },
+     {
+      "unit": "ng/mL",
+      "label": "Vitamin D",
+      "dataPoints": [
+       {
+        "date": "2025-08-16",
+        "unit": "ng/mL",
+        "quote": "Vitamin D: 22 ng/mL",
+        "value": 22,
+        "chunk_id": "CHK-DOC-102-02-01",
+        "source_id": "DOC-102-02"
+       },
+       {
+        "date": "2025-11-11",
+        "unit": "ng/mL",
+        "quote": "Vitamin D: 35 ng/mL",
+        "value": 35,
+        "chunk_id": "CHK-DOC-102-05-01",
+        "source_id": "DOC-102-05"
+       }
+      ]
+     },
+     {
+      "unit": "lbs",
+      "label": "Weight",
+      "dataPoints": [
+       {
+        "date": "2025-08-15",
+        "unit": "lbs",
+        "quote": "Weight: 158 lbs",
+        "value": 158,
+        "chunk_id": "CHK-DOC-102-01-01",
+        "source_id": "DOC-102-01"
+       },
+       {
+        "date": "2025-11-10",
+        "unit": "lbs",
+        "quote": "Weight: 156 lbs",
+        "value": 156,
+        "chunk_id": "CHK-DOC-102-04-01",
+        "source_id": "DOC-102-04"
+       }
+      ]
+     }
+    ],
+    "isSample": true,
+    "patient_id": "PT-102",
+    "clinicalPanels": [
+     {
+      "items": [
+       {
+        "text": "Increasing fatigue and weight gain",
+        "citations": [
+         {
+          "quote": "Patient reports increasing fatigue and weight gain (5 lbs in 2 months).",
+          "chunk_id": "CHK-DOC-102-01-01",
+          "source_id": "DOC-102-01"
+         }
+        ]
+       }
+      ],
+      "title": "Presenting Issues",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Subclinical hypothyroidism",
+        "citations": [
+         {
+          "quote": "Interpretation: Subclinical Hypothyroidism.",
+          "chunk_id": "CHK-DOC-102-02-01",
+          "source_id": "DOC-102-02"
+         }
+        ]
+       },
+       {
+        "text": "Vitamin D insufficiency, since corrected",
+        "citations": [
+         {
+          "quote": "Vitamin D insufficiency.",
+          "chunk_id": "CHK-DOC-102-02-01",
+          "source_id": "DOC-102-02"
+         },
+         {
+          "quote": "Vitamin D: 35 ng/mL (Normal, improved from 22)",
+          "chunk_id": "CHK-DOC-102-05-01",
+          "source_id": "DOC-102-05"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Diagnosis",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Continue current medications and follow up on labs",
+        "citations": [
+         {
+          "quote": "Continue current medications. Follow up with lab results.",
+          "chunk_id": "CHK-DOC-102-04-01",
+          "source_id": "DOC-102-04"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Prognosis / Future Outlook / Plan",
+      "available": true
+     }
+    ],
+    "predictiveAnalytics": {
+     "trendSignals": [
+      {
+       "summary": "Down from 8.5 to 4.2 uIU/mL on levothyroxine.",
+       "citations": [
+        {
+         "quote": "TSH: 8.5 uIU/mL",
+         "chunk_id": "CHK-DOC-102-02-01",
+         "source_id": "DOC-102-02"
+        },
+        {
+         "quote": "TSH: 4.2 uIU/mL",
+         "chunk_id": "CHK-DOC-102-05-01",
+         "source_id": "DOC-102-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "TSH"
+      },
+      {
+       "summary": "Up from 0.8 to 1.1 ng/dL.",
+       "citations": [
+        {
+         "quote": "Free T4: 0.8 ng/dL",
+         "chunk_id": "CHK-DOC-102-02-01",
+         "source_id": "DOC-102-02"
+        },
+        {
+         "quote": "Free T4: 1.1 ng/dL",
+         "chunk_id": "CHK-DOC-102-05-01",
+         "source_id": "DOC-102-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "Free T4"
+      },
+      {
+       "summary": "Up from 22 to 35 ng/mL.",
+       "citations": [
+        {
+         "quote": "Vitamin D: 22 ng/mL",
+         "chunk_id": "CHK-DOC-102-02-01",
+         "source_id": "DOC-102-02"
+        },
+        {
+         "quote": "Vitamin D: 35 ng/mL",
+         "chunk_id": "CHK-DOC-102-05-01",
+         "source_id": "DOC-102-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "Vitamin D"
+      }
+     ],
+     "riskStatements": []
+    },
+    "demographicComparisons": {
+     "summary": "Free T4 and vitamin D are in range. TSH is close to the upper limit of normal.",
+     "comparisons": [
+      {
+       "unit": "uIU/mL",
+       "citations": [
+        {
+         "quote": "TSH: 4.2 uIU/mL",
+         "chunk_id": "CHK-DOC-102-05-01",
+         "source_id": "DOC-102-05"
+        },
+        {
+         "quote": "TSH normal 0.4-4.0 mIU/L.",
+         "chunk_id": "REF-GUIDELINES-006",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "above_range",
+       "metricLabel": "TSH",
+       "patientValue": 4.2,
+       "referenceMean": null,
+       "interpretation": "Much improved, and now just above the upper limit of 4.0.",
+       "referenceRange": "0.4-4.0 mIU/L",
+       "demographicGroup": "White female, mid 40s"
+      },
+      {
+       "unit": "ng/dL",
+       "citations": [
+        {
+         "quote": "Free T4: 1.1 ng/dL",
+         "chunk_id": "CHK-DOC-102-05-01",
+         "source_id": "DOC-102-05"
+        },
+        {
+         "quote": "Free T4 normal 0.8-1.8 ng/dL.",
+         "chunk_id": "REF-GUIDELINES-006",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "within_range",
+       "metricLabel": "Free T4",
+       "patientValue": 1.1,
+       "referenceMean": null,
+       "interpretation": "Within the normal range.",
+       "referenceRange": "0.8-1.8 ng/dL",
+       "demographicGroup": "White female, mid 40s"
+      },
+      {
+       "unit": "ng/mL",
+       "citations": [
+        {
+         "quote": "Vitamin D: 35 ng/mL",
+         "chunk_id": "CHK-DOC-102-05-01",
+         "source_id": "DOC-102-05"
+        },
+        {
+         "quote": "Vitamin D sufficient >= 30 ng/mL.",
+         "chunk_id": "REF-GUIDELINES-006",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "within_range",
+       "metricLabel": "Vitamin D",
+       "patientValue": 35,
+       "referenceMean": null,
+       "interpretation": "Now at a sufficient level.",
+       "referenceRange": ">= 30 ng/mL",
+       "demographicGroup": "White female, mid 40s"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 4,
+   "patientId": "PT-104",
+   "name": "Margaret Chen",
+   "dateOfBirth": "1954-09-12",
+   "sex": "Female",
+   "ethnicity": "Asian",
+   "appointmentTime": "11:00 AM",
+   "visitReason": "Heart Failure Management",
+   "status": "Ready",
+   "summary": {
+    "isSample": true,
+    "sections": [
+     {
+      "items": [
+       {
+        "claim": "BNP fell again to 480 pg/mL.",
+        "citations": [
+         {
+          "quote": "BNP: 480 pg/mL (Continued Improvement)",
+          "chunk_id": "CHK-DOC-104-07-01",
+          "source_id": "DOC-104-07"
+         }
+        ]
+       },
+       {
+        "claim": "Spironolactone 25mg daily was added in August.",
+        "citations": [
+         {
+          "quote": "Add Spironolactone 25mg daily.",
+          "chunk_id": "CHK-DOC-104-05-01",
+          "source_id": "DOC-104-05"
+         }
+        ]
+       },
+       {
+        "claim": "Ferritin rose to 85 ng/mL after IV iron.",
+        "citations": [
+         {
+          "quote": "Ferritin: 85 ng/mL (Improved after IV iron)",
+          "chunk_id": "CHK-DOC-104-07-01",
+          "source_id": "DOC-104-07"
+         }
+        ]
+       }
+      ],
+      "title": "What changed since last visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "LVEF improved from 30% to 40% between January and August 2025.",
+        "citations": [
+         {
+          "quote": "LVEF 30% (severely reduced)",
+          "chunk_id": "CHK-DOC-104-01-01",
+          "source_id": "DOC-104-01"
+         },
+         {
+          "quote": "LVEF 40% (improved from 35%)",
+          "chunk_id": "CHK-DOC-104-05-01",
+          "source_id": "DOC-104-05"
+         }
+        ]
+       },
+       {
+        "claim": "BNP dropped from 1850 to 480 pg/mL.",
+        "citations": [
+         {
+          "quote": "BNP: 1850 pg/mL",
+          "chunk_id": "CHK-DOC-104-02-01",
+          "source_id": "DOC-104-02"
+         },
+         {
+          "quote": "BNP: 480 pg/mL",
+          "chunk_id": "CHK-DOC-104-07-01",
+          "source_id": "DOC-104-07"
+         }
+        ]
+       },
+       {
+        "claim": "Kidney function slowly declined, with eGFR falling from 45 to 38 mL/min.",
+        "citations": [
+         {
+          "quote": "eGFR: 45 mL/min (Stage 3a CKD)",
+          "chunk_id": "CHK-DOC-104-02-01",
+          "source_id": "DOC-104-02"
+         },
+         {
+          "quote": "eGFR: 38 mL/min",
+          "chunk_id": "CHK-DOC-104-07-01",
+          "source_id": "DOC-104-07"
+         }
+        ]
+       }
+      ],
+      "title": "Key trends over time"
+     },
+     {
+      "items": [
+       {
+        "claim": "Symptoms improved from NYHA Class III to Class II.",
+        "citations": [
+         {
+          "quote": "NYHA Class III",
+          "chunk_id": "CHK-DOC-104-01-01",
+          "source_id": "DOC-104-01"
+         },
+         {
+          "quote": "NYHA Class: Improved to Class II.",
+          "chunk_id": "CHK-DOC-104-05-01",
+          "source_id": "DOC-104-05"
+         }
+        ]
+       },
+       {
+        "claim": "Device evaluation is planned if ejection fraction stops improving.",
+        "citations": [
+         {
+          "quote": "CRT/ICD evaluation if EF does not continue to improve.",
+          "chunk_id": "CHK-DOC-104-05-01",
+          "source_id": "DOC-104-05"
+         }
+        ]
+       },
+       {
+        "claim": "Potassium was 4.4 mEq/L on the first labs after spironolactone was added.",
+        "citations": [
+         {
+          "quote": "Potassium: 4.4 mEq/L",
+          "chunk_id": "CHK-DOC-104-07-01",
+          "source_id": "DOC-104-07"
+         }
+        ]
+       }
+      ],
+      "title": "Important context for the upcoming visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "No echo is recorded after August 2025, so the CRT/ICD question is open.",
+        "citations": [
+         {
+          "quote": "Repeat Echo: LVEF 40% (improved from 35%).",
+          "chunk_id": "CHK-DOC-104-05-01",
+          "source_id": "DOC-104-05"
+         }
+        ]
+       },
+       {
+        "claim": "No visit note accompanies the November labs.",
+        "citations": []
+       },
+       {
+        "claim": "The decision to start IV iron is not described in any visit note.",
+        "citations": [
+         {
+          "quote": "Iron sucrose IV - Monthly infusion (for iron deficiency anemia)",
+          "chunk_id": "CHK-DOC-104-08-01",
+          "source_id": "DOC-104-08"
+         }
+        ]
+       }
+      ],
+      "title": "Missing or unclear information"
+     }
+    ],
+    "warnings": [
+     "eGFR has declined at every check, from 45 to 38 mL/min, while heart failure therapy was increased."
+    ],
+    "patient_id": "PT-104"
+   },
+   "dashboard": {
+    "metrics": [
+     {
+      "unit": "pg/mL",
+      "label": "BNP",
+      "dataPoints": [
+       {
+        "date": "2025-01-20",
+        "unit": "pg/mL",
+        "quote": "BNP: 1850 pg/mL",
+        "value": 1850,
+        "chunk_id": "CHK-DOC-104-01-01",
+        "source_id": "DOC-104-01"
+       },
+       {
+        "date": "2025-04-15",
+        "unit": "pg/mL",
+        "quote": "BNP: 980 pg/mL",
+        "value": 980,
+        "chunk_id": "CHK-DOC-104-03-01",
+        "source_id": "DOC-104-03"
+       },
+       {
+        "date": "2025-08-10",
+        "unit": "pg/mL",
+        "quote": "BNP: 620 pg/mL",
+        "value": 620,
+        "chunk_id": "CHK-DOC-104-05-01",
+        "source_id": "DOC-104-05"
+       },
+       {
+        "date": "2025-11-15",
+        "unit": "pg/mL",
+        "quote": "BNP: 480 pg/mL",
+        "value": 480,
+        "chunk_id": "CHK-DOC-104-07-01",
+        "source_id": "DOC-104-07"
+       }
+      ]
+     },
+     {
+      "unit": "%",
+      "label": "LVEF",
+      "dataPoints": [
+       {
+        "date": "2025-01-20",
+        "unit": "%",
+        "quote": "LVEF 30%",
+        "value": 30,
+        "chunk_id": "CHK-DOC-104-01-01",
+        "source_id": "DOC-104-01"
+       },
+       {
+        "date": "2025-04-15",
+        "unit": "%",
+        "quote": "LVEF 35%",
+        "value": 35,
+        "chunk_id": "CHK-DOC-104-03-01",
+        "source_id": "DOC-104-03"
+       },
+       {
+        "date": "2025-08-10",
+        "unit": "%",
+        "quote": "LVEF 40%",
+        "value": 40,
+        "chunk_id": "CHK-DOC-104-05-01",
+        "source_id": "DOC-104-05"
+       }
+      ]
+     },
+     {
+      "unit": "mL/min",
+      "label": "eGFR",
+      "dataPoints": [
+       {
+        "date": "2025-01-20",
+        "unit": "mL/min",
+        "quote": "eGFR: 45 mL/min",
+        "value": 45,
+        "chunk_id": "CHK-DOC-104-02-01",
+        "source_id": "DOC-104-02"
+       },
+       {
+        "date": "2025-04-15",
+        "unit": "mL/min",
+        "quote": "eGFR: 42 mL/min",
+        "value": 42,
+        "chunk_id": "CHK-DOC-104-04-01",
+        "source_id": "DOC-104-04"
+       },
+       {
+        "date": "2025-08-10",
+        "unit": "mL/min",
+        "quote": "eGFR: 39 mL/min",
+        "value": 39,
+        "chunk_id": "CHK-DOC-104-06-01",
+        "source_id": "DOC-104-06"
+       },
+       {
+        "date": "2025-11-15",
+        "unit": "mL/min",
+        "quote": "eGFR: 38 mL/min",
+        "value": 38,
+        "chunk_id": "CHK-DOC-104-07-01",
+        "source_id": "DOC-104-07"
+       }
+      ]
+     },
+     {
+      "unit": "mg/dL",
+      "label": "Creatinine",
+      "dataPoints": [
+       {
+        "date": "2025-01-20",
+        "unit": "mg/dL",
+        "quote": "Creatinine: 1.3 mg/dL",
+        "value": 1.3,
+        "chunk_id": "CHK-DOC-104-02-01",
+        "source_id": "DOC-104-02"
+       },
+       {
+        "date": "2025-04-15",
+        "unit": "mg/dL",
+        "quote": "Creatinine: 1.4 mg/dL",
+        "value": 1.4,
+        "chunk_id": "CHK-DOC-104-04-01",
+        "source_id": "DOC-104-04"
+       },
+       {
+        "date": "2025-08-10",
+        "unit": "mg/dL",
+        "quote": "Creatinine: 1.5 mg/dL",
+        "value": 1.5,
+        "chunk_id": "CHK-DOC-104-06-01",
+        "source_id": "DOC-104-06"
+       },
+       {
+        "date": "2025-11-15",
+        "unit": "mg/dL",
+        "quote": "Creatinine: 1.5 mg/dL",
+        "value": 1.5,
+        "chunk_id": "CHK-DOC-104-07-01",
+        "source_id": "DOC-104-07"
+       }
+      ]
+     },
+     {
+      "unit": "lbs",
+      "label": "Weight",
+      "dataPoints": [
+       {
+        "date": "2025-01-20",
+        "unit": "lbs",
+        "quote": "Weight: 145 lbs",
+        "value": 145,
+        "chunk_id": "CHK-DOC-104-01-01",
+        "source_id": "DOC-104-01"
+       },
+       {
+        "date": "2025-04-15",
+        "unit": "lbs",
+        "quote": "Weight: 140 lbs",
+        "value": 140,
+        "chunk_id": "CHK-DOC-104-03-01",
+        "source_id": "DOC-104-03"
+       },
+       {
+        "date": "2025-08-10",
+        "unit": "lbs",
+        "quote": "Weight: 138 lbs",
+        "value": 138,
+        "chunk_id": "CHK-DOC-104-05-01",
+        "source_id": "DOC-104-05"
+       }
+      ]
+     },
+     {
+      "unit": "g/dL",
+      "label": "Hemoglobin",
+      "dataPoints": [
+       {
+        "date": "2025-01-20",
+        "unit": "g/dL",
+        "quote": "Hemoglobin: 11.2 g/dL",
+        "value": 11.2,
+        "chunk_id": "CHK-DOC-104-02-01",
+        "source_id": "DOC-104-02"
+       },
+       {
+        "date": "2025-04-15",
+        "unit": "g/dL",
+        "quote": "Hemoglobin: 11.5 g/dL",
+        "value": 11.5,
+        "chunk_id": "CHK-DOC-104-04-01",
+        "source_id": "DOC-104-04"
+       },
+       {
+        "date": "2025-08-10",
+        "unit": "g/dL",
+        "quote": "Hemoglobin: 11.8 g/dL",
+        "value": 11.8,
+        "chunk_id": "CHK-DOC-104-06-01",
+        "source_id": "DOC-104-06"
+       },
+       {
+        "date": "2025-11-15",
+        "unit": "g/dL",
+        "quote": "Hemoglobin: 12.0 g/dL",
+        "value": 12,
+        "chunk_id": "CHK-DOC-104-07-01",
+        "source_id": "DOC-104-07"
+       }
+      ]
+     }
+    ],
+    "isSample": true,
+    "patient_id": "PT-104",
+    "clinicalPanels": [
+     {
+      "items": [
+       {
+        "text": "Shortness of breath on exertion, orthopnea and leg swelling at diagnosis",
+        "citations": [
+         {
+          "quote": "Progressive dyspnea on exertion over 3 months, orthopnea, and bilateral lower extremity edema.",
+          "chunk_id": "CHK-DOC-104-01-01",
+          "source_id": "DOC-104-01"
+         }
+        ]
+       }
+      ],
+      "title": "Presenting Issues",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Heart failure with reduced ejection fraction",
+        "citations": [
+         {
+          "quote": "Heart Failure with Reduced Ejection Fraction (HFrEF), NYHA Class III.",
+          "chunk_id": "CHK-DOC-104-01-01",
+          "source_id": "DOC-104-01"
+         }
+        ]
+       },
+       {
+        "text": "Iron deficiency anemia",
+        "citations": [
+         {
+          "quote": "(for iron deficiency anemia)",
+          "chunk_id": "CHK-DOC-104-08-01",
+          "source_id": "DOC-104-08"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Diagnosis",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Estimated 5-year survival is now about 65%",
+        "citations": [
+         {
+          "quote": "estimated 5-year survival rate now approximately 65%",
+          "chunk_id": "CHK-DOC-104-05-01",
+          "source_id": "DOC-104-05"
+         }
+        ]
+       },
+       {
+        "text": "Continue medications and add spironolactone",
+        "citations": [
+         {
+          "quote": "Continue current medications. Add Spironolactone 25mg daily.",
+          "chunk_id": "CHK-DOC-104-05-01",
+          "source_id": "DOC-104-05"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Prognosis / Future Outlook / Plan",
+      "available": true
+     }
+    ],
+    "predictiveAnalytics": {
+     "trendSignals": [
+      {
+       "summary": "Down from 1850 to 480 pg/mL.",
+       "citations": [
+        {
+         "quote": "BNP: 1850 pg/mL",
+         "chunk_id": "CHK-DOC-104-01-01",
+         "source_id": "DOC-104-01"
+        },
+        {
+         "quote": "BNP: 480 pg/mL",
+         "chunk_id": "CHK-DOC-104-07-01",
+         "source_id": "DOC-104-07"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "BNP"
+      },
+      {
+       "summary": "Up from 30% to 40%.",
+       "citations": [
+        {
+         "quote": "LVEF 30%",
+         "chunk_id": "CHK-DOC-104-01-01",
+         "source_id": "DOC-104-01"
+        },
+        {
+         "quote": "LVEF 40%",
+         "chunk_id": "CHK-DOC-104-05-01",
+         "source_id": "DOC-104-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "LVEF"
+      },
+      {
+       "summary": "Down from 45 to 38 mL/min.",
+       "citations": [
+        {
+         "quote": "eGFR: 45 mL/min",
+         "chunk_id": "CHK-DOC-104-02-01",
+         "source_id": "DOC-104-02"
+        },
+        {
+         "quote": "eGFR: 38 mL/min",
+         "chunk_id": "CHK-DOC-104-07-01",
+         "source_id": "DOC-104-07"
+        }
+       ],
+       "direction": "declining",
+       "metricLabel": "eGFR"
+      }
+     ],
+     "riskStatements": [
+      {
+       "citations": [
+        {
+         "quote": "the estimated 5-year survival rate is approximately 50%",
+         "chunk_id": "CHK-DOC-104-01-01",
+         "source_id": "DOC-104-01"
+        },
+        {
+         "quote": "estimated 5-year survival rate now approximately 65%",
+         "chunk_id": "CHK-DOC-104-05-01",
+         "source_id": "DOC-104-05"
+        }
+       ],
+       "condition": "Heart failure (HFrEF)",
+       "riskLevel": "high",
+       "statement": "Estimated 5-year survival improved from about 50% at diagnosis to about 65% in August 2025."
+      }
+     ]
+    },
+    "demographicComparisons": {
+     "summary": "Heart failure markers are improving, while kidney markers remain outside the reference range.",
+     "comparisons": [
+      {
+       "unit": "pg/mL",
+       "citations": [
+        {
+         "quote": "BNP: 480 pg/mL",
+         "chunk_id": "CHK-DOC-104-07-01",
+         "source_id": "DOC-104-07"
+        },
+        {
+         "quote": "BNP normal < 100 pg/mL.",
+         "chunk_id": "REF-GUIDELINES-005",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "above_range",
+       "metricLabel": "BNP",
+       "patientValue": 480,
+       "referenceMean": null,
+       "interpretation": "Greatly improved, but still well above normal.",
+       "referenceRange": "< 100 pg/mL",
+       "demographicGroup": "Asian female, early 70s"
+      },
+      {
+       "unit": "mL/min",
+       "citations": [
+        {
+         "quote": "eGFR: 38 mL/min",
+         "chunk_id": "CHK-DOC-104-07-01",
+         "source_id": "DOC-104-07"
+        },
+        {
+         "quote": "eGFR normal > 90 mL/min/1.73m2.",
+         "chunk_id": "REF-GUIDELINES-003",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "below_range",
+       "metricLabel": "eGFR",
+       "patientValue": 38,
+       "referenceMean": null,
+       "interpretation": "Falls in the Stage 3b range (30-44).",
+       "referenceRange": "> 90 mL/min",
+       "demographicGroup": "Asian female, early 70s"
+      },
+      {
+       "unit": "mg/dL",
+       "citations": [
+        {
+         "quote": "Creatinine: 1.5 mg/dL",
+         "chunk_id": "CHK-DOC-104-07-01",
+         "source_id": "DOC-104-07"
+        },
+        {
+         "quote": "0.6-1.1 mg/dL (females)",
+         "chunk_id": "REF-GUIDELINES-003",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "above_range",
+       "metricLabel": "Creatinine",
+       "patientValue": 1.5,
+       "referenceMean": null,
+       "interpretation": "Above the reference range for females.",
+       "referenceRange": "0.6-1.1 mg/dL",
+       "demographicGroup": "Asian female, early 70s"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 5,
+   "patientId": "PT-105",
+   "name": "William Thompson",
+   "dateOfBirth": "1957-05-28",
+   "sex": "Male",
+   "ethnicity": "White",
+   "appointmentTime": "01:00 PM",
+   "visitReason": "Oncology Follow-up - Lung Cancer",
+   "status": "Ready",
+   "summary": {
+    "isSample": true,
+    "sections": [
+     {
+      "items": [
+       {
+        "claim": "PET/CT showed a near-complete metabolic response.",
+        "citations": [
+         {
+          "quote": "Near-complete metabolic response to treatment.",
+          "chunk_id": "CHK-DOC-105-07-01",
+          "source_id": "DOC-105-07"
+         }
+        ]
+       },
+       {
+        "claim": "Chemoradiation is complete and durvalumab consolidation is under way.",
+        "citations": [
+         {
+          "quote": "Completed chemoradiation and 3 cycles of Durvalumab consolidation.",
+          "chunk_id": "CHK-DOC-105-05-01",
+          "source_id": "DOC-105-05"
+         }
+        ]
+       },
+       {
+        "claim": "CEA is close to normal at 4.5 ng/mL.",
+        "citations": [
+         {
+          "quote": "CEA: 4.5 ng/mL (Near Normal)",
+          "chunk_id": "CHK-DOC-105-06-01",
+          "source_id": "DOC-105-06"
+         }
+        ]
+       }
+      ],
+      "title": "What changed since last visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "The tumor shrank from 4.5 cm to a residual 1.8 cm nodule.",
+        "citations": [
+         {
+          "quote": "4.5 cm right upper lobe mass",
+          "chunk_id": "CHK-DOC-105-01-01",
+          "source_id": "DOC-105-01"
+         },
+         {
+          "quote": "Residual 1.8 cm nodule right upper lobe",
+          "chunk_id": "CHK-DOC-105-05-01",
+          "source_id": "DOC-105-05"
+         }
+        ]
+       },
+       {
+        "claim": "CEA dropped from 12.5 to 4.5 ng/mL.",
+        "citations": [
+         {
+          "quote": "CEA: 12.5 ng/mL (Elevated)",
+          "chunk_id": "CHK-DOC-105-02-01",
+          "source_id": "DOC-105-02"
+         },
+         {
+          "quote": "CEA: 4.5 ng/mL",
+          "chunk_id": "CHK-DOC-105-06-01",
+          "source_id": "DOC-105-06"
+         }
+        ]
+       },
+       {
+        "claim": "Weight is down 10 lbs since diagnosis, from 175 to 165 lbs.",
+        "citations": [
+         {
+          "quote": "Weight: 175 lbs.",
+          "chunk_id": "CHK-DOC-105-01-01",
+          "source_id": "DOC-105-01"
+         },
+         {
+          "quote": "Weight: 165 lbs.",
+          "chunk_id": "CHK-DOC-105-05-01",
+          "source_id": "DOC-105-05"
+         }
+        ]
+       }
+      ],
+      "title": "Key trends over time"
+     },
+     {
+      "items": [
+       {
+        "claim": "Durvalumab is planned for a total of 12 months.",
+        "citations": [
+         {
+          "quote": "Continue Durvalumab consolidation for total of 12 months.",
+          "chunk_id": "CHK-DOC-105-05-01",
+          "source_id": "DOC-105-05"
+         }
+        ]
+       },
+       {
+        "claim": "The residual nodule may be treatment change or minimal remaining disease.",
+        "citations": [
+         {
+          "quote": "Residual nodule likely represents post-treatment changes versus minimal residual disease.",
+          "chunk_id": "CHK-DOC-105-07-01",
+          "source_id": "DOC-105-07"
+         }
+        ]
+       },
+       {
+        "claim": "Hemoglobin is recovering at 12.8 g/dL.",
+        "citations": [
+         {
+          "quote": "Hemoglobin: 12.8 g/dL (Recovering)",
+          "chunk_id": "CHK-DOC-105-06-01",
+          "source_id": "DOC-105-06"
+         }
+        ]
+       }
+      ],
+      "title": "Important context for the upcoming visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "No surveillance CT is recorded after September 2025, though one was planned every 3 months.",
+        "citations": [
+         {
+          "quote": "Surveillance CT every 3 months.",
+          "chunk_id": "CHK-DOC-105-05-01",
+          "source_id": "DOC-105-05"
+         }
+        ]
+       },
+       {
+        "claim": "No outcome is recorded for the pulmonary rehabilitation referral.",
+        "citations": [
+         {
+          "quote": "Pulmonary rehabilitation referral.",
+          "chunk_id": "CHK-DOC-105-05-01",
+          "source_id": "DOC-105-05"
+         }
+        ]
+       }
+      ],
+      "title": "Missing or unclear information"
+     }
+    ],
+    "warnings": [
+     "No surveillance CT is on file since September 2025. The plan called for one every 3 months."
+    ],
+    "patient_id": "PT-105"
+   },
+   "dashboard": {
+    "metrics": [
+     {
+      "unit": "cm",
+      "label": "Tumor Size",
+      "dataPoints": [
+       {
+        "date": "2025-02-10",
+        "unit": "cm",
+        "quote": "CT Chest: 4.5 cm",
+        "value": 4.5,
+        "chunk_id": "CHK-DOC-105-01-01",
+        "source_id": "DOC-105-01"
+       },
+       {
+        "date": "2025-05-20",
+        "unit": "cm",
+        "quote": "tumor reduced to 3.0 cm",
+        "value": 3,
+        "chunk_id": "CHK-DOC-105-03-01",
+        "source_id": "DOC-105-03"
+       },
+       {
+        "date": "2025-09-15",
+        "unit": "cm",
+        "quote": "Residual 1.8 cm",
+        "value": 1.8,
+        "chunk_id": "CHK-DOC-105-05-01",
+        "source_id": "DOC-105-05"
+       }
+      ]
+     },
+     {
+      "unit": "ng/mL",
+      "label": "CEA",
+      "dataPoints": [
+       {
+        "date": "2025-02-12",
+        "unit": "ng/mL",
+        "quote": "CEA: 12.5 ng/mL",
+        "value": 12.5,
+        "chunk_id": "CHK-DOC-105-02-01",
+        "source_id": "DOC-105-02"
+       },
+       {
+        "date": "2025-05-20",
+        "unit": "ng/mL",
+        "quote": "CEA: 8.2 ng/mL",
+        "value": 8.2,
+        "chunk_id": "CHK-DOC-105-03-01",
+        "source_id": "DOC-105-03"
+       },
+       {
+        "date": "2025-09-15",
+        "unit": "ng/mL",
+        "quote": "CEA: 4.5 ng/mL",
+        "value": 4.5,
+        "chunk_id": "CHK-DOC-105-05-01",
+        "source_id": "DOC-105-05"
+       }
+      ]
+     },
+     {
+      "unit": "lbs",
+      "label": "Weight",
+      "dataPoints": [
+       {
+        "date": "2025-02-10",
+        "unit": "lbs",
+        "quote": "Weight: 175 lbs",
+        "value": 175,
+        "chunk_id": "CHK-DOC-105-01-01",
+        "source_id": "DOC-105-01"
+       },
+       {
+        "date": "2025-02-12",
+        "unit": "lbs",
+        "quote": "Weight: 175 lbs",
+        "value": 175,
+        "chunk_id": "CHK-DOC-105-02-01",
+        "source_id": "DOC-105-02"
+       },
+       {
+        "date": "2025-05-20",
+        "unit": "lbs",
+        "quote": "Weight: 168 lbs",
+        "value": 168,
+        "chunk_id": "CHK-DOC-105-03-01",
+        "source_id": "DOC-105-03"
+       },
+       {
+        "date": "2025-09-15",
+        "unit": "lbs",
+        "quote": "Weight: 165 lbs",
+        "value": 165,
+        "chunk_id": "CHK-DOC-105-05-01",
+        "source_id": "DOC-105-05"
+       }
+      ]
+     },
+     {
+      "unit": "g/dL",
+      "label": "Hemoglobin",
+      "dataPoints": [
+       {
+        "date": "2025-02-12",
+        "unit": "g/dL",
+        "quote": "Hemoglobin: 13.5 g/dL",
+        "value": 13.5,
+        "chunk_id": "CHK-DOC-105-02-01",
+        "source_id": "DOC-105-02"
+       },
+       {
+        "date": "2025-05-20",
+        "unit": "g/dL",
+        "quote": "Hemoglobin: 12.1 g/dL",
+        "value": 12.1,
+        "chunk_id": "CHK-DOC-105-04-01",
+        "source_id": "DOC-105-04"
+       },
+       {
+        "date": "2025-09-15",
+        "unit": "g/dL",
+        "quote": "Hemoglobin: 12.8 g/dL",
+        "value": 12.8,
+        "chunk_id": "CHK-DOC-105-06-01",
+        "source_id": "DOC-105-06"
+       }
+      ]
+     },
+     {
+      "unit": "%",
+      "label": "O2 Saturation",
+      "dataPoints": [
+       {
+        "date": "2025-02-10",
+        "unit": "%",
+        "quote": "O2 Sat: 94%",
+        "value": 94,
+        "chunk_id": "CHK-DOC-105-01-01",
+        "source_id": "DOC-105-01"
+       },
+       {
+        "date": "2025-05-20",
+        "unit": "%",
+        "quote": "O2 Sat: 95%",
+        "value": 95,
+        "chunk_id": "CHK-DOC-105-03-01",
+        "source_id": "DOC-105-03"
+       },
+       {
+        "date": "2025-09-15",
+        "unit": "%",
+        "quote": "O2 Sat: 96%",
+        "value": 96,
+        "chunk_id": "CHK-DOC-105-05-01",
+        "source_id": "DOC-105-05"
+       }
+      ]
+     },
+     {
+      "unit": "mL/min",
+      "label": "eGFR",
+      "dataPoints": [
+       {
+        "date": "2025-02-12",
+        "unit": "mL/min",
+        "quote": "eGFR: 78 mL/min",
+        "value": 78,
+        "chunk_id": "CHK-DOC-105-02-01",
+        "source_id": "DOC-105-02"
+       },
+       {
+        "date": "2025-05-20",
+        "unit": "mL/min",
+        "quote": "eGFR: 72 mL/min",
+        "value": 72,
+        "chunk_id": "CHK-DOC-105-04-01",
+        "source_id": "DOC-105-04"
+       },
+       {
+        "date": "2025-09-15",
+        "unit": "mL/min",
+        "quote": "eGFR: 76 mL/min",
+        "value": 76,
+        "chunk_id": "CHK-DOC-105-06-01",
+        "source_id": "DOC-105-06"
+       }
+      ]
+     }
+    ],
+    "isSample": true,
+    "patient_id": "PT-105",
+    "clinicalPanels": [
+     {
+      "items": [
+       {
+        "text": "Persistent cough, hemoptysis and weight loss at diagnosis",
+        "citations": [
+         {
+          "quote": "Persistent cough for 3 months, hemoptysis, unintentional weight loss of 15 lbs.",
+          "chunk_id": "CHK-DOC-105-01-01",
+          "source_id": "DOC-105-01"
+         }
+        ]
+       }
+      ],
+      "title": "Presenting Issues",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Stage IIIA non-small cell lung cancer, adenocarcinoma",
+        "citations": [
+         {
+          "quote": "Non-small cell lung cancer (NSCLC), adenocarcinoma.",
+          "chunk_id": "CHK-DOC-105-01-01",
+          "source_id": "DOC-105-01"
+         },
+         {
+          "quote": "Stage IIIA (T2aN2M0)",
+          "chunk_id": "CHK-DOC-105-01-01",
+          "source_id": "DOC-105-01"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Diagnosis",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "3-year disease-free survival estimated at about 45-50%",
+        "citations": [
+         {
+          "quote": "adjusted 3-year disease-free survival estimated at approximately 45-50%",
+          "chunk_id": "CHK-DOC-105-05-01",
+          "source_id": "DOC-105-05"
+         }
+        ]
+       },
+       {
+        "text": "Durvalumab every 2 weeks with CT every 3 months",
+        "citations": [
+         {
+          "quote": "Continue Durvalumab every 2 weeks. Surveillance CT every 3 months.",
+          "chunk_id": "CHK-DOC-105-05-01",
+          "source_id": "DOC-105-05"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Prognosis / Future Outlook / Plan",
+      "available": true
+     }
+    ],
+    "predictiveAnalytics": {
+     "trendSignals": [
+      {
+       "summary": "Down from 4.5 cm to 1.8 cm.",
+       "citations": [
+        {
+         "quote": "CT Chest: 4.5 cm",
+         "chunk_id": "CHK-DOC-105-01-01",
+         "source_id": "DOC-105-01"
+        },
+        {
+         "quote": "Residual 1.8 cm",
+         "chunk_id": "CHK-DOC-105-05-01",
+         "source_id": "DOC-105-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "Tumor Size"
+      },
+      {
+       "summary": "Down from 12.5 to 4.5 ng/mL.",
+       "citations": [
+        {
+         "quote": "CEA: 12.5 ng/mL",
+         "chunk_id": "CHK-DOC-105-02-01",
+         "source_id": "DOC-105-02"
+        },
+        {
+         "quote": "CEA: 4.5 ng/mL",
+         "chunk_id": "CHK-DOC-105-05-01",
+         "source_id": "DOC-105-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "CEA"
+      },
+      {
+       "summary": "Down from 175 to 165 lbs during treatment.",
+       "citations": [
+        {
+         "quote": "Weight: 175 lbs",
+         "chunk_id": "CHK-DOC-105-01-01",
+         "source_id": "DOC-105-01"
+        },
+        {
+         "quote": "Weight: 165 lbs",
+         "chunk_id": "CHK-DOC-105-05-01",
+         "source_id": "DOC-105-05"
+        }
+       ],
+       "direction": "declining",
+       "metricLabel": "Weight"
+      }
+     ],
+     "riskStatements": [
+      {
+       "citations": [
+        {
+         "quote": "5-year survival rate of approximately 36%",
+         "chunk_id": "CHK-DOC-105-01-01",
+         "source_id": "DOC-105-01"
+        },
+        {
+         "quote": "adjusted 3-year disease-free survival estimated at approximately 45-50%",
+         "chunk_id": "CHK-DOC-105-05-01",
+         "source_id": "DOC-105-05"
+        }
+       ],
+       "condition": "Stage IIIA NSCLC",
+       "riskLevel": "high",
+       "statement": "Documented 5-year survival is about 36% for this stage. After treatment response, 3-year disease-free survival is estimated at 45-50%."
+      }
+     ]
+    },
+    "demographicComparisons": {
+     "summary": "Kidney function stayed steady through treatment. The guideline set has no reference range for tumor markers.",
+     "comparisons": [
+      {
+       "unit": "mL/min",
+       "citations": [
+        {
+         "quote": "eGFR: 76 mL/min",
+         "chunk_id": "CHK-DOC-105-06-01",
+         "source_id": "DOC-105-06"
+        },
+        {
+         "quote": "eGFR normal > 90 mL/min/1.73m2.",
+         "chunk_id": "REF-GUIDELINES-003",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "below_range",
+       "metricLabel": "eGFR",
+       "patientValue": 76,
+       "referenceMean": null,
+       "interpretation": "Mildly reduced (60-89) and steady through treatment.",
+       "referenceRange": "> 90 mL/min",
+       "demographicGroup": "White male, late 60s"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 3,
+   "patientId": "PT-103",
+   "name": "Robert Martinez",
+   "dateOfBirth": "1970-11-03",
+   "sex": "Male",
+   "ethnicity": "Hispanic or Latino",
+   "appointmentTime": "02:00 PM",
+   "visitReason": "Post-Surgical Follow-up (Knee)",
+   "status": "Ready",
+   "summary": {
+    "isSample": true,
+    "sections": [
+     {
+      "items": [
+       {
+        "claim": "Right knee arthroscopy with partial meniscectomy was completed without complications.",
+        "citations": [
+         {
+          "quote": "Partial meniscectomy performed without complications.",
+          "chunk_id": "CHK-DOC-103-01-01",
+          "source_id": "DOC-103-01"
+         }
+        ]
+       },
+       {
+        "claim": "Pain is down to 3/10 from 7/10 after surgery.",
+        "citations": [
+         {
+          "quote": "Patient reports pain level 3/10 (down from 7/10 post-op).",
+          "chunk_id": "CHK-DOC-103-02-01",
+          "source_id": "DOC-103-02"
+         }
+        ]
+       },
+       {
+        "claim": "Physical therapy has started.",
+        "citations": [
+         {
+          "quote": "Started physical therapy.",
+          "chunk_id": "CHK-DOC-103-02-01",
+          "source_id": "DOC-103-02"
+         }
+        ]
+       }
+      ],
+      "title": "What changed since last visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "Recovery is on track at 2 weeks, with the incision healing and no infection.",
+        "citations": [
+         {
+          "quote": "Incision healing well, no signs of infection.",
+          "chunk_id": "CHK-DOC-103-02-01",
+          "source_id": "DOC-103-02"
+         }
+        ]
+       },
+       {
+        "claim": "Blood pressure was 132/80 before surgery and 128/78 after.",
+        "citations": [
+         {
+          "quote": "BP: 132/80",
+          "chunk_id": "CHK-DOC-103-05-01",
+          "source_id": "DOC-103-05"
+         },
+         {
+          "quote": "BP: 128/78",
+          "chunk_id": "CHK-DOC-103-02-01",
+          "source_id": "DOC-103-02"
+         }
+        ]
+       }
+      ],
+      "title": "Key trends over time"
+     },
+     {
+      "items": [
+       {
+        "claim": "Mild swelling remained and flexion reached 110 degrees.",
+        "citations": [
+         {
+          "quote": "Mild swelling remains.",
+          "chunk_id": "CHK-DOC-103-02-01",
+          "source_id": "DOC-103-02"
+         },
+         {
+          "quote": "ROM: 0-110 degrees flexion.",
+          "chunk_id": "CHK-DOC-103-02-01",
+          "source_id": "DOC-103-02"
+         }
+        ]
+       },
+       {
+        "claim": "Grade II chondromalacia was found during surgery.",
+        "citations": [
+         {
+          "quote": "Grade II chondromalacia of medial femoral condyle.",
+          "chunk_id": "CHK-DOC-103-01-01",
+          "source_id": "DOC-103-01"
+         }
+        ]
+       },
+       {
+        "claim": "Ibuprofen 600mg three times daily is listed alongside lisinopril and aspirin.",
+        "citations": [
+         {
+          "quote": "Ibuprofen 600mg - Three times daily with food",
+          "chunk_id": "CHK-DOC-103-04-01",
+          "source_id": "DOC-103-04"
+         },
+         {
+          "quote": "Lisinopril 10mg - Once daily (for hypertension)",
+          "chunk_id": "CHK-DOC-103-04-01",
+          "source_id": "DOC-103-04"
+         },
+         {
+          "quote": "Aspirin 81mg - Once daily",
+          "chunk_id": "CHK-DOC-103-04-01",
+          "source_id": "DOC-103-04"
+         }
+        ]
+       }
+      ],
+      "title": "Important context for the upcoming visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "No kidney function labs are recorded after surgery. The last eGFR was pre-op.",
+        "citations": [
+         {
+          "quote": "eGFR: 92 mL/min",
+          "chunk_id": "CHK-DOC-103-05-01",
+          "source_id": "DOC-103-05"
+         }
+        ]
+       },
+       {
+        "claim": "A stop date for ibuprofen: Not available in the record.",
+        "citations": []
+       },
+       {
+        "claim": "Physical therapy progress notes: Not available in the record.",
+        "citations": []
+       }
+      ],
+      "title": "Missing or unclear information"
+     }
+    ],
+    "warnings": [],
+    "patient_id": "PT-103"
+   },
+   "dashboard": {
+    "metrics": [
+     {
+      "unit": "/10",
+      "label": "Pain Level",
+      "dataPoints": [
+       {
+        "date": "2025-11-03",
+        "unit": "/10",
+        "quote": "pain level 3/10",
+        "value": 3,
+        "chunk_id": "CHK-DOC-103-02-01",
+        "source_id": "DOC-103-02"
+       }
+      ]
+     },
+     {
+      "unit": "mmHg",
+      "label": "BP Systolic",
+      "dataPoints": [
+       {
+        "date": "2025-10-10",
+        "unit": "mmHg",
+        "quote": "BP: 132/80",
+        "value": 132,
+        "chunk_id": "CHK-DOC-103-05-01",
+        "source_id": "DOC-103-05"
+       },
+       {
+        "date": "2025-11-03",
+        "unit": "mmHg",
+        "quote": "BP: 128/78",
+        "value": 128,
+        "chunk_id": "CHK-DOC-103-02-01",
+        "source_id": "DOC-103-02"
+       }
+      ]
+     },
+     {
+      "unit": "mL/min",
+      "label": "eGFR",
+      "dataPoints": [
+       {
+        "date": "2025-10-10",
+        "unit": "mL/min",
+        "quote": "eGFR: 92 mL/min",
+        "value": 92,
+        "chunk_id": "CHK-DOC-103-05-01",
+        "source_id": "DOC-103-05"
+       }
+      ]
+     },
+     {
+      "unit": "g/dL",
+      "label": "Hemoglobin",
+      "dataPoints": [
+       {
+        "date": "2025-10-10",
+        "unit": "g/dL",
+        "quote": "Hemoglobin: 14.2 g/dL",
+        "value": 14.2,
+        "chunk_id": "CHK-DOC-103-05-01",
+        "source_id": "DOC-103-05"
+       }
+      ]
+     }
+    ],
+    "isSample": true,
+    "patient_id": "PT-103",
+    "clinicalPanels": [
+     {
+      "items": [
+       {
+        "text": "Knee pain and mild swelling after surgery",
+        "citations": [
+         {
+          "quote": "Mild swelling remains. Patient reports pain level 3/10 (down from 7/10 post-op).",
+          "chunk_id": "CHK-DOC-103-02-01",
+          "source_id": "DOC-103-02"
+         }
+        ]
+       }
+      ],
+      "title": "Presenting Issues",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Medial meniscus tear with Grade II chondromalacia",
+        "citations": [
+         {
+          "quote": "Medial meniscus tear, Grade II chondromalacia of medial femoral condyle.",
+          "chunk_id": "CHK-DOC-103-01-01",
+          "source_id": "DOC-103-01"
+         }
+        ]
+       },
+       {
+        "text": "Hypertension",
+        "citations": [
+         {
+          "quote": "Lisinopril 10mg - Once daily (for hypertension)",
+          "chunk_id": "CHK-DOC-103-04-01",
+          "source_id": "DOC-103-04"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Diagnosis",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Physical therapy, with ibuprofen for pain",
+        "citations": [
+         {
+          "quote": "Started physical therapy. Ibuprofen 600mg TID for pain management.",
+          "chunk_id": "CHK-DOC-103-02-01",
+          "source_id": "DOC-103-02"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Prognosis / Future Outlook / Plan",
+      "available": true
+     }
+    ],
+    "predictiveAnalytics": {
+     "trendSignals": [
+      {
+       "summary": "132 mmHg before surgery and 128 mmHg after.",
+       "citations": [
+        {
+         "quote": "BP: 132/80",
+         "chunk_id": "CHK-DOC-103-05-01",
+         "source_id": "DOC-103-05"
+        },
+        {
+         "quote": "BP: 128/78",
+         "chunk_id": "CHK-DOC-103-02-01",
+         "source_id": "DOC-103-02"
+        }
+       ],
+       "direction": "stable",
+       "metricLabel": "BP Systolic"
+      }
+     ],
+     "riskStatements": []
+    },
+    "demographicComparisons": {
+     "summary": "Blood pressure and pre-operative kidney function are both within target.",
+     "comparisons": [
+      {
+       "unit": "mmHg",
+       "citations": [
+        {
+         "quote": "BP: 128/78",
+         "chunk_id": "CHK-DOC-103-02-01",
+         "source_id": "DOC-103-02"
+        },
+        {
+         "quote": "Target for most adults with hypertension: < 130/80 mmHg.",
+         "chunk_id": "REF-GUIDELINES-002",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "at_target",
+       "metricLabel": "BP Systolic",
+       "patientValue": 128,
+       "referenceMean": null,
+       "interpretation": "Just under the 130 mmHg target.",
+       "referenceRange": "< 130 mmHg",
+       "demographicGroup": "Hispanic or Latino male, mid 50s"
+      },
+      {
+       "unit": "mL/min",
+       "citations": [
+        {
+         "quote": "eGFR: 92 mL/min",
+         "chunk_id": "CHK-DOC-103-05-01",
+         "source_id": "DOC-103-05"
+        },
+        {
+         "quote": "eGFR normal > 90 mL/min/1.73m2.",
+         "chunk_id": "REF-GUIDELINES-003",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "within_range",
+       "metricLabel": "eGFR",
+       "patientValue": 92,
+       "referenceMean": null,
+       "interpretation": "Kidney function was normal before surgery.",
+       "referenceRange": "> 90 mL/min",
+       "demographicGroup": "Hispanic or Latino male, mid 50s"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 6,
+   "patientId": "PT-106",
+   "name": "Aisha Patel",
+   "dateOfBirth": "1987-12-05",
+   "sex": "Female",
+   "ethnicity": "Asian - South Asian",
+   "appointmentTime": "03:30 PM",
+   "visitReason": "CKD & Diabetes Management",
+   "status": "Ready",
+   "summary": {
+    "isSample": true,
+    "sections": [
+     {
+      "items": [
+       {
+        "claim": "eGFR rose to 47 mL/min and UACR fell to 95 mg/g.",
+        "citations": [
+         {
+          "quote": "eGFR: 47 mL/min (Improved from 44)",
+          "chunk_id": "CHK-DOC-106-06-01",
+          "source_id": "DOC-106-06"
+         },
+         {
+          "quote": "UACR: 95 mg/g (Significantly Improved from 140)",
+          "chunk_id": "CHK-DOC-106-06-01",
+          "source_id": "DOC-106-06"
+         }
+        ]
+       },
+       {
+        "claim": "HbA1c improved to 7.1%.",
+        "citations": [
+         {
+          "quote": "HbA1c: 7.1% (Improved from 7.6%)",
+          "chunk_id": "CHK-DOC-106-06-01",
+          "source_id": "DOC-106-06"
+         }
+        ]
+       },
+       {
+        "claim": "Blood pressure reached 128/76, within the target set in January.",
+        "citations": [
+         {
+          "quote": "BP: 128/76.",
+          "chunk_id": "CHK-DOC-106-05-01",
+          "source_id": "DOC-106-05"
+         },
+         {
+          "quote": "Target BP <130/80.",
+          "chunk_id": "CHK-DOC-106-01-01",
+          "source_id": "DOC-106-01"
+         }
+        ]
+       }
+      ],
+      "title": "What changed since last visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "Kidney function improved, with eGFR up from 42 to 47 mL/min.",
+        "citations": [
+         {
+          "quote": "eGFR: 42 mL/min (Stage 3b CKD)",
+          "chunk_id": "CHK-DOC-106-02-01",
+          "source_id": "DOC-106-02"
+         },
+         {
+          "quote": "eGFR: 47 mL/min",
+          "chunk_id": "CHK-DOC-106-06-01",
+          "source_id": "DOC-106-06"
+         }
+        ]
+       },
+       {
+        "claim": "Urine protein nearly halved, from 180 to 95 mg/g.",
+        "citations": [
+         {
+          "quote": "UACR: 180 mg/g (Moderately Elevated)",
+          "chunk_id": "CHK-DOC-106-02-01",
+          "source_id": "DOC-106-02"
+         },
+         {
+          "quote": "UACR: 95 mg/g",
+          "chunk_id": "CHK-DOC-106-06-01",
+          "source_id": "DOC-106-06"
+         }
+        ]
+       },
+       {
+        "claim": "HbA1c dropped from 8.2% to 7.1%.",
+        "citations": [
+         {
+          "quote": "HbA1c: 8.2%",
+          "chunk_id": "CHK-DOC-106-02-01",
+          "source_id": "DOC-106-02"
+         },
+         {
+          "quote": "HbA1c: 7.1%",
+          "chunk_id": "CHK-DOC-106-06-01",
+          "source_id": "DOC-106-06"
+         }
+        ]
+       }
+      ],
+      "title": "Key trends over time"
+     },
+     {
+      "items": [
+       {
+        "claim": "Nephrology describes an excellent response to dapagliflozin.",
+        "citations": [
+         {
+          "quote": "Excellent response to SGLT2 inhibitor. CKD stable. Diabetic nephropathy improving.",
+          "chunk_id": "CHK-DOC-106-05-01",
+          "source_id": "DOC-106-05"
+         }
+        ]
+       },
+       {
+        "claim": "Losartan was raised to 100mg and metformin was added in April.",
+        "citations": [
+         {
+          "quote": "Increase Losartan to 100mg daily. Add Metformin 500mg BID (safe with eGFR >30).",
+          "chunk_id": "CHK-DOC-106-03-01",
+          "source_id": "DOC-106-03"
+         }
+        ]
+       },
+       {
+        "claim": "Dietary counseling on protein and sodium was planned.",
+        "citations": [
+         {
+          "quote": "Dietary counseling for protein and sodium restriction.",
+          "chunk_id": "CHK-DOC-106-05-01",
+          "source_id": "DOC-106-05"
+         }
+        ]
+       }
+      ],
+      "title": "Important context for the upcoming visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "The 4-month recheck planned in August is not in the record.",
+        "citations": [
+         {
+          "quote": "Recheck in 4 months.",
+          "chunk_id": "CHK-DOC-106-05-01",
+          "source_id": "DOC-106-05"
+         }
+        ]
+       },
+       {
+        "claim": "Iron is prescribed for mild anemia, but no hemoglobin result is recorded.",
+        "citations": [
+         {
+          "quote": "Ferrous sulfate 325mg - Once daily (for mild anemia)",
+          "chunk_id": "CHK-DOC-106-07-01",
+          "source_id": "DOC-106-07"
+         }
+        ]
+       },
+       {
+        "claim": "Amlodipine is on the medication list, but no note documents starting it.",
+        "citations": [
+         {
+          "quote": "Amlodipine 5mg - Once daily (for hypertension)",
+          "chunk_id": "CHK-DOC-106-07-01",
+          "source_id": "DOC-106-07"
+         }
+        ]
+       }
+      ],
+      "title": "Missing or unclear information"
+     }
+    ],
+    "warnings": [],
+    "patient_id": "PT-106"
+   },
+   "dashboard": {
+    "metrics": [
+     {
+      "unit": "mL/min",
+      "label": "eGFR",
+      "dataPoints": [
+       {
+        "date": "2025-01-15",
+        "unit": "mL/min",
+        "quote": "eGFR: 42 mL/min",
+        "value": 42,
+        "chunk_id": "CHK-DOC-106-01-01",
+        "source_id": "DOC-106-01"
+       },
+       {
+        "date": "2025-04-20",
+        "unit": "mL/min",
+        "quote": "eGFR: 44 mL/min",
+        "value": 44,
+        "chunk_id": "CHK-DOC-106-03-01",
+        "source_id": "DOC-106-03"
+       },
+       {
+        "date": "2025-08-18",
+        "unit": "mL/min",
+        "quote": "eGFR: 47 mL/min",
+        "value": 47,
+        "chunk_id": "CHK-DOC-106-05-01",
+        "source_id": "DOC-106-05"
+       }
+      ]
+     },
+     {
+      "unit": "mg/g",
+      "label": "UACR",
+      "dataPoints": [
+       {
+        "date": "2025-01-15",
+        "unit": "mg/g",
+        "quote": "UACR): 180 mg/g",
+        "value": 180,
+        "chunk_id": "CHK-DOC-106-01-01",
+        "source_id": "DOC-106-01"
+       },
+       {
+        "date": "2025-04-20",
+        "unit": "mg/g",
+        "quote": "UACR: 140 mg/g",
+        "value": 140,
+        "chunk_id": "CHK-DOC-106-03-01",
+        "source_id": "DOC-106-03"
+       },
+       {
+        "date": "2025-08-18",
+        "unit": "mg/g",
+        "quote": "UACR: 95 mg/g",
+        "value": 95,
+        "chunk_id": "CHK-DOC-106-05-01",
+        "source_id": "DOC-106-05"
+       }
+      ]
+     },
+     {
+      "unit": "%",
+      "label": "HbA1c",
+      "dataPoints": [
+       {
+        "date": "2025-01-15",
+        "unit": "%",
+        "quote": "HbA1c: 8.2%",
+        "value": 8.2,
+        "chunk_id": "CHK-DOC-106-01-01",
+        "source_id": "DOC-106-01"
+       },
+       {
+        "date": "2025-04-20",
+        "unit": "%",
+        "quote": "HbA1c: 7.6%",
+        "value": 7.6,
+        "chunk_id": "CHK-DOC-106-03-01",
+        "source_id": "DOC-106-03"
+       },
+       {
+        "date": "2025-08-18",
+        "unit": "%",
+        "quote": "HbA1c: 7.1%",
+        "value": 7.1,
+        "chunk_id": "CHK-DOC-106-05-01",
+        "source_id": "DOC-106-05"
+       }
+      ]
+     },
+     {
+      "unit": "mmHg",
+      "label": "BP Systolic",
+      "dataPoints": [
+       {
+        "date": "2025-01-15",
+        "unit": "mmHg",
+        "quote": "BP: 142/88",
+        "value": 142,
+        "chunk_id": "CHK-DOC-106-01-01",
+        "source_id": "DOC-106-01"
+       },
+       {
+        "date": "2025-04-20",
+        "unit": "mmHg",
+        "quote": "BP: 135/82",
+        "value": 135,
+        "chunk_id": "CHK-DOC-106-03-01",
+        "source_id": "DOC-106-03"
+       },
+       {
+        "date": "2025-08-18",
+        "unit": "mmHg",
+        "quote": "BP: 128/76",
+        "value": 128,
+        "chunk_id": "CHK-DOC-106-05-01",
+        "source_id": "DOC-106-05"
+       }
+      ]
+     },
+     {
+      "unit": "mg/dL",
+      "label": "Creatinine",
+      "dataPoints": [
+       {
+        "date": "2025-01-15",
+        "unit": "mg/dL",
+        "quote": "Creatinine: 1.6 mg/dL",
+        "value": 1.6,
+        "chunk_id": "CHK-DOC-106-01-01",
+        "source_id": "DOC-106-01"
+       },
+       {
+        "date": "2025-04-20",
+        "unit": "mg/dL",
+        "quote": "Creatinine: 1.5 mg/dL",
+        "value": 1.5,
+        "chunk_id": "CHK-DOC-106-03-01",
+        "source_id": "DOC-106-03"
+       },
+       {
+        "date": "2025-08-18",
+        "unit": "mg/dL",
+        "quote": "Creatinine: 1.4 mg/dL",
+        "value": 1.4,
+        "chunk_id": "CHK-DOC-106-05-01",
+        "source_id": "DOC-106-05"
+       }
+      ]
+     },
+     {
+      "unit": "mg/dL",
+      "label": "Glucose",
+      "dataPoints": [
+       {
+        "date": "2025-01-15",
+        "unit": "mg/dL",
+        "quote": "Fasting glucose: 165 mg/dL",
+        "value": 165,
+        "chunk_id": "CHK-DOC-106-01-01",
+        "source_id": "DOC-106-01"
+       },
+       {
+        "date": "2025-04-20",
+        "unit": "mg/dL",
+        "quote": "Glucose: 140 mg/dL",
+        "value": 140,
+        "chunk_id": "CHK-DOC-106-03-01",
+        "source_id": "DOC-106-03"
+       },
+       {
+        "date": "2025-08-18",
+        "unit": "mg/dL",
+        "quote": "Glucose: 125 mg/dL",
+        "value": 125,
+        "chunk_id": "CHK-DOC-106-06-01",
+        "source_id": "DOC-106-06"
+       }
+      ]
+     }
+    ],
+    "isSample": true,
+    "patient_id": "PT-106",
+    "clinicalPanels": [
+     {
+      "items": [
+       {
+        "text": "Declining kidney function with Type 2 Diabetes",
+        "citations": [
+         {
+          "quote": "Referred for declining kidney function in setting of Type 2 Diabetes diagnosed 8 years ago.",
+          "chunk_id": "CHK-DOC-106-01-01",
+          "source_id": "DOC-106-01"
+         }
+        ]
+       }
+      ],
+      "title": "Presenting Issues",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Diabetic nephropathy, CKD Stage 3b",
+        "citations": [
+         {
+          "quote": "Diabetic nephropathy, CKD Stage 3b.",
+          "chunk_id": "CHK-DOC-106-01-01",
+          "source_id": "DOC-106-01"
+         }
+        ]
+       },
+       {
+        "text": "Type 2 Diabetes",
+        "citations": [
+         {
+          "quote": "Type 2 Diabetes with suboptimal control.",
+          "chunk_id": "CHK-DOC-106-01-01",
+          "source_id": "DOC-106-01"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Diagnosis",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Risk of dialysis within 5 years estimated below 10%",
+        "citations": [
+         {
+          "quote": "risk of progression to dialysis within 5 years estimated at less than 10%",
+          "chunk_id": "CHK-DOC-106-05-01",
+          "source_id": "DOC-106-05"
+         }
+        ]
+       },
+       {
+        "text": "Continue all medications and maintain blood pressure target",
+        "citations": [
+         {
+          "quote": "Continue all medications. Maintain BP target.",
+          "chunk_id": "CHK-DOC-106-05-01",
+          "source_id": "DOC-106-05"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Prognosis / Future Outlook / Plan",
+      "available": true
+     }
+    ],
+    "predictiveAnalytics": {
+     "trendSignals": [
+      {
+       "summary": "Up from 42 to 47 mL/min.",
+       "citations": [
+        {
+         "quote": "eGFR: 42 mL/min",
+         "chunk_id": "CHK-DOC-106-01-01",
+         "source_id": "DOC-106-01"
+        },
+        {
+         "quote": "eGFR: 47 mL/min",
+         "chunk_id": "CHK-DOC-106-05-01",
+         "source_id": "DOC-106-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "eGFR"
+      },
+      {
+       "summary": "Down from 180 to 95 mg/g.",
+       "citations": [
+        {
+         "quote": "UACR): 180 mg/g",
+         "chunk_id": "CHK-DOC-106-01-01",
+         "source_id": "DOC-106-01"
+        },
+        {
+         "quote": "UACR: 95 mg/g",
+         "chunk_id": "CHK-DOC-106-05-01",
+         "source_id": "DOC-106-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "UACR"
+      },
+      {
+       "summary": "Down from 8.2% to 7.1%.",
+       "citations": [
+        {
+         "quote": "HbA1c: 8.2%",
+         "chunk_id": "CHK-DOC-106-01-01",
+         "source_id": "DOC-106-01"
+        },
+        {
+         "quote": "HbA1c: 7.1%",
+         "chunk_id": "CHK-DOC-106-05-01",
+         "source_id": "DOC-106-05"
+        }
+       ],
+       "direction": "improving",
+       "metricLabel": "HbA1c"
+      }
+     ],
+     "riskStatements": [
+      {
+       "citations": [
+        {
+         "quote": "risk of progression to dialysis within 5 years estimated at less than 10%",
+         "chunk_id": "CHK-DOC-106-05-01",
+         "source_id": "DOC-106-05"
+        }
+       ],
+       "condition": "Progression to dialysis",
+       "riskLevel": "low",
+       "statement": "Risk within 5 years is estimated at less than 10% on the current trajectory."
+      }
+     ]
+    },
+    "demographicComparisons": {
+     "summary": "Blood pressure is at target, HbA1c is close, and kidney function is reduced but improving.",
+     "comparisons": [
+      {
+       "unit": "%",
+       "citations": [
+        {
+         "quote": "HbA1c: 7.1%",
+         "chunk_id": "CHK-DOC-106-05-01",
+         "source_id": "DOC-106-05"
+        },
+        {
+         "quote": "HbA1c target < 7.0% for most adults with diabetes.",
+         "chunk_id": "REF-GUIDELINES-001",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "above_target",
+       "metricLabel": "HbA1c",
+       "patientValue": 7.1,
+       "referenceMean": null,
+       "interpretation": "Very close to the 7.0% target.",
+       "referenceRange": "< 7.0%",
+       "demographicGroup": "South Asian female, late 30s"
+      },
+      {
+       "unit": "mmHg",
+       "citations": [
+        {
+         "quote": "BP: 128/76",
+         "chunk_id": "CHK-DOC-106-05-01",
+         "source_id": "DOC-106-05"
+        },
+        {
+         "quote": "Target for most adults with hypertension: < 130/80 mmHg.",
+         "chunk_id": "REF-GUIDELINES-002",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "at_target",
+       "metricLabel": "BP Systolic",
+       "patientValue": 128,
+       "referenceMean": null,
+       "interpretation": "Under the 130 mmHg target.",
+       "referenceRange": "< 130 mmHg",
+       "demographicGroup": "South Asian female, late 30s"
+      },
+      {
+       "unit": "mL/min",
+       "citations": [
+        {
+         "quote": "eGFR: 47 mL/min",
+         "chunk_id": "CHK-DOC-106-05-01",
+         "source_id": "DOC-106-05"
+        },
+        {
+         "quote": "eGFR normal > 90 mL/min/1.73m2.",
+         "chunk_id": "REF-GUIDELINES-003",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "below_range",
+       "metricLabel": "eGFR",
+       "patientValue": 47,
+       "referenceMean": null,
+       "interpretation": "Improved into the Stage 3a range (45-59).",
+       "referenceRange": "> 90 mL/min",
+       "demographicGroup": "South Asian female, late 30s"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 7,
+   "patientId": "PT-107",
+   "name": "James Washington",
+   "dateOfBirth": "1951-08-19",
+   "sex": "Male",
+   "ethnicity": "Black or African American",
+   "appointmentTime": "04:00 PM",
+   "visitReason": "COPD Exacerbation Follow-up",
+   "status": "Ready",
+   "summary": {
+    "isSample": true,
+    "sections": [
+     {
+      "items": [
+       {
+        "claim": "BNP rose again to 480 pg/mL.",
+        "citations": [
+         {
+          "quote": "BNP: 480 pg/mL (Rising)",
+          "chunk_id": "CHK-DOC-107-05-01",
+          "source_id": "DOC-107-05"
+         }
+        ]
+       },
+       {
+        "claim": "FEV1 recovered slightly to 46% predicted.",
+        "citations": [
+         {
+          "quote": "FEV1: 1.38 L (46% predicted) - Slightly improved from post-exacerbation",
+          "chunk_id": "CHK-DOC-107-05-01",
+          "source_id": "DOC-107-05"
+         }
+        ]
+       },
+       {
+        "claim": "Fluticasone/salmeterol was added after the June exacerbation.",
+        "citations": [
+         {
+          "quote": "Add Fluticasone/Salmeterol 250/50 inhaler BID.",
+          "chunk_id": "CHK-DOC-107-04-01",
+          "source_id": "DOC-107-04"
+         }
+        ]
+       }
+      ],
+      "title": "What changed since last visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "BNP climbed from 350 to 420 to 480 pg/mL during 2025.",
+        "citations": [
+         {
+          "quote": "BNP: 350 pg/mL (Mildly Elevated)",
+          "chunk_id": "CHK-DOC-107-02-01",
+          "source_id": "DOC-107-02"
+         },
+         {
+          "quote": "BNP: 420 pg/mL",
+          "chunk_id": "CHK-DOC-107-04-01",
+          "source_id": "DOC-107-04"
+         },
+         {
+          "quote": "BNP: 480 pg/mL (Rising)",
+          "chunk_id": "CHK-DOC-107-05-01",
+          "source_id": "DOC-107-05"
+         }
+        ]
+       },
+       {
+        "claim": "Lung function has not returned to its 48% baseline.",
+        "citations": [
+         {
+          "quote": "FEV1: 1.45 L (48% predicted)",
+          "chunk_id": "CHK-DOC-107-01-01",
+          "source_id": "DOC-107-01"
+         },
+         {
+          "quote": "partially recovered but below previous baseline of 48%",
+          "chunk_id": "CHK-DOC-107-04-01",
+          "source_id": "DOC-107-04"
+         }
+        ]
+       },
+       {
+        "claim": "Weight is down 7 lbs, from 195 to 188 lbs.",
+        "citations": [
+         {
+          "quote": "Weight: 195 lbs.",
+          "chunk_id": "CHK-DOC-107-02-01",
+          "source_id": "DOC-107-02"
+         },
+         {
+          "quote": "Weight: 188 lbs.",
+          "chunk_id": "CHK-DOC-107-05-01",
+          "source_id": "DOC-107-05"
+         }
+        ]
+       }
+      ],
+      "title": "Key trends over time"
+     },
+     {
+      "items": [
+       {
+        "claim": "He was admitted for 48 hours in June with an acute COPD exacerbation.",
+        "citations": [
+         {
+          "quote": "Admitted for 48 hours.",
+          "chunk_id": "CHK-DOC-107-03-01",
+          "source_id": "DOC-107-03"
+         }
+        ]
+       },
+       {
+        "claim": "Room-air oxygen was 90%. Home oxygen evaluation was planned below 88%.",
+        "citations": [
+         {
+          "quote": "O2 Sat: 90%",
+          "chunk_id": "CHK-DOC-107-05-01",
+          "source_id": "DOC-107-05"
+         },
+         {
+          "quote": "Home O2 evaluation if sats drop below 88%.",
+          "chunk_id": "CHK-DOC-107-04-01",
+          "source_id": "DOC-107-04"
+         }
+        ]
+       },
+       {
+        "claim": "Pulmonology asked for monitoring of heart failure progression.",
+        "citations": [
+         {
+          "quote": "BNP slightly elevated - monitor for CHF progression.",
+          "chunk_id": "CHK-DOC-107-04-01",
+          "source_id": "DOC-107-04"
+         }
+        ]
+       }
+      ],
+      "title": "Important context for the upcoming visit"
+     },
+     {
+      "items": [
+       {
+        "claim": "The last echo on record is from 2024, before BNP began rising.",
+        "citations": [
+         {
+          "quote": "LVEF 45% on last echo 2024",
+          "chunk_id": "CHK-DOC-107-01-01",
+          "source_id": "DOC-107-01"
+         }
+        ]
+       },
+       {
+        "claim": "No outcome is recorded for the pulmonary rehabilitation referral.",
+        "citations": [
+         {
+          "quote": "Pulmonary rehabilitation referral.",
+          "chunk_id": "CHK-DOC-107-01-01",
+          "source_id": "DOC-107-01"
+         }
+        ]
+       },
+       {
+        "claim": "Vaccinations were planned, but none are documented as given.",
+        "citations": [
+         {
+          "quote": "Annual influenza and pneumococcal vaccination.",
+          "chunk_id": "CHK-DOC-107-01-01",
+          "source_id": "DOC-107-01"
+         }
+        ]
+       }
+      ],
+      "title": "Missing or unclear information"
+     }
+    ],
+    "warnings": [
+     "BNP has risen at each check (350, 420, 480 pg/mL) with no repeat echo on file.",
+     "Room-air oxygen saturation was 90% in October, close to the 88% home oxygen threshold."
+    ],
+    "patient_id": "PT-107"
+   },
+   "dashboard": {
+    "metrics": [
+     {
+      "unit": "%",
+      "label": "FEV1 (% predicted)",
+      "dataPoints": [
+       {
+        "date": "2025-02-05",
+        "unit": "%",
+        "quote": "FEV1: 1.45 L (48% predicted)",
+        "value": 48,
+        "chunk_id": "CHK-DOC-107-01-01",
+        "source_id": "DOC-107-01"
+       },
+       {
+        "date": "2025-06-12",
+        "unit": "%",
+        "quote": "FEV1 (post-bronchodilator during admission): 1.20 L (40% predicted)",
+        "value": 40,
+        "chunk_id": "CHK-DOC-107-03-01",
+        "source_id": "DOC-107-03"
+       },
+       {
+        "date": "2025-07-10",
+        "unit": "%",
+        "quote": "FEV1: 1.35 L (45% predicted)",
+        "value": 45,
+        "chunk_id": "CHK-DOC-107-04-01",
+        "source_id": "DOC-107-04"
+       },
+       {
+        "date": "2025-10-20",
+        "unit": "%",
+        "quote": "FEV1: 1.38 L (46% predicted)",
+        "value": 46,
+        "chunk_id": "CHK-DOC-107-05-01",
+        "source_id": "DOC-107-05"
+       }
+      ]
+     },
+     {
+      "unit": "pg/mL",
+      "label": "BNP",
+      "dataPoints": [
+       {
+        "date": "2025-02-05",
+        "unit": "pg/mL",
+        "quote": "BNP: 350 pg/mL",
+        "value": 350,
+        "chunk_id": "CHK-DOC-107-01-01",
+        "source_id": "DOC-107-01"
+       },
+       {
+        "date": "2025-07-10",
+        "unit": "pg/mL",
+        "quote": "BNP: 420 pg/mL",
+        "value": 420,
+        "chunk_id": "CHK-DOC-107-04-01",
+        "source_id": "DOC-107-04"
+       },
+       {
+        "date": "2025-10-20",
+        "unit": "pg/mL",
+        "quote": "BNP: 480 pg/mL",
+        "value": 480,
+        "chunk_id": "CHK-DOC-107-05-01",
+        "source_id": "DOC-107-05"
+       }
+      ]
+     },
+     {
+      "unit": "%",
+      "label": "O2 Saturation",
+      "dataPoints": [
+       {
+        "date": "2025-02-05",
+        "unit": "%",
+        "quote": "O2 Sat: 91%",
+        "value": 91,
+        "chunk_id": "CHK-DOC-107-01-01",
+        "source_id": "DOC-107-01"
+       },
+       {
+        "date": "2025-06-12",
+        "unit": "%",
+        "quote": "O2 Sat: 85%",
+        "value": 85,
+        "chunk_id": "CHK-DOC-107-03-01",
+        "source_id": "DOC-107-03"
+       },
+       {
+        "date": "2025-07-10",
+        "unit": "%",
+        "quote": "O2 Sat: 92%",
+        "value": 92,
+        "chunk_id": "CHK-DOC-107-04-01",
+        "source_id": "DOC-107-04"
+       },
+       {
+        "date": "2025-10-20",
+        "unit": "%",
+        "quote": "O2 Sat: 90%",
+        "value": 90,
+        "chunk_id": "CHK-DOC-107-05-01",
+        "source_id": "DOC-107-05"
+       }
+      ]
+     },
+     {
+      "unit": "lbs",
+      "label": "Weight",
+      "dataPoints": [
+       {
+        "date": "2025-02-05",
+        "unit": "lbs",
+        "quote": "Weight: 195 lbs",
+        "value": 195,
+        "chunk_id": "CHK-DOC-107-01-01",
+        "source_id": "DOC-107-01"
+       },
+       {
+        "date": "2025-06-12",
+        "unit": "lbs",
+        "quote": "Weight: 192 lbs",
+        "value": 192,
+        "chunk_id": "CHK-DOC-107-03-01",
+        "source_id": "DOC-107-03"
+       },
+       {
+        "date": "2025-07-10",
+        "unit": "lbs",
+        "quote": "Weight: 190 lbs",
+        "value": 190,
+        "chunk_id": "CHK-DOC-107-04-01",
+        "source_id": "DOC-107-04"
+       },
+       {
+        "date": "2025-10-20",
+        "unit": "lbs",
+        "quote": "Weight: 188 lbs",
+        "value": 188,
+        "chunk_id": "CHK-DOC-107-05-01",
+        "source_id": "DOC-107-05"
+       }
+      ]
+     },
+     {
+      "unit": "mL/min",
+      "label": "eGFR",
+      "dataPoints": [
+       {
+        "date": "2025-02-05",
+        "unit": "mL/min",
+        "quote": "eGFR: 62 mL/min",
+        "value": 62,
+        "chunk_id": "CHK-DOC-107-02-01",
+        "source_id": "DOC-107-02"
+       },
+       {
+        "date": "2025-10-20",
+        "unit": "mL/min",
+        "quote": "eGFR: 58 mL/min",
+        "value": 58,
+        "chunk_id": "CHK-DOC-107-05-01",
+        "source_id": "DOC-107-05"
+       }
+      ]
+     },
+     {
+      "unit": "mmHg",
+      "label": "BP Systolic",
+      "dataPoints": [
+       {
+        "date": "2025-02-05",
+        "unit": "mmHg",
+        "quote": "BP: 135/78",
+        "value": 135,
+        "chunk_id": "CHK-DOC-107-01-01",
+        "source_id": "DOC-107-01"
+       },
+       {
+        "date": "2025-06-12",
+        "unit": "mmHg",
+        "quote": "BP: 145/85",
+        "value": 145,
+        "chunk_id": "CHK-DOC-107-03-01",
+        "source_id": "DOC-107-03"
+       },
+       {
+        "date": "2025-07-10",
+        "unit": "mmHg",
+        "quote": "BP: 130/75",
+        "value": 130,
+        "chunk_id": "CHK-DOC-107-04-01",
+        "source_id": "DOC-107-04"
+       },
+       {
+        "date": "2025-10-20",
+        "unit": "mmHg",
+        "quote": "BP: 132/76",
+        "value": 132,
+        "chunk_id": "CHK-DOC-107-05-01",
+        "source_id": "DOC-107-05"
+       }
+      ]
+     }
+    ],
+    "isSample": true,
+    "patient_id": "PT-107",
+    "clinicalPanels": [
+     {
+      "items": [
+       {
+        "text": "Progressive shortness of breath over 2 years",
+        "citations": [
+         {
+          "quote": "Progressive dyspnea over 2 years.",
+          "chunk_id": "CHK-DOC-107-01-01",
+          "source_id": "DOC-107-01"
+         }
+        ]
+       },
+       {
+        "text": "Acute worsening with purulent sputum and fever in June",
+        "citations": [
+         {
+          "quote": "Acute worsening of dyspnea over 2 days, increased sputum production (purulent), fever 100.8F.",
+          "chunk_id": "CHK-DOC-107-03-01",
+          "source_id": "DOC-107-03"
+         }
+        ]
+       }
+      ],
+      "title": "Presenting Issues",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Severe COPD (GOLD III) with heart failure",
+        "citations": [
+         {
+          "quote": "Severe COPD (GOLD III) with concurrent HFpEF.",
+          "chunk_id": "CHK-DOC-107-01-01",
+          "source_id": "DOC-107-01"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Diagnosis",
+      "available": true
+     },
+     {
+      "items": [
+       {
+        "text": "Estimated 4-year mortality of about 40-50%",
+        "citations": [
+         {
+          "quote": "estimated 4-year mortality approximately 40-50%",
+          "chunk_id": "CHK-DOC-107-04-01",
+          "source_id": "DOC-107-04"
+         }
+        ]
+       },
+       {
+        "text": "Continue tiotropium with the added combination inhaler",
+        "citations": [
+         {
+          "quote": "Add Fluticasone/Salmeterol 250/50 inhaler BID. Continue Tiotropium.",
+          "chunk_id": "CHK-DOC-107-04-01",
+          "source_id": "DOC-107-04"
+         }
+        ]
+       }
+      ],
+      "title": "Documented Prognosis / Future Outlook / Plan",
+      "available": true
+     }
+    ],
+    "predictiveAnalytics": {
+     "trendSignals": [
+      {
+       "summary": "Worsening: up from 350 to 480 pg/mL.",
+       "citations": [
+        {
+         "quote": "BNP: 350 pg/mL",
+         "chunk_id": "CHK-DOC-107-01-01",
+         "source_id": "DOC-107-01"
+        },
+        {
+         "quote": "BNP: 480 pg/mL",
+         "chunk_id": "CHK-DOC-107-05-01",
+         "source_id": "DOC-107-05"
+        }
+       ],
+       "direction": "declining",
+       "metricLabel": "BNP"
+      },
+      {
+       "summary": "48% at baseline, 40% during the exacerbation, 46% at last check.",
+       "citations": [
+        {
+         "quote": "FEV1: 1.45 L (48% predicted)",
+         "chunk_id": "CHK-DOC-107-01-01",
+         "source_id": "DOC-107-01"
+        },
+        {
+         "quote": "FEV1: 1.38 L (46% predicted)",
+         "chunk_id": "CHK-DOC-107-05-01",
+         "source_id": "DOC-107-05"
+        }
+       ],
+       "direction": "declining",
+       "metricLabel": "FEV1 (% predicted)"
+      },
+      {
+       "summary": "Down from 62 to 58 mL/min.",
+       "citations": [
+        {
+         "quote": "eGFR: 62 mL/min",
+         "chunk_id": "CHK-DOC-107-02-01",
+         "source_id": "DOC-107-02"
+        },
+        {
+         "quote": "eGFR: 58 mL/min",
+         "chunk_id": "CHK-DOC-107-05-01",
+         "source_id": "DOC-107-05"
+        }
+       ],
+       "direction": "declining",
+       "metricLabel": "eGFR"
+      }
+     ],
+     "riskStatements": [
+      {
+       "citations": [
+        {
+         "quote": "Estimated 4-year mortality approximately 30-40% based on BODE score.",
+         "chunk_id": "CHK-DOC-107-01-01",
+         "source_id": "DOC-107-01"
+        },
+        {
+         "quote": "Updated BODE Index: 6 (worsened from 5).",
+         "chunk_id": "CHK-DOC-107-04-01",
+         "source_id": "DOC-107-04"
+        },
+        {
+         "quote": "estimated 4-year mortality approximately 40-50%",
+         "chunk_id": "CHK-DOC-107-04-01",
+         "source_id": "DOC-107-04"
+        }
+       ],
+       "condition": "COPD with heart failure",
+       "riskLevel": "critical",
+       "statement": "BODE Index worsened from 5 to 6, and estimated 4-year mortality rose from 30-40% to 40-50%."
+      }
+     ]
+    },
+    "demographicComparisons": {
+     "summary": "Lung, heart and kidney markers are all outside their reference ranges.",
+     "comparisons": [
+      {
+       "unit": "%",
+       "citations": [
+        {
+         "quote": "FEV1: 1.38 L (46% predicted)",
+         "chunk_id": "CHK-DOC-107-05-01",
+         "source_id": "DOC-107-05"
+        },
+        {
+         "quote": "GOLD 3 (Severe) 30-49%.",
+         "chunk_id": "REF-GUIDELINES-004",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "below_range",
+       "metricLabel": "FEV1 (% predicted)",
+       "patientValue": 46,
+       "referenceMean": null,
+       "interpretation": "In the GOLD 3 (severe) range.",
+       "referenceRange": ">= 80% (mild) / 30-49% (severe)",
+       "demographicGroup": "Black or African American male, mid 70s"
+      },
+      {
+       "unit": "pg/mL",
+       "citations": [
+        {
+         "quote": "BNP: 480 pg/mL",
+         "chunk_id": "CHK-DOC-107-05-01",
+         "source_id": "DOC-107-05"
+        },
+        {
+         "quote": "BNP normal < 100 pg/mL.",
+         "chunk_id": "REF-GUIDELINES-005",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "above_range",
+       "metricLabel": "BNP",
+       "patientValue": 480,
+       "referenceMean": null,
+       "interpretation": "Well above normal and rising.",
+       "referenceRange": "< 100 pg/mL",
+       "demographicGroup": "Black or African American male, mid 70s"
+      },
+      {
+       "unit": "mL/min",
+       "citations": [
+        {
+         "quote": "eGFR: 58 mL/min",
+         "chunk_id": "CHK-DOC-107-05-01",
+         "source_id": "DOC-107-05"
+        },
+        {
+         "quote": "eGFR normal > 90 mL/min/1.73m2.",
+         "chunk_id": "REF-GUIDELINES-003",
+         "source_id": "REF-GUIDELINES"
+        }
+       ],
+       "assessment": "below_range",
+       "metricLabel": "eGFR",
+       "patientValue": 58,
+       "referenceMean": null,
+       "interpretation": "In the Stage 3a range (45-59).",
+       "referenceRange": "> 90 mL/min",
+       "demographicGroup": "Black or African American male, mid 70s"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "records": [
+  {
+   "id": 48,
+   "sourceId": "DOC-108-01",
+   "patientId": "PT-108",
+   "title": "Endocrinology Note - January",
+   "category": "Note",
+   "date": "2025-01-10",
+   "fullText": "Patient: Elena Rodriguez\nDOB: 1973-04-17 | Sex: Female | Ethnicity: Hispanic\nDate: 2025-01-10\nSubject: Type 1 Diabetes Management\n\nT1D diagnosed at age 14. On insulin pump therapy (Tandem t:slim X2) with Dexcom G7 CGM.\nBP: 120/75. Weight: 140 lbs. BMI: 24.1.\nHbA1c: 7.9%. Time in Range (70-180 mg/dL): 52%. Time below range (<70): 8% - significant hypoglycemia concern.\nFasting glucose: 155 mg/dL.\nMicroalbumin/Cr ratio: 25 mg/g (Normal). Annual eye exam: Mild non-proliferative diabetic retinopathy.\nAssessment: Suboptimal glycemic control with too much variability. Hypoglycemia frequency too high.\nPlan: Adjust pump basal rates. Enable Control-IQ technology. Set glucose target to 110 mg/dL. Review carb counting. Recheck in 3 months."
+  },
+  {
+   "id": 49,
+   "sourceId": "DOC-108-02",
+   "patientId": "PT-108",
+   "title": "Lab Panel - January",
+   "category": "Lab",
+   "date": "2025-01-10",
+   "fullText": "Patient: Elena Rodriguez\nDate: 2025-01-10\n\nHbA1c: 7.9%\nFasting Glucose: 155 mg/dL\nC-Peptide: <0.1 ng/mL (Consistent with T1D)\n\nRenal:\nCreatinine: 0.8 mg/dL\neGFR: 98 mL/min\nMicroalbumin/Cr: 25 mg/g (Normal)\n\nLipids:\nTotal Cholesterol: 195 mg/dL\nLDL: 110 mg/dL\nHDL: 62 mg/dL\nTriglycerides: 115 mg/dL\n\nTSH: 2.5 uIU/mL (Normal)\nWeight: 140 lbs. BP: 120/75."
+  },
+  {
+   "id": 50,
+   "sourceId": "DOC-108-03",
+   "patientId": "PT-108",
+   "title": "Endocrinology Follow-up - April",
+   "category": "Note",
+   "date": "2025-04-15",
+   "fullText": "Patient: Elena Rodriguez\nDate: 2025-04-15\nSubject: 3-Month Diabetes Follow-up\n\nBP: 118/72. Weight: 139 lbs.\nHbA1c: 7.3% (Improved from 7.9%). Time in Range: 62% (improved from 52%). Time below range: 4% (improved from 8%).\nPatient reports fewer hypoglycemic episodes since Control-IQ activated. Better overnight glucose control.\nCGM average glucose: 165 mg/dL (improved from 185 mg/dL).\nAssessment: Significant improvement in glycemic variability and hypoglycemia. Continue optimization.\nPlan: Fine-tune insulin-to-carb ratios. Target TIR >70%. Recheck in 3 months."
+  },
+  {
+   "id": 51,
+   "sourceId": "DOC-108-04",
+   "patientId": "PT-108",
+   "title": "Lab Panel - April",
+   "category": "Lab",
+   "date": "2025-04-15",
+   "fullText": "Patient: Elena Rodriguez\nDate: 2025-04-15\n\nHbA1c: 7.3% (Improved from 7.9%)\nFasting Glucose: 138 mg/dL\n\nRenal:\nCreatinine: 0.8 mg/dL\neGFR: 99 mL/min\nMicroalbumin/Cr: 22 mg/g (Normal)\n\nWeight: 139 lbs. BP: 118/72."
+  },
+  {
+   "id": 52,
+   "sourceId": "DOC-108-05",
+   "patientId": "PT-108",
+   "title": "Endocrinology Follow-up - August",
+   "category": "Note",
+   "date": "2025-08-10",
+   "fullText": "Patient: Elena Rodriguez\nDate: 2025-08-10\nSubject: 6-Month Diabetes Follow-up\n\nBP: 116/70. Weight: 138 lbs.\nHbA1c: 6.9% (Improved from 7.3%). Time in Range: 72% (improved from 62%). Time below range: 3%.\nCGM average glucose: 150 mg/dL.\nExcellent progress. No hypoglycemic emergencies. Annual eye exam: Stable mild NPDR, no progression.\nAssessment: Near-target glycemic control. Excellent CGM metrics.\nPlan: Continue current insulin pump settings. Annual comprehensive labs. Ophthalmology follow-up in 6 months."
+  },
+  {
+   "id": 53,
+   "sourceId": "DOC-108-06",
+   "patientId": "PT-108",
+   "title": "Lab Panel - August",
+   "category": "Lab",
+   "date": "2025-08-10",
+   "fullText": "Patient: Elena Rodriguez\nDate: 2025-08-10\n\nHbA1c: 6.9% (Improved from 7.3%)\nFasting Glucose: 125 mg/dL\n\nRenal:\nCreatinine: 0.8 mg/dL\neGFR: 100 mL/min\nMicroalbumin/Cr: 20 mg/g (Normal)\n\nLipids:\nTotal Cholesterol: 188 mg/dL\nLDL: 105 mg/dL\nHDL: 65 mg/dL\nTriglycerides: 90 mg/dL\n\nTSH: 2.8 uIU/mL (Normal)\nWeight: 138 lbs. BP: 116/70."
+  },
+  {
+   "id": 54,
+   "sourceId": "DOC-108-07",
+   "patientId": "PT-108",
+   "title": "Medication List",
+   "category": "Medication",
+   "date": "2025-08-10",
+   "fullText": "Patient: Elena Rodriguez\nDate: 2025-08-10\n\nCurrent Medications:\n1. Insulin Lispro (via Tandem t:slim X2 pump) - Variable basal and bolus dosing\n2. Total Daily Dose (TDD) approximately 32 units/day\n3. Lisinopril 5mg - Once daily (renoprotective)\n4. Atorvastatin 10mg - Once daily (for LDL management)\n5. Dexcom G7 CGM - Continuous glucose monitoring"
+  },
+  {
+   "id": 1,
+   "sourceId": "DOC-101-01",
+   "patientId": "PT-101",
+   "title": "Visit Note - Primary Care",
+   "category": "Note",
+   "date": "2025-03-10",
+   "fullText": "Patient: John Doe\nDOB: 1963-03-15 | Sex: Male | Ethnicity: Black\nDate: 2025-03-10\nSubject: Annual Checkup\n\nBP: 152/95. Weight: 210 lbs. BMI: 30.2. HbA1c is 7.8%. Fasting glucose 135 mg/dL. Patient reports poor dietary adherence. LDL: 145 mg/dL. HDL: 38 mg/dL. Creatinine: 1.0 mg/dL. eGFR: 82 mL/min.\nPlan: Start Metformin 500mg BID. Start Lisinopril 10mg daily. Refer to dietitian. Recheck in 3 months."
+  },
+  {
+   "id": 2,
+   "sourceId": "DOC-101-02",
+   "patientId": "PT-101",
+   "title": "Lab Panel - June",
+   "category": "Lab",
+   "date": "2025-06-15",
+   "fullText": "Patient: John Doe\nDate: 2025-06-15\n\nMetabolic Panel:\nGlucose: 125 mg/dL (High)\nHbA1c: 7.4% (Slightly Improved)\nCreatinine: 1.0 mg/dL\neGFR: 80 mL/min\n\nLipid Panel:\nLDL: 138 mg/dL\nHDL: 39 mg/dL\nTriglycerides: 180 mg/dL\n\nBP at visit: 148/92"
+  },
+  {
+   "id": 3,
+   "sourceId": "DOC-101-03",
+   "patientId": "PT-101",
+   "title": "Visit Note - Primary Care",
+   "category": "Note",
+   "date": "2025-06-15",
+   "fullText": "Patient: John Doe\nDate: 2025-06-15\nSubject: 3-Month Follow-up\n\nBP: 148/92. Weight: 208 lbs. BMI: 29.9. Patient taking Metformin regularly but still has dietary lapses. HbA1c improved to 7.4%. Lipids still elevated.\nPlan: Increase Metformin to 1000mg BID. Add Atorvastatin 20mg daily. Continue Lisinopril 10mg. Increase to 20mg if BP not improved next visit."
+  },
+  {
+   "id": 4,
+   "sourceId": "DOC-101-04",
+   "patientId": "PT-101",
+   "title": "Visit Note - Cardiology Consult",
+   "category": "Note",
+   "date": "2025-10-01",
+   "fullText": "Patient: John Doe\nDate: 2025-10-01\nSubject: Cardiology Consult\n\nBP: 140/88. Patient complains of mild shortness of breath on exertion. ECG shows normal sinus rhythm. Will order Stress Test if symptoms persist.\nEcho: LVEF 55% (normal). Mild left ventricular hypertrophy consistent with longstanding hypertension."
+  },
+  {
+   "id": 5,
+   "sourceId": "DOC-101-05",
+   "patientId": "PT-101",
+   "title": "Lab Panel - November",
+   "category": "Lab",
+   "date": "2025-11-12",
+   "fullText": "Patient: John Doe\nDate: 2025-11-12\n\nMetabolic Panel:\nGlucose: 110 mg/dL (Improved)\nHbA1c: 6.8% (Improved from 7.4%)\nCreatinine: 1.1 mg/dL\neGFR: 78 mL/min\n\nLipid Panel:\nLDL: 118 mg/dL (Improved on statin)\nHDL: 42 mg/dL\nTriglycerides: 155 mg/dL"
+  },
+  {
+   "id": 6,
+   "sourceId": "DOC-101-06",
+   "patientId": "PT-101",
+   "title": "Visit Note - November",
+   "category": "Note",
+   "date": "2025-11-12",
+   "fullText": "Patient: John Doe\nDate: 2025-11-12\nSubject: Follow-up\n\nBP: 135/85. Weight: 205 lbs. BMI: 29.4. Patient reports better dietary compliance. Walking 20 min daily. HbA1c down to 6.8%. LDL improved to 118 mg/dL on Atorvastatin.\nPlan: Continue current regimen. Increase Lisinopril to 20mg daily for better BP control. Recheck in 3 months."
+  },
+  {
+   "id": 7,
+   "sourceId": "DOC-101-07",
+   "patientId": "PT-101",
+   "title": "Medication List",
+   "category": "Medication",
+   "date": "2025-11-12",
+   "fullText": "Patient: John Doe\nDate: 2025-11-12\n\nCurrent Medications:\n1. Metformin 1000mg - Twice daily (for Type 2 Diabetes)\n2. Lisinopril 20mg - Once daily (for Hypertension)\n3. Atorvastatin 20mg - Once daily at bedtime (for Hyperlipidemia)\n4. Aspirin 81mg - Once daily"
+  },
+  {
+   "id": 8,
+   "sourceId": "DOC-101-08",
+   "patientId": "PT-101",
+   "title": "Chest X-Ray Report",
+   "category": "Imaging",
+   "date": "2025-10-01",
+   "fullText": "Patient: John Doe\nDate: 2025-10-01\nStudy: PA and Lateral Chest X-Ray\n\nFindings:\n- Heart size is at the upper limits of normal.\n- Lungs are clear bilaterally. No infiltrates or effusions.\n- No pneumothorax.\n- Mediastinal contours are normal.\n\nImpression: Borderline cardiomegaly. No acute cardiopulmonary disease."
+  },
+  {
+   "id": 9,
+   "sourceId": "DOC-102-01",
+   "patientId": "PT-102",
+   "title": "Visit Note - Initial",
+   "category": "Note",
+   "date": "2025-08-15",
+   "fullText": "Patient: Jane Smith\nDOB: 1981-07-22 | Sex: Female | Ethnicity: White\nDate: 2025-08-15\n\nPatient reports increasing fatigue and weight gain (5 lbs in 2 months). Denies changes in diet. Weight: 158 lbs. BP: 118/72. TSH ordered."
+  },
+  {
+   "id": 10,
+   "sourceId": "DOC-102-02",
+   "patientId": "PT-102",
+   "title": "Lab Results - Thyroid",
+   "category": "Lab",
+   "date": "2025-08-16",
+   "fullText": "Patient: Jane Smith\nDate: 2025-08-16\n\nTSH: 8.5 uIU/mL (High)\nFree T4: 0.8 ng/dL (Low Normal)\nVitamin D: 22 ng/mL (Low)\n\nInterpretation: Subclinical Hypothyroidism. Vitamin D insufficiency."
+  },
+  {
+   "id": 11,
+   "sourceId": "DOC-102-03",
+   "patientId": "PT-102",
+   "title": "Medication List",
+   "category": "Medication",
+   "date": "2025-09-01",
+   "fullText": "Patient: Jane Smith\nDate: 2025-09-01\n\nCurrent Medications:\n1. Levothyroxine 50mcg - Once daily on empty stomach (started for subclinical hypothyroidism)\n2. Vitamin D3 2000 IU - Once daily\n3. Calcium Carbonate 600mg - Twice daily"
+  },
+  {
+   "id": 12,
+   "sourceId": "DOC-102-04",
+   "patientId": "PT-102",
+   "title": "Follow-up Visit Note",
+   "category": "Note",
+   "date": "2025-11-10",
+   "fullText": "Patient: Jane Smith\nDate: 2025-11-10\nSubject: Thyroid Follow-up\n\nWeight: 156 lbs (down 2 lbs). BP: 115/70. Patient reports moderate improvement in energy since starting Levothyroxine. Weight stable. Repeat TSH ordered.\nPlan: Continue current medications. Follow up with lab results."
+  },
+  {
+   "id": 13,
+   "sourceId": "DOC-102-05",
+   "patientId": "PT-102",
+   "title": "Lab Results - Follow-up",
+   "category": "Lab",
+   "date": "2025-11-11",
+   "fullText": "Patient: Jane Smith\nDate: 2025-11-11\n\nTSH: 4.2 uIU/mL (Improved from 8.5)\nFree T4: 1.1 ng/dL (Normal)\nVitamin D: 35 ng/mL (Normal, improved from 22)\n\nCBC within normal limits."
+  },
+  {
+   "id": 19,
+   "sourceId": "DOC-104-01",
+   "patientId": "PT-104",
+   "title": "Cardiology Note - Initial Diagnosis",
+   "category": "Note",
+   "date": "2025-01-20",
+   "fullText": "Patient: Margaret Chen\nDOB: 1954-09-12 | Sex: Female | Ethnicity: Asian\nDate: 2025-01-20\nSubject: Heart Failure Evaluation\n\nPresenting complaint: Progressive dyspnea on exertion over 3 months, orthopnea, and bilateral lower extremity edema.\nBP: 108/68. HR: 92 bpm. Weight: 145 lbs. O2 Sat: 93% on room air.\nExam: JVP elevated, bilateral crackles at lung bases, 2+ pitting edema bilaterally.\nEcho: LVEF 30% (severely reduced). Moderate mitral regurgitation. Dilated left ventricle.\nBNP: 1850 pg/mL (markedly elevated).\nDiagnosis: Heart Failure with Reduced Ejection Fraction (HFrEF), NYHA Class III.\nPrognosis: Based on current LVEF of 30%, NYHA Class III status, and elevated BNP, the estimated 5-year survival rate is approximately 50%. Risk of hospitalization within 1 year is elevated.\nPlan: Start Carvedilol 3.125mg BID, Furosemide 40mg daily, Sacubitril/Valsartan 24/26mg BID. Salt restriction <2g/day. Daily weight monitoring."
+  },
+  {
+   "id": 20,
+   "sourceId": "DOC-104-02",
+   "patientId": "PT-104",
+   "title": "Lab Panel - January",
+   "category": "Lab",
+   "date": "2025-01-20",
+   "fullText": "Patient: Margaret Chen\nDate: 2025-01-20\n\nBNP: 1850 pg/mL (Markedly Elevated)\nSodium: 136 mEq/L (Low Normal)\nPotassium: 4.8 mEq/L\nCreatinine: 1.3 mg/dL\neGFR: 45 mL/min (Stage 3a CKD)\nHemoglobin: 11.2 g/dL (Low)\nAlbumin: 3.2 g/dL (Low)\nTroponin I: 0.04 ng/mL (Normal)"
+  },
+  {
+   "id": 21,
+   "sourceId": "DOC-104-03",
+   "patientId": "PT-104",
+   "title": "Cardiology Follow-up",
+   "category": "Note",
+   "date": "2025-04-15",
+   "fullText": "Patient: Margaret Chen\nDate: 2025-04-15\nSubject: 3-Month Heart Failure Follow-up\n\nBP: 112/70. HR: 78 bpm. Weight: 140 lbs (5 lbs down from baseline). O2 Sat: 95% on room air.\nPatient reports improved exercise tolerance. Can now walk 1 block without stopping. Edema improved to trace bilateral.\nCarvedilol titrated to 12.5mg BID. Sacubitril/Valsartan titrated to 49/51mg BID.\nRepeat Echo: LVEF 35% (improved from 30%). Mild mitral regurgitation (improved from moderate).\nBNP: 980 pg/mL (improved from 1850).\nAssessment: Improving HFrEF on goal-directed medical therapy. Continue current plan.\nPrognosis: With improvement in LVEF from 30% to 35% and BNP reduction, overall trajectory is favorable. Updated estimated 5-year survival improves to approximately 55-60%."
+  },
+  {
+   "id": 22,
+   "sourceId": "DOC-104-04",
+   "patientId": "PT-104",
+   "title": "Lab Panel - April",
+   "category": "Lab",
+   "date": "2025-04-15",
+   "fullText": "Patient: Margaret Chen\nDate: 2025-04-15\n\nBNP: 980 pg/mL (Improved from 1850)\nSodium: 138 mEq/L (Normal)\nPotassium: 4.5 mEq/L\nCreatinine: 1.4 mg/dL\neGFR: 42 mL/min\nHemoglobin: 11.5 g/dL (Slightly Low)\nAlbumin: 3.4 g/dL"
+  },
+  {
+   "id": 23,
+   "sourceId": "DOC-104-05",
+   "patientId": "PT-104",
+   "title": "Cardiology Follow-up - August",
+   "category": "Note",
+   "date": "2025-08-10",
+   "fullText": "Patient: Margaret Chen\nDate: 2025-08-10\nSubject: 6-Month Heart Failure Follow-up\n\nBP: 115/72. HR: 72 bpm. Weight: 138 lbs. O2 Sat: 96% on room air.\nContinued improvement. Walking 2-3 blocks comfortably. No orthopnea. Trace edema.\nRepeat Echo: LVEF 40% (improved from 35%). Mild mitral regurgitation stable.\nBNP: 620 pg/mL (continued improvement).\nNYHA Class: Improved to Class II.\nPlan: Continue current medications. Add Spironolactone 25mg daily. CRT/ICD evaluation if EF does not continue to improve.\nPrognosis: With LVEF improvement to 40% and NYHA Class II, estimated 5-year survival rate now approximately 65%."
+  },
+  {
+   "id": 24,
+   "sourceId": "DOC-104-06",
+   "patientId": "PT-104",
+   "title": "Lab Panel - August",
+   "category": "Lab",
+   "date": "2025-08-10",
+   "fullText": "Patient: Margaret Chen\nDate: 2025-08-10\n\nBNP: 620 pg/mL (Continued Improvement)\nSodium: 139 mEq/L\nPotassium: 4.6 mEq/L\nCreatinine: 1.5 mg/dL\neGFR: 39 mL/min (slight decline)\nHemoglobin: 11.8 g/dL\nAlbumin: 3.5 g/dL\nFerritin: 45 ng/mL (Low)"
+  },
+  {
+   "id": 25,
+   "sourceId": "DOC-104-07",
+   "patientId": "PT-104",
+   "title": "Lab Panel - November",
+   "category": "Lab",
+   "date": "2025-11-15",
+   "fullText": "Patient: Margaret Chen\nDate: 2025-11-15\n\nBNP: 480 pg/mL (Continued Improvement)\nSodium: 140 mEq/L\nPotassium: 4.4 mEq/L\nCreatinine: 1.5 mg/dL\neGFR: 38 mL/min\nHemoglobin: 12.0 g/dL (Improved)\nAlbumin: 3.6 g/dL\nFerritin: 85 ng/mL (Improved after IV iron)"
+  },
+  {
+   "id": 26,
+   "sourceId": "DOC-104-08",
+   "patientId": "PT-104",
+   "title": "Medication List",
+   "category": "Medication",
+   "date": "2025-11-15",
+   "fullText": "Patient: Margaret Chen\nDate: 2025-11-15\n\nCurrent Medications:\n1. Carvedilol 12.5mg - Twice daily (for heart failure)\n2. Sacubitril/Valsartan 49/51mg - Twice daily (for heart failure)\n3. Furosemide 40mg - Once daily (diuretic)\n4. Spironolactone 25mg - Once daily (for heart failure)\n5. Aspirin 81mg - Once daily\n6. Iron sucrose IV - Monthly infusion (for iron deficiency anemia)"
+  },
+  {
+   "id": 27,
+   "sourceId": "DOC-105-01",
+   "patientId": "PT-105",
+   "title": "Oncology Note - Diagnosis",
+   "category": "Note",
+   "date": "2025-02-10",
+   "fullText": "Patient: William Thompson\nDOB: 1957-05-28 | Sex: Male | Ethnicity: White\nDate: 2025-02-10\nSubject: New Lung Cancer Diagnosis\n\nPresenting complaint: Persistent cough for 3 months, hemoptysis, unintentional weight loss of 15 lbs.\nWeight: 175 lbs. BP: 138/82. O2 Sat: 94% on room air.\nCT Chest: 4.5 cm right upper lobe mass with mediastinal lymphadenopathy.\nBiopsy: Non-small cell lung cancer (NSCLC), adenocarcinoma. PD-L1 expression 60%.\nStaging: Stage IIIA (T2aN2M0).\nPerformance Status: ECOG 1.\nPrognosis: Stage IIIA NSCLC has a documented 5-year survival rate of approximately 36% per AJCC 8th edition staging. With PD-L1 >50%, patient is eligible for pembrolizumab-based therapy which may improve outcomes.\nPlan: Concurrent chemoradiation with Carboplatin/Paclitaxel followed by Durvalumab consolidation. PET scan for complete staging."
+  },
+  {
+   "id": 28,
+   "sourceId": "DOC-105-02",
+   "patientId": "PT-105",
+   "title": "Lab Panel - Pre-Treatment",
+   "category": "Lab",
+   "date": "2025-02-12",
+   "fullText": "Patient: William Thompson\nDate: 2025-02-12\n\nCBC:\nWBC: 9.2 K/uL (Normal)\nHemoglobin: 13.5 g/dL\nPlatelet: 285,000/uL\n\nMetabolic Panel:\nCreatinine: 1.0 mg/dL\neGFR: 78 mL/min\nAlbumin: 3.8 g/dL\nLDH: 280 U/L (Elevated)\n\nTumor Markers:\nCEA: 12.5 ng/mL (Elevated)\n\nBP: 135/80. Weight: 175 lbs."
+  },
+  {
+   "id": 29,
+   "sourceId": "DOC-105-03",
+   "patientId": "PT-105",
+   "title": "Oncology Follow-up - Mid Treatment",
+   "category": "Note",
+   "date": "2025-05-20",
+   "fullText": "Patient: William Thompson\nDate: 2025-05-20\nSubject: Mid-Treatment Assessment (After 3 cycles chemoradiation)\n\nWeight: 168 lbs (7 lbs loss since diagnosis). BP: 130/78. O2 Sat: 95%.\nPatient reports fatigue, mild nausea managed with ondansetron, grade 1 radiation esophagitis.\nRepeat CT Chest: Partial response - tumor reduced to 3.0 cm (from 4.5 cm). Mediastinal lymph nodes decreased in size.\nAssessment: Partial response to chemoradiation. ECOG Performance Status: 1.\nPlan: Complete 2 more cycles of chemoradiation. Begin Durvalumab consolidation after completion.\nCEA: 8.2 ng/mL (decreased from 12.5)."
+  },
+  {
+   "id": 30,
+   "sourceId": "DOC-105-04",
+   "patientId": "PT-105",
+   "title": "Lab Panel - Mid Treatment",
+   "category": "Lab",
+   "date": "2025-05-20",
+   "fullText": "Patient: William Thompson\nDate: 2025-05-20\n\nCBC:\nWBC: 6.8 K/uL\nHemoglobin: 12.1 g/dL (Decreased)\nPlatelet: 195,000/uL\n\nMetabolic Panel:\nCreatinine: 1.1 mg/dL\neGFR: 72 mL/min\nAlbumin: 3.5 g/dL\nLDH: 220 U/L (Improved from 280)\n\nTumor Markers:\nCEA: 8.2 ng/mL (Improved from 12.5)\n\nWeight: 168 lbs."
+  },
+  {
+   "id": 31,
+   "sourceId": "DOC-105-05",
+   "patientId": "PT-105",
+   "title": "Oncology Follow-up - Post Treatment",
+   "category": "Note",
+   "date": "2025-09-15",
+   "fullText": "Patient: William Thompson\nDate: 2025-09-15\nSubject: Post-Treatment Restaging\n\nWeight: 165 lbs. BP: 132/76. O2 Sat: 96%.\nCompleted chemoradiation and 3 cycles of Durvalumab consolidation.\nPET/CT: Near-complete metabolic response. Residual 1.8 cm nodule right upper lobe with minimal FDG uptake (SUVmax 2.1, down from 12.5). No distant metastases.\nCEA: 4.5 ng/mL (near normal).\nAssessment: Near-complete response. Continue Durvalumab consolidation for total of 12 months.\nECOG: 1. Prognosis updated: Given near-complete response to treatment, adjusted 3-year disease-free survival estimated at approximately 45-50%.\nPlan: Continue Durvalumab every 2 weeks. Surveillance CT every 3 months. Pulmonary rehabilitation referral."
+  },
+  {
+   "id": 32,
+   "sourceId": "DOC-105-06",
+   "patientId": "PT-105",
+   "title": "Lab Panel - September",
+   "category": "Lab",
+   "date": "2025-09-15",
+   "fullText": "Patient: William Thompson\nDate: 2025-09-15\n\nCBC:\nWBC: 7.5 K/uL\nHemoglobin: 12.8 g/dL (Recovering)\nPlatelet: 230,000/uL\n\nMetabolic Panel:\nCreatinine: 1.0 mg/dL\neGFR: 76 mL/min\nAlbumin: 3.6 g/dL\nLDH: 195 U/L (Normal)\n\nTumor Markers:\nCEA: 4.5 ng/mL (Near Normal)\n\nWeight: 165 lbs."
+  },
+  {
+   "id": 33,
+   "sourceId": "DOC-105-07",
+   "patientId": "PT-105",
+   "title": "Imaging - PET/CT Restaging",
+   "category": "Imaging",
+   "date": "2025-09-15",
+   "fullText": "Patient: William Thompson\nDate: 2025-09-15\nStudy: PET/CT Whole Body Restaging\n\nFindings:\n- Residual 1.8 cm nodule in the right upper lobe with minimal FDG uptake (SUVmax 2.1, previously 12.5).\n- Previously enlarged mediastinal lymph nodes have resolved.\n- No new FDG-avid lesions.\n- No evidence of distant metastatic disease.\n- Mild post-radiation changes in the right lung.\n\nImpression: Near-complete metabolic response to treatment. Residual nodule likely represents post-treatment changes versus minimal residual disease."
+  },
+  {
+   "id": 34,
+   "sourceId": "DOC-105-08",
+   "patientId": "PT-105",
+   "title": "Medication List",
+   "category": "Medication",
+   "date": "2025-09-15",
+   "fullText": "Patient: William Thompson\nDate: 2025-09-15\n\nCurrent Medications:\n1. Durvalumab 10mg/kg - IV every 2 weeks (immunotherapy consolidation)\n2. Ondansetron 8mg - As needed for nausea\n3. Dexamethasone 4mg - As needed for immune-related side effects\n4. Lisinopril 10mg - Once daily (for hypertension)\n5. Omeprazole 20mg - Once daily (for radiation esophagitis)\n6. Multivitamin - Once daily"
+  },
+  {
+   "id": 14,
+   "sourceId": "DOC-103-01",
+   "patientId": "PT-103",
+   "title": "Surgical Report - Right Knee Arthroscopy",
+   "category": "Note",
+   "date": "2025-10-20",
+   "fullText": "Patient: Robert Martinez\nDOB: 1970-11-03 | Sex: Male | Ethnicity: Hispanic\nDate: 2025-10-20\nProcedure: Right Knee Arthroscopy with Partial Meniscectomy\n\nFindings: Medial meniscus tear, Grade II chondromalacia of medial femoral condyle.\nProcedure: Partial meniscectomy performed without complications. No ligament damage observed.\nEstimated blood loss: Minimal.\nDisposition: Discharged same day in stable condition."
+  },
+  {
+   "id": 15,
+   "sourceId": "DOC-103-02",
+   "patientId": "PT-103",
+   "title": "Post-Op Visit Note",
+   "category": "Note",
+   "date": "2025-11-03",
+   "fullText": "Patient: Robert Martinez\nDate: 2025-11-03\nSubject: 2-week Post-Op Follow-up\n\nBP: 128/78. Weight: 185 lbs. Incision healing well, no signs of infection. Mild swelling remains. Patient reports pain level 3/10 (down from 7/10 post-op). ROM: 0-110 degrees flexion. Started physical therapy. Ibuprofen 600mg TID for pain management."
+  },
+  {
+   "id": 16,
+   "sourceId": "DOC-103-03",
+   "patientId": "PT-103",
+   "title": "Imaging - Right Knee MRI (Pre-Op)",
+   "category": "Imaging",
+   "date": "2025-10-05",
+   "fullText": "Patient: Robert Martinez\nDate: 2025-10-05\nStudy: MRI Right Knee without contrast\n\nFindings:\n- Complex tear of the posterior horn of the medial meniscus.\n- Small joint effusion.\n- ACL and PCL intact.\n- No bone marrow edema.\n\nImpression: Medial meniscus tear requiring surgical evaluation."
+  },
+  {
+   "id": 17,
+   "sourceId": "DOC-103-04",
+   "patientId": "PT-103",
+   "title": "Medication List",
+   "category": "Medication",
+   "date": "2025-11-03",
+   "fullText": "Patient: Robert Martinez\nDate: 2025-11-03\n\nCurrent Medications:\n1. Ibuprofen 600mg - Three times daily with food (for post-surgical pain)\n2. Acetaminophen 500mg - As needed for breakthrough pain\n3. Lisinopril 10mg - Once daily (for hypertension)\n4. Aspirin 81mg - Once daily"
+  },
+  {
+   "id": 18,
+   "sourceId": "DOC-103-05",
+   "patientId": "PT-103",
+   "title": "Lab Panel - Pre-Op",
+   "category": "Lab",
+   "date": "2025-10-10",
+   "fullText": "Patient: Robert Martinez\nDate: 2025-10-10\n\nPre-Operative Labs:\nHemoglobin: 14.2 g/dL (Normal)\nHematocrit: 42% (Normal)\nPlatelet Count: 250,000/uL (Normal)\nPT/INR: 1.0 (Normal)\nCreatinine: 0.9 mg/dL\neGFR: 92 mL/min\nGlucose: 95 mg/dL (Normal)\nBP: 132/80"
+  },
+  {
+   "id": 35,
+   "sourceId": "DOC-106-01",
+   "patientId": "PT-106",
+   "title": "Nephrology Consult",
+   "category": "Note",
+   "date": "2025-01-15",
+   "fullText": "Patient: Aisha Patel\nDOB: 1987-12-05 | Sex: Female | Ethnicity: South Asian\nDate: 2025-01-15\nSubject: Nephrology Consult for CKD\n\nReferred for declining kidney function in setting of Type 2 Diabetes diagnosed 8 years ago.\nBP: 142/88. Weight: 155 lbs. BMI: 26.8.\nCreatinine: 1.6 mg/dL. eGFR: 42 mL/min (Stage 3b CKD). Urine albumin-to-creatinine ratio (UACR): 180 mg/g (moderately elevated).\nHbA1c: 8.2%. Fasting glucose: 165 mg/dL.\nDiagnosis: Diabetic nephropathy, CKD Stage 3b. Type 2 Diabetes with suboptimal control.\nPlan: Start Dapagliflozin 10mg daily (renoprotective SGLT2 inhibitor). Optimize diabetes control. Target BP <130/80. Start Losartan 50mg daily. Recheck in 3 months."
+  },
+  {
+   "id": 36,
+   "sourceId": "DOC-106-02",
+   "patientId": "PT-106",
+   "title": "Lab Panel - January",
+   "category": "Lab",
+   "date": "2025-01-15",
+   "fullText": "Patient: Aisha Patel\nDate: 2025-01-15\n\nRenal Panel:\nCreatinine: 1.6 mg/dL\neGFR: 42 mL/min (Stage 3b CKD)\nBUN: 28 mg/dL\nUACR: 180 mg/g (Moderately Elevated)\n\nMetabolic:\nGlucose: 165 mg/dL (High)\nHbA1c: 8.2%\nPotassium: 4.9 mEq/L\nPhosphorus: 4.2 mg/dL\nCalcium: 9.0 mg/dL\n\nBP: 142/88. Weight: 155 lbs."
+  },
+  {
+   "id": 37,
+   "sourceId": "DOC-106-03",
+   "patientId": "PT-106",
+   "title": "Follow-up - April",
+   "category": "Note",
+   "date": "2025-04-20",
+   "fullText": "Patient: Aisha Patel\nDate: 2025-04-20\nSubject: 3-Month Nephrology Follow-up\n\nBP: 135/82. Weight: 152 lbs. Patient tolerating Dapagliflozin well. Mild polyuria initially, now resolved.\nCreatinine: 1.5 mg/dL. eGFR: 44 mL/min (slightly improved). UACR: 140 mg/g (improved from 180).\nHbA1c: 7.6% (improved from 8.2%). Glucose: 140 mg/dL.\nAssessment: Positive trajectory. eGFR stabilized, proteinuria improving. Diabetes control improving.\nPlan: Continue current regimen. Increase Losartan to 100mg daily. Add Metformin 500mg BID (safe with eGFR >30). Recheck in 3 months."
+  },
+  {
+   "id": 38,
+   "sourceId": "DOC-106-04",
+   "patientId": "PT-106",
+   "title": "Lab Panel - April",
+   "category": "Lab",
+   "date": "2025-04-20",
+   "fullText": "Patient: Aisha Patel\nDate: 2025-04-20\n\nRenal Panel:\nCreatinine: 1.5 mg/dL (Improved)\neGFR: 44 mL/min (Improved from 42)\nBUN: 25 mg/dL\nUACR: 140 mg/g (Improved from 180)\n\nMetabolic:\nGlucose: 140 mg/dL\nHbA1c: 7.6% (Improved from 8.2%)\nPotassium: 4.7 mEq/L\nPhosphorus: 4.0 mg/dL\nCalcium: 9.1 mg/dL\n\nWeight: 152 lbs."
+  },
+  {
+   "id": 39,
+   "sourceId": "DOC-106-05",
+   "patientId": "PT-106",
+   "title": "Follow-up - August",
+   "category": "Note",
+   "date": "2025-08-18",
+   "fullText": "Patient: Aisha Patel\nDate: 2025-08-18\nSubject: 6-Month Nephrology Follow-up\n\nBP: 128/76. Weight: 150 lbs.\nCreatinine: 1.4 mg/dL. eGFR: 47 mL/min (continued improvement). UACR: 95 mg/g (significant improvement from 180).\nHbA1c: 7.1% (continued improvement).\nAssessment: Excellent response to SGLT2 inhibitor. CKD stable. Diabetic nephropathy improving.\nPlan: Continue all medications. Maintain BP target. Dietary counseling for protein and sodium restriction. Recheck in 4 months.\nPrognosis: With current trajectory and response to Dapagliflozin, risk of progression to dialysis within 5 years estimated at less than 10%."
+  },
+  {
+   "id": 40,
+   "sourceId": "DOC-106-06",
+   "patientId": "PT-106",
+   "title": "Lab Panel - August",
+   "category": "Lab",
+   "date": "2025-08-18",
+   "fullText": "Patient: Aisha Patel\nDate: 2025-08-18\n\nRenal Panel:\nCreatinine: 1.4 mg/dL (Improved)\neGFR: 47 mL/min (Improved from 44)\nBUN: 22 mg/dL\nUACR: 95 mg/g (Significantly Improved from 140)\n\nMetabolic:\nGlucose: 125 mg/dL\nHbA1c: 7.1% (Improved from 7.6%)\nPotassium: 4.5 mEq/L\nPhosphorus: 3.8 mg/dL\nCalcium: 9.2 mg/dL\n\nWeight: 150 lbs. BP: 128/76."
+  },
+  {
+   "id": 41,
+   "sourceId": "DOC-106-07",
+   "patientId": "PT-106",
+   "title": "Medication List",
+   "category": "Medication",
+   "date": "2025-08-18",
+   "fullText": "Patient: Aisha Patel\nDate: 2025-08-18\n\nCurrent Medications:\n1. Dapagliflozin 10mg - Once daily (SGLT2 inhibitor for CKD/diabetes)\n2. Losartan 100mg - Once daily (for CKD/hypertension)\n3. Metformin 500mg - Twice daily (for Type 2 Diabetes)\n4. Amlodipine 5mg - Once daily (for hypertension)\n5. Vitamin D3 1000 IU - Once daily\n6. Ferrous sulfate 325mg - Once daily (for mild anemia)"
+  },
+  {
+   "id": 42,
+   "sourceId": "DOC-107-01",
+   "patientId": "PT-107",
+   "title": "Pulmonology Note - Baseline",
+   "category": "Note",
+   "date": "2025-02-05",
+   "fullText": "Patient: James Washington\nDOB: 1951-08-19 | Sex: Male | Ethnicity: Black\nDate: 2025-02-05\nSubject: COPD Evaluation\n\nHistory: 40 pack-year smoking history, quit 5 years ago. Progressive dyspnea over 2 years. Also has known heart failure (LVEF 45% on last echo 2024).\nBP: 135/78. HR: 88 bpm. Weight: 195 lbs. O2 Sat: 91% on room air.\nPulmonary Function Tests:\nFEV1: 1.45 L (48% predicted) - Severe obstruction\nFEV1/FVC: 0.58\nDLCO: 55% predicted\n\nSpirometry Classification: GOLD Stage III (Severe COPD).\nBNP: 350 pg/mL (mildly elevated).\nDiagnosis: Severe COPD (GOLD III) with concurrent HFpEF.\nPrognosis: BODE Index score of 5 (out of 10). Estimated 4-year mortality approximately 30-40% based on BODE score. Combined cardiopulmonary disease increases risk.\nPlan: Start Tiotropium 18mcg inhaler daily. Continue Albuterol PRN. Pulmonary rehabilitation referral. Annual influenza and pneumococcal vaccination."
+  },
+  {
+   "id": 43,
+   "sourceId": "DOC-107-02",
+   "patientId": "PT-107",
+   "title": "Lab Panel - February",
+   "category": "Lab",
+   "date": "2025-02-05",
+   "fullText": "Patient: James Washington\nDate: 2025-02-05\n\nABG (Room Air):\npH: 7.38\npCO2: 46 mmHg (Slightly Elevated)\npO2: 68 mmHg (Low)\nO2 Sat: 91%\n\nCBC:\nWBC: 8.5 K/uL\nHemoglobin: 15.8 g/dL (Slightly High - polycythemia)\nHematocrit: 47%\n\nBNP: 350 pg/mL (Mildly Elevated)\nCreatinine: 1.2 mg/dL\neGFR: 62 mL/min\n\nWeight: 195 lbs. BP: 135/78."
+  },
+  {
+   "id": 44,
+   "sourceId": "DOC-107-03",
+   "patientId": "PT-107",
+   "title": "ER Visit - COPD Exacerbation",
+   "category": "Note",
+   "date": "2025-06-12",
+   "fullText": "Patient: James Washington\nDate: 2025-06-12\nSubject: Emergency Department - Acute COPD Exacerbation\n\nPresenting: Acute worsening of dyspnea over 2 days, increased sputum production (purulent), fever 100.8F.\nBP: 145/85. HR: 105 bpm. RR: 24. O2 Sat: 85% on room air, improved to 92% on 3L nasal cannula.\nChest X-Ray: Hyperinflated lungs, no pneumonia. No pulmonary edema.\nABG on 3L O2: pH 7.35, pCO2 52 mmHg, pO2 72 mmHg.\nWeight: 192 lbs.\nTreatment: IV methylprednisolone 125mg, nebulized albuterol/ipratropium, Azithromycin 500mg.\nDisposition: Admitted for 48 hours. Discharged on Prednisone taper and Azithromycin course.\nFEV1 (post-bronchodilator during admission): 1.20 L (40% predicted) - declined from 48%."
+  },
+  {
+   "id": 45,
+   "sourceId": "DOC-107-04",
+   "patientId": "PT-107",
+   "title": "Pulmonology Follow-up - Post Exacerbation",
+   "category": "Note",
+   "date": "2025-07-10",
+   "fullText": "Patient: James Washington\nDate: 2025-07-10\nSubject: Post-Exacerbation Follow-up\n\nBP: 130/75. HR: 82 bpm. Weight: 190 lbs. O2 Sat: 92% on room air.\nPatient recovered from exacerbation. Completed Prednisone taper and antibiotics.\nFEV1: 1.35 L (45% predicted) - partially recovered but below previous baseline of 48%.\nBNP: 420 pg/mL (slightly increased from baseline of 350).\nAssessment: COPD with incomplete recovery post-exacerbation. Each exacerbation carries risk of permanent lung function decline. BNP slightly elevated - monitor for CHF progression.\nPlan: Add Fluticasone/Salmeterol 250/50 inhaler BID. Continue Tiotropium. Home O2 evaluation if sats drop below 88%. Updated BODE Index: 6 (worsened from 5).\nPrognosis: With BODE score now 6 and history of exacerbation, estimated 4-year mortality approximately 40-50%."
+  },
+  {
+   "id": 46,
+   "sourceId": "DOC-107-05",
+   "patientId": "PT-107",
+   "title": "Lab Panel - October",
+   "category": "Lab",
+   "date": "2025-10-20",
+   "fullText": "Patient: James Washington\nDate: 2025-10-20\n\nPulmonary Function:\nFEV1: 1.38 L (46% predicted) - Slightly improved from post-exacerbation\nFEV1/FVC: 0.56\n\nABG (Room Air):\npH: 7.37\npCO2: 48 mmHg\npO2: 66 mmHg\nO2 Sat: 90%\n\nBNP: 480 pg/mL (Rising)\nHemoglobin: 16.0 g/dL\nCreatinine: 1.3 mg/dL\neGFR: 58 mL/min\n\nWeight: 188 lbs. BP: 132/76."
+  },
+  {
+   "id": 47,
+   "sourceId": "DOC-107-06",
+   "patientId": "PT-107",
+   "title": "Medication List",
+   "category": "Medication",
+   "date": "2025-10-20",
+   "fullText": "Patient: James Washington\nDate: 2025-10-20\n\nCurrent Medications:\n1. Tiotropium 18mcg - Once daily inhaler (for COPD)\n2. Fluticasone/Salmeterol 250/50mcg - BID inhaler (for COPD)\n3. Albuterol HFA - As needed rescue inhaler\n4. Carvedilol 6.25mg - Twice daily (for heart failure)\n5. Furosemide 20mg - Once daily (for mild fluid retention)\n6. Lisinopril 10mg - Once daily (for hypertension)\n7. Atorvastatin 20mg - Once daily\n8. Aspirin 81mg - Once daily"
+  }
+ ]
+}

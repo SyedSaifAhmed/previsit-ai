@@ -155,6 +155,11 @@ export default function PatientView() {
              <GeneratingState />
           ) : (
              <div className="grid grid-cols-1 gap-6">
+               {patient.summary?.isSample && (
+                 <p className="text-xs text-muted-foreground" data-testid="text-sample-summary">
+                   Sample output: pre-written from this demo patient's records, not generated live by AI.
+                 </p>
+               )}
                {/* Warnings Section */}
                {patient.summary?.warnings && patient.summary.warnings.length > 0 && (
                  <Card className="border-amber-200 bg-amber-50">
@@ -239,7 +244,7 @@ export default function PatientView() {
                            <span className="text-sm text-muted-foreground font-mono">{record.sourceId}</span>
                          </div>
                          <span className="text-sm font-medium text-muted-foreground">
-                           {format(new Date(record.date), "MMM d, yyyy")}
+                           {format(parseISO(record.date), "MMM d, yyyy")}
                          </span>
                        </div>
                        <h4 className="font-semibold text-foreground mb-1 group-hover:text-primary transition-colors">

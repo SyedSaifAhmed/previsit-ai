@@ -8,7 +8,7 @@ import { Sparkles, AlertCircle, TrendingUp, ClipboardList, Stethoscope, FileText
 import { EvidencePanel } from "@/components/EvidencePanel";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
 import type { Citation, DashboardResponse, RiskStatement, TrendSignal, DemographicComparison } from "@shared/schema";
-import { format } from "date-fns";
+import { format, parseISO } from "date-fns";
 
 interface PatientDashboardProps {
   patientId: string;
@@ -72,7 +72,14 @@ export function PatientDashboard({ patientId, onViewRecord }: PatientDashboardPr
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between flex-wrap gap-2">
-        <h2 className="text-lg font-semibold text-foreground">Patient Dashboard</h2>
+        <div>
+          <h2 className="text-lg font-semibold text-foreground">Patient Dashboard</h2>
+          {dashboard.isSample && (
+            <p className="text-xs text-muted-foreground" data-testid="text-sample-dashboard">
+              Sample output: pre-written from this demo patient's records, not generated live by AI.
+            </p>
+          )}
+        </div>
         <Button
           data-testid="button-refresh-dashboard"
           variant="outline"
@@ -136,7 +143,7 @@ export function PatientDashboard({ patientId, onViewRecord }: PatientDashboardPr
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {dashboard.metrics.map((metric, idx) => {
               const chartData = metric.dataPoints.map(dp => ({
-                date: format(new Date(dp.date), "MMM d, yy"),
+                date: format(parseISO(dp.date), "MMM d, yy"),
                 rawDate: dp.date,
                 value: dp.value,
                 source_id: dp.source_id,

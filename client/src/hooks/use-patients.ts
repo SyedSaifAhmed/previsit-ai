@@ -68,9 +68,12 @@ export function useGenerateSummary(patientId: string) {
     onSuccess: (data) => {
       // Invalidate patient query to refresh the summary field
       queryClient.invalidateQueries({ queryKey: [api.patients.get.path, patientId] });
+      queryClient.invalidateQueries({ queryKey: [api.patients.list.path] });
       toast({
-        title: "Summary Generated",
-        description: "The patient record has been analyzed successfully.",
+        title: data.isSample ? "Sample Summary Loaded" : "Summary Generated",
+        description: data.isSample
+          ? "Showing a pre-written example for this demo patient."
+          : "The patient record has been analyzed successfully.",
       });
     },
     onError: (error) => {
@@ -116,12 +119,14 @@ export function useGenerateDashboard(patientId: string) {
       }
       return await res.json() as DashboardResponse;
     },
-    onSuccess: () => {
+    onSuccess: (data) => {
       queryClient.invalidateQueries({ queryKey: [api.dashboard.get.path, patientId] });
       queryClient.invalidateQueries({ queryKey: [api.patients.get.path, patientId] });
       toast({
-        title: "Dashboard Generated",
-        description: "Patient dashboard has been created from records.",
+        title: data.isSample ? "Sample Dashboard Loaded" : "Dashboard Generated",
+        description: data.isSample
+          ? "Showing a pre-written example for this demo patient."
+          : "Patient dashboard has been created from records.",
       });
     },
     onError: (error) => {

@@ -7,9 +7,14 @@ import { db } from "./db";
 import { patients, records, chunks, type DashboardResponse } from "@shared/schema";
 import { eq } from "drizzle-orm";
 import OpenAI from "openai";
+import { getSampleDashboard, getSampleSummary } from "./demo/samples";
+
+// Without an AI key the app serves pre-written sample results and makes no AI calls.
+const demoMode = !process.env.AI_INTEGRATIONS_OPENAI_API_KEY;
+const SAMPLE_DELAY_MS = 1200; // Long enough for the loading state to be seen
 
 const openai = new OpenAI({
-  apiKey: process.env.AI_INTEGRATIONS_OPENAI_API_KEY,
+  apiKey: process.env.AI_INTEGRATIONS_OPENAI_API_KEY || "demo-mode",
   baseURL: process.env.AI_INTEGRATIONS_OPENAI_BASE_URL,
 });
 
@@ -279,25 +284,25 @@ export async function registerRoutes(
   });
 
   app.get(api.patients.get.path, async (req, res) => {
-    const patient = await storage.getPatient(req.params.id);
+    const patient = await storage.getPatient(String(req.params.id));
     if (!patient) return res.status(404).json({ message: "Patient not found" });
     res.json(patient);
   });
 
   app.get(api.patients.records.path, async (req, res) => {
-    const records = await storage.getRecords(req.params.id);
+    const records = await storage.getRecords(String(req.params.id));
     res.json(records);
   });
 
   app.get(api.records.get.path, async (req, res) => {
-    const record = await storage.getRecord(req.params.id);
+    const record = await storage.getRecord(String(req.params.id));
     if (!record) return res.status(404).json({ message: "Record not found" });
     res.json(record);
   });
 
   // Dashboard GET - return cached dashboard
   app.get(api.dashboard.get.path, async (req, res) => {
-    const patient = await storage.getPatient(req.params.id);
+    const patient = await storage.getPatient(String(req.params.id));
     if (!patient) return res.status(404).json({ message: "Patient not found" });
     if (!patient.dashboard) return res.status(404).json({ message: "Dashboard not yet generated" });
     res.json(patient.dashboard);
@@ -305,7 +310,7 @@ export async function registerRoutes(
 
   // Dashboard POST - generate dashboard via LLM
   app.post(api.dashboard.generate.path, async (req, res) => {
-    const patientId = req.params.id;
+    const patientId = String(req.params.id);
     const patient = await storage.getPatient(patientId);
     if (!patient) return res.status(404).json({ message: "Patient not found" });
 
@@ -324,6 +329,14 @@ export async function registerRoutes(
       };
       await storage.updatePatientDashboard(patientId, emptyDashboard);
       return res.json(emptyDashboard);
+    }
+
+    if (demoMode) {
+      const sample = getSampleDashboard(patientId, patientRecords);
+      if (!sample) return res.status(404).json({ message: "No sample dashboard for this patient" });
+      await new Promise((resolve) => setTimeout(resolve, SAMPLE_DELAY_MS));
+      await storage.updatePatientDashboard(patientId, sample);
+      return res.json(sample);
     }
 
     let allChunks: any[] = [];
@@ -486,7 +499,7 @@ DEMOGRAPHIC COMPARISON RULES:
   });
 
   app.post(api.patients.generateSummary.path, async (req, res) => {
-    const patientId = req.params.id;
+    const patientId = String(req.params.id);
     const patient = await storage.getPatient(patientId);
     if (!patient) return res.status(404).json({ message: "Patient not found" });
 
@@ -498,6 +511,14 @@ DEMOGRAPHIC COMPARISON RULES:
             sections: [{ title: "Missing or unclear information", items: [{ claim: "No records found for this patient.", citations: [] }] }],
             warnings: ["No records found"]
         });
+    }
+
+    if (demoMode) {
+      const sample = getSampleSummary(patientId);
+      if (!sample) return res.status(404).json({ message: "No sample summary for this patient" });
+      await new Promise((resolve) => setTimeout(resolve, SAMPLE_DELAY_MS));
+      await storage.updatePatientSummary(patientId, sample);
+      return res.json(sample);
     }
 
     // 2. Retrieve relevant chunks (Simple retrieval: Get all chunks for this patient for MVP accuracy, or Top-K)

@@ -5,7 +5,7 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import { Badge } from "@/components/ui/badge";
 import { motion, AnimatePresence } from "framer-motion";
 import type { Citation, RecordItem } from "@shared/schema";
-import { format } from "date-fns";
+import { format, parseISO } from "date-fns";
 
 interface EvidencePanelProps {
   isOpen: boolean;
@@ -71,7 +71,7 @@ export function EvidencePanel({
                           {sourceRecord.category}
                         </Badge>
                         <span className="text-xs text-muted-foreground">
-                          {format(new Date(sourceRecord.date), 'MMM d, yyyy')}
+                          {format(parseISO(sourceRecord.date), 'MMM d, yyyy')}
                         </span>
                      </div>
                      <h4 className="font-bold text-lg text-foreground mb-1">{sourceRecord.title}</h4>
@@ -110,6 +110,13 @@ export function EvidencePanel({
                     </Button>
                   </div>
                 </>
+              ) : citation?.source_id === "REF-GUIDELINES" ? (
+                <div className="p-6">
+                  <h4 className="font-bold text-lg text-foreground mb-4">Clinical Reference Guidelines</h4>
+                  <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded-r-md">
+                    <p className="text-sm font-medium text-slate-800 italic">"{citation.quote}"</p>
+                  </div>
+                </div>
               ) : (
                 <div className="p-8 text-center text-muted-foreground">
                   Record not found.

@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "NODE_ENV=development tsx server/index.ts",
     "build": "tsx script/build.ts",
+    "dev:demo": "VITE_STATIC_DEMO=true vite",
+    "build:demo": "VITE_STATIC_DEMO=true vite build --base=/previsit-ai/ --outDir ../dist-demo && cp dist-demo/index.html dist-demo/404.html",
     "start": "NODE_ENV=production node dist/index.cjs",
     "check": "tsc",
     "db:push": "drizzle-kit push"

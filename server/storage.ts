@@ -32,10 +32,19 @@ export interface IStorage {
   getAllChunks(): Promise<Chunk[]>; // For "local in-memory" search
 }
 
+// Appointment times are stored as text like "01:00 PM", which doesn't sort by time.
+function minutesOfDay(time: string): number {
+  const match = time.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+  if (!match) return Number.MAX_SAFE_INTEGER;
+  const hours = (Number(match[1]) % 12) + (match[3].toUpperCase() === "PM" ? 12 : 0);
+  return hours * 60 + Number(match[2]);
+}
+
 export class DatabaseStorage implements IStorage {
   // Patients
   async getPatients(): Promise<Patient[]> {
-    return await db.select().from(patients).orderBy(patients.appointmentTime);
+    const rows = await db.select().from(patients);
+    return rows.sort((a, b) => minutesOfDay(a.appointmentTime) - minutesOfDay(b.appointmentTime));
   }
 
   async getPatient(patientId: string): Promise<Patient | undefined> {
