@@ -14,7 +14,6 @@ function Router() {
     <Layout>
       <Switch>
         <Route path="/" component={Dashboard} />
-        <Route path="/patients" component={Dashboard} />
         <Route path="/patient-dashboards" component={PatientDashboardPage} />
         <Route path="/patient/:id" component={PatientView} />
         <Route component={NotFound} />
